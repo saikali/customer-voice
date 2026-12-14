@@ -1,0 +1,7039 @@
+[
+  {
+    "id": "call_0001",
+    "source": "sales_call",
+    "source_id": "call_0001",
+    "account_id": "acc_038",
+    "language": "en",
+    "started_at": "2026-06-02T12:43:00.000Z",
+    "status": "closed",
+    "title": "Expansion call: Foxglove Recruiting",
+    "messages": [
+      {
+        "role": "staff",
+        "author": "Nadia Peeters",
+        "text": "You're at 9 seats. Scale would give you rotation, SSO and unlimited AI drafts."
+      },
+      {
+        "role": "customer",
+        "author": "Hannah Carter",
+        "text": "The jump from Growth to Scale is huge. We'd use maybe one of those features."
+      },
+      {
+        "role": "customer",
+        "author": "Hannah Carter",
+        "text": "If we could buy mailbox rotation as an add-on, we'd do it tomorrow."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "80bf269ed2a7472c"
+  },
+  {
+    "id": "call_0002",
+    "source": "sales_call",
+    "source_id": "call_0002",
+    "account_id": "acc_001",
+    "language": "en",
+    "started_at": "2026-06-02T16:10:00.000Z",
+    "status": "closed",
+    "title": "Cancellation call: Tidewater Consulting",
+    "messages": [
+      {
+        "role": "staff",
+        "author": "Marco Silva",
+        "text": "I saw your cancellation request. Can I ask why?"
+      },
+      {
+        "role": "customer",
+        "author": "Noah Carter",
+        "text": "Budget. We're a small team and we cut every tool that isn't core. Outbound isn't working well enough to justify it."
+      },
+      {
+        "role": "staff",
+        "author": "Marco Silva",
+        "text": "Is it the results or the price?"
+      },
+      {
+        "role": "customer",
+        "author": "Noah Carter",
+        "text": "Both, really. Too many emails in spam, and the price went up at renewal. A cheaper tool that only sends is enough for us now."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "0bbcac51317442aa"
+  },
+  {
+    "id": "call_0003",
+    "source": "sales_call",
+    "source_id": "call_0003",
+    "account_id": "acc_025",
+    "language": "en",
+    "started_at": "2026-06-02T16:22:00.000Z",
+    "status": "closed",
+    "title": "Quarterly review: Saltmarsh Robotics",
+    "messages": [
+      {
+        "role": "staff",
+        "author": "Kevin Dumont",
+        "text": "What's your biggest pain right now?"
+      },
+      {
+        "role": "customer",
+        "author": "Olivia Hughes",
+        "text": "CRM sync. Every week something is off. Last week, 40 replies didn't log to the CRM so the reps didn't follow up."
+      },
+      {
+        "role": "customer",
+        "author": "Olivia Hughes",
+        "text": "And when something fails, I only see a red icon. No reason, no list of what failed."
+      },
+      {
+        "role": "staff",
+        "author": "Kevin Dumont",
+        "text": "I'll ask the team for a sync log export."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "037753f5896ca3c3"
+  },
+  {
+    "id": "tk_0001",
+    "source": "support_ticket",
+    "source_id": "tk_0001",
+    "account_id": "acc_086",
+    "language": "es",
+    "started_at": "2026-06-05T11:06:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Pablo Romero",
+        "text": "Hola, no entiendo por qué mis secuencias se detienen solas. Ya me pasó dos veces esta semana."
+      },
+      {
+        "role": "staff",
+        "author": "Marta",
+        "text": "Hola, se detienen cuando el buzón se desconecta. Te ayudo a reconectarlo."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "f230787f1aae170d"
+  },
+  {
+    "id": "tk_0002",
+    "source": "support_ticket",
+    "source_id": "tk_0002",
+    "account_id": "acc_023",
+    "language": "en",
+    "started_at": "2026-06-06T08:10:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "James Reyes",
+        "text": "I can't downgrade to Starter because I have 3 seats. I removed 2 users but it still says 3 seats."
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "Seats are freed at the end of the billing period. I've done it manually for you."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "411344f09c5cddaa"
+  },
+  {
+    "id": "tk_0003",
+    "source": "support_ticket",
+    "source_id": "tk_0003",
+    "account_id": "acc_042",
+    "language": "en",
+    "started_at": "2026-06-06T08:40:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Samuel Okafor",
+        "text": "My custom field 'last_event' doesn't show up in the variable list. I created it yesterday."
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "Custom fields appear after a page refresh. If not, it's a known issue we're fixing."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "6f5dda0d4f3459b8"
+  },
+  {
+    "id": "tk_0004",
+    "source": "support_ticket",
+    "source_id": "tk_0004",
+    "account_id": "acc_024",
+    "language": "en",
+    "started_at": "2026-06-07T12:18:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Olivia Reyes",
+        "text": "Any plans for dark mode? I work late and the white screen is harsh."
+      },
+      {
+        "role": "staff",
+        "author": "Marta",
+        "text": "Not on the roadmap right now, but I'll log the request."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "94bf6122605d4e9f"
+  },
+  {
+    "id": "tk_0005",
+    "source": "support_ticket",
+    "source_id": "tk_0005",
+    "account_id": "acc_032",
+    "language": "en",
+    "started_at": "2026-06-07T15:33:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Chloe Mensah",
+        "text": "Contacts synced to the CRM are all assigned to me, even the ones my colleague prospected. Ownership is wrong."
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "Owner mapping uses the user who connected the integration. You can switch it to 'sequence owner' in settings."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "34284be7f09611f9"
+  },
+  {
+    "id": "call_0004",
+    "source": "sales_call",
+    "source_id": "call_0004",
+    "account_id": "acc_025",
+    "language": "en",
+    "started_at": "2026-06-08T15:30:00.000Z",
+    "status": "closed",
+    "title": "Quarterly review: Saltmarsh Robotics",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Olivia Hughes",
+        "text": "Honestly, this quarter was our best. The team runs 12 sequences and the CRM is finally clean."
+      },
+      {
+        "role": "customer",
+        "author": "Olivia Hughes",
+        "text": "Only wish: a way to pause a sequence for one contact when they're in an active deal."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "4c6b4e7541da7efc"
+  },
+  {
+    "id": "call_0005",
+    "source": "sales_call",
+    "source_id": "call_0005",
+    "account_id": "acc_003",
+    "language": "en",
+    "started_at": "2026-06-08T15:37:00.000Z",
+    "status": "closed",
+    "title": "Discovery call: Pebble Legal",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Daniel Patel",
+        "text": "We import lists from events. Same people come back every event. I need the tool to recognize them and not email twice."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "edb4da5f72d0c6cf"
+  },
+  {
+    "id": "tk_0006",
+    "source": "support_ticket",
+    "source_id": "tk_0006",
+    "account_id": "acc_053",
+    "language": "en",
+    "started_at": "2026-06-10T16:12:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Ryan Adeyemi",
+        "text": "Can replies be sorted automatically into interested / not now / not interested? We get 60 a day."
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "Reply labels are coming soon, in the next quarter."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "389cc1235bc5cf1e"
+  },
+  {
+    "id": "tk_0007",
+    "source": "support_ticket",
+    "source_id": "tk_0007",
+    "account_id": "acc_038",
+    "language": "en",
+    "started_at": "2026-06-11T09:39:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Hannah Carter",
+        "text": "Is there a mobile app? I'd like to answer replies on the go."
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "No app yet, but the web app works on mobile browsers."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "2e0c0df0707619c7"
+  },
+  {
+    "id": "tk_0008",
+    "source": "support_ticket",
+    "source_id": "tk_0008",
+    "account_id": null,
+    "language": "unknown",
+    "started_at": "2026-06-11T11:58:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Daniel Brooks",
+        "text": "I am out of the office until Monday with limited access to email. For urgent matters, contact my colleague."
+      }
+    ],
+    "noise": {
+      "is_noise": true,
+      "reason": "automated"
+    },
+    "content_hash": "e2d73299da282a24"
+  },
+  {
+    "id": "slack_1781252640_818016",
+    "source": "internal_discussion",
+    "source_id": "1781252640.818016",
+    "account_id": "acc_047",
+    "language": "en",
+    "started_at": "2026-06-12T08:24:00.818Z",
+    "status": "closed",
+    "title": "Team chat #support-escalations",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Marta",
+        "text": "Response times over 48h this week. Two customers mentioned it on calls: 'support used to be your strength'"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "c020e653f614e7ed"
+  },
+  {
+    "id": "tk_0009",
+    "source": "support_ticket",
+    "source_id": "tk_0009",
+    "account_id": "acc_027",
+    "language": "en",
+    "started_at": "2026-06-13T11:47:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Olivia Carter",
+        "text": "We're pausing outbound over the summer. Can we pause the subscription instead of cancelling?"
+      },
+      {
+        "role": "staff",
+        "author": "Marta",
+        "text": "We don't offer pausing at the moment. You could downgrade to Starter for those months."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "2b8505ced8ba1c64"
+  },
+  {
+    "id": "tk_0010",
+    "source": "support_ticket",
+    "source_id": "tk_0010",
+    "account_id": "acc_048",
+    "language": "en",
+    "started_at": "2026-06-15T09:19:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "James Patel",
+        "text": "Connection request notes get cut at 200 characters but your editor allows 300. Mine went out cut mid-sentence."
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "Good catch. LinkedIn lowered the limit, our editor hasn't caught up. Fix is coming."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "dd1ef8d2eab0eddc"
+  },
+  {
+    "id": "tk_0011",
+    "source": "support_ticket",
+    "source_id": "tk_0011",
+    "account_id": "acc_014",
+    "language": "en",
+    "started_at": "2026-06-17T08:43:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Daniel Brooks",
+        "text": "Can the CRM sync run more often? Every 4 hours is too slow for our reps."
+      },
+      {
+        "role": "staff",
+        "author": "Tom",
+        "text": "Hourly sync is available on Scale."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "08497df6d7952b74"
+  },
+  {
+    "id": "tk_0012",
+    "source": "support_ticket",
+    "source_id": "tk_0012",
+    "account_id": "acc_001",
+    "language": "en",
+    "started_at": "2026-06-17T13:06:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Noah Carter",
+        "text": "Mailbox status keeps flipping between connected and error."
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "Known Microsoft token issue, a fix is being tested."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "ecd88fb47dcd3f5f"
+  },
+  {
+    "id": "slack_1781706240_314017",
+    "source": "internal_discussion",
+    "source_id": "1781706240.314017",
+    "account_id": "acc_045",
+    "language": "en",
+    "started_at": "2026-06-17T14:24:00.314Z",
+    "status": "closed",
+    "title": "Team chat #sales-floor",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Ruth Verbeke",
+        "text": "lost the deal with the logistics prospect. they ran a placement test during trial, 60% spam. said 'if the trial goes to spam, the paid version will too'"
+      },
+      {
+        "role": "internal",
+        "author": "Aisha Benali",
+        "text": "ouch. third one this month citing spam"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "4f18f363030ca0a3"
+  },
+  {
+    "id": "tk_0013",
+    "source": "support_ticket",
+    "source_id": "tk_0013",
+    "account_id": "acc_034",
+    "language": "en",
+    "started_at": "2026-06-17T14:28:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Priya Walsh",
+        "text": "Charged twice this month. Please refund one."
+      },
+      {
+        "role": "staff",
+        "author": "Tom",
+        "text": "Sorry about that, the duplicate is refunded."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "eb5d8c5caf3bdb24"
+  },
+  {
+    "id": "tk_0014",
+    "source": "support_ticket",
+    "source_id": "tk_0014",
+    "account_id": null,
+    "language": "unknown",
+    "started_at": "2026-06-18T08:03:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Noah Hartley",
+        "text": "Your password was changed. If this was you, no action is needed."
+      }
+    ],
+    "noise": {
+      "is_noise": true,
+      "reason": "automated"
+    },
+    "content_hash": "220457fad88bf403"
+  },
+  {
+    "id": "slack_1781795880_768797",
+    "source": "internal_discussion",
+    "source_id": "1781795880.768797",
+    "account_id": "acc_052",
+    "language": "en",
+    "started_at": "2026-06-18T15:18:00.768Z",
+    "status": "closed",
+    "title": "Team chat #customer-feedback",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Aisha Benali",
+        "text": "Nice one: customer wrote 'your support is the reason we renewed'. Sharing for the team"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "a2270e23aa461cc3"
+  },
+  {
+    "id": "tk_0015",
+    "source": "support_ticket",
+    "source_id": "tk_0015",
+    "account_id": "acc_081",
+    "language": "de",
+    "started_at": "2026-06-19T08:07:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Mia Hofmann",
+        "text": "Für die Schweiz finde ich kaum Kontakte. Ist das geplant?"
+      },
+      {
+        "role": "staff",
+        "author": "Tom",
+        "text": "Die Schweiz wird gerade ausgebaut. Ich melde mich, sobald es neue Daten gibt."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "109101ccc4a1e779"
+  },
+  {
+    "id": "call_0006",
+    "source": "sales_call",
+    "source_id": "call_0006",
+    "account_id": "acc_025",
+    "language": "en",
+    "started_at": "2026-06-19T13:05:00.000Z",
+    "status": "closed",
+    "title": "Account call: Saltmarsh Robotics",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Olivia Hughes",
+        "text": "The app has gotten slower. Every page is a little wait. My reps complain daily."
+      },
+      {
+        "role": "customer",
+        "author": "Olivia Hughes",
+        "text": "Especially sequences with many contacts. Opening one with 5000 people takes forever."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "d047ac55c51abdfb"
+  },
+  {
+    "id": "slack_1781887860_242722",
+    "source": "internal_discussion",
+    "source_id": "1781887860.242722",
+    "account_id": "acc_034",
+    "language": "en",
+    "started_at": "2026-06-19T16:51:00.242Z",
+    "status": "closed",
+    "title": "Team chat #sales-floor",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Kevin Dumont",
+        "text": "prospect asked straight up if we have the disconnect problem their current tool has. said we're fixing it. not great"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "83bd60f6b52d6f82"
+  },
+  {
+    "id": "tk_0016",
+    "source": "support_ticket",
+    "source_id": "tk_0016",
+    "account_id": "acc_017",
+    "language": "en",
+    "started_at": "2026-06-20T07:13:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Olivia Hartley",
+        "text": "Reports page times out when I select 'last 6 months'."
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "Thanks, logged as a bug. Smaller ranges work in the meantime."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "e4de8942f2616fad"
+  },
+  {
+    "id": "tk_0017",
+    "source": "support_ticket",
+    "source_id": "tk_0017",
+    "account_id": "acc_019",
+    "language": "en",
+    "started_at": "2026-06-20T16:58:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Leo Nakamura",
+        "text": "test"
+      }
+    ],
+    "noise": {
+      "is_noise": true,
+      "reason": "empty"
+    },
+    "content_hash": "9436f8911adf0ed4"
+  },
+  {
+    "id": "tk_0018",
+    "source": "support_ticket",
+    "source_id": "tk_0018",
+    "account_id": "acc_022",
+    "language": "en",
+    "started_at": "2026-06-21T08:30:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "James Hartley",
+        "text": "Your API docs don't say which fields are required to create a contact. I keep getting a 400 with no detail."
+      },
+      {
+        "role": "staff",
+        "author": "Marta",
+        "text": "Sorry about that. Email is required, everything else optional. We'll improve the error and docs."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "6f7ad1fe8cb34763"
+  },
+  {
+    "id": "call_0007",
+    "source": "sales_call",
+    "source_id": "call_0007",
+    "account_id": "acc_048",
+    "language": "en",
+    "started_at": "2026-06-22T14:07:00.000Z",
+    "status": "closed",
+    "title": "Product demo: Copperline Robotics",
+    "messages": [
+      {
+        "role": "staff",
+        "author": "Marco Silva",
+        "text": "Here you see the sequence builder. You drag steps in, email or LinkedIn."
+      },
+      {
+        "role": "customer",
+        "author": "James Patel",
+        "text": "Looks clean. Big question for us: does it sync with our CRM both ways? Our last tool only pushed, never pulled, and the data drifted apart."
+      },
+      {
+        "role": "staff",
+        "author": "Marco Silva",
+        "text": "Two-way sync for contacts and activity, yes."
+      },
+      {
+        "role": "customer",
+        "author": "James Patel",
+        "text": "Custom fields too? We track 'campaign source' on every contact."
+      },
+      {
+        "role": "staff",
+        "author": "Marco Silva",
+        "text": "Custom fields are coming in Q1. Standard fields today."
+      },
+      {
+        "role": "customer",
+        "author": "James Patel",
+        "text": "Hm. That's a blocker for our ops team, to be honest."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "eb8a004ce63910c5"
+  },
+  {
+    "id": "slack_1782220440_782484",
+    "source": "internal_discussion",
+    "source_id": "1782220440.782484",
+    "account_id": "acc_037",
+    "language": "en",
+    "started_at": "2026-06-23T13:14:00.782Z",
+    "status": "closed",
+    "title": "Team chat #customer-feedback",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Sven Aerts",
+        "text": "Recurring confusion: invited users count as seats the moment they accept. Customers see a higher invoice and open a ticket."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "a11768630792ebcb"
+  },
+  {
+    "id": "tk_0019",
+    "source": "support_ticket",
+    "source_id": "tk_0019",
+    "account_id": "acc_010",
+    "language": "en",
+    "started_at": "2026-06-25T13:39:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Ryan Doyle",
+        "text": "A competitor offers unlimited mailboxes for half your price. Why should we stay?"
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "Fair question. Our data and sequences are in one place, which saves setup. Happy to walk you through the value."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "9ef880658cdc44c0"
+  },
+  {
+    "id": "tk_0020",
+    "source": "support_ticket",
+    "source_id": "tk_0020",
+    "account_id": "acc_025",
+    "language": "en",
+    "started_at": "2026-06-26T08:50:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Olivia Hughes",
+        "text": "Profile visits step says 'done' but LinkedIn shows no visits from me."
+      },
+      {
+        "role": "staff",
+        "author": "Leila",
+        "text": "Thanks, we're checking if the step really runs."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "475d6363454712c3"
+  },
+  {
+    "id": "call_0008",
+    "source": "sales_call",
+    "source_id": "call_0008",
+    "account_id": "acc_027",
+    "language": "en",
+    "started_at": "2026-06-26T12:48:00.000Z",
+    "status": "closed",
+    "title": "Renewal check-in: Redwing Systems",
+    "messages": [
+      {
+        "role": "staff",
+        "author": "Nadia Peeters",
+        "text": "Anything you'd like us to improve before you renew?"
+      },
+      {
+        "role": "customer",
+        "author": "Olivia Carter",
+        "text": "Mostly we're happy. The LinkedIn steps changed how we prospect, we book more meetings from LinkedIn than email now."
+      },
+      {
+        "role": "staff",
+        "author": "Nadia Peeters",
+        "text": "Great to hear."
+      },
+      {
+        "role": "customer",
+        "author": "Olivia Carter",
+        "text": "One thing: reporting. I need to show my CEO which sequence brings pipeline. Right now I export to a spreadsheet every Friday."
+      },
+      {
+        "role": "customer",
+        "author": "Olivia Carter",
+        "text": "And a manager view. I'm admin just so I can see my team's stats, which isn't ideal."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "88ac66cd765fcdeb"
+  },
+  {
+    "id": "tk_0021",
+    "source": "support_ticket",
+    "source_id": "tk_0021",
+    "account_id": "acc_009",
+    "language": "en",
+    "started_at": "2026-06-26T13:41:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Daniel Carter",
+        "text": "Hi! We help SaaS companies cut cloud costs by 30%. Who handles infrastructure at your company?"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "63f33f89c5d7b54f"
+  },
+  {
+    "id": "slack_1782489120_197432",
+    "source": "internal_discussion",
+    "source_id": "1782489120.197432",
+    "account_id": "acc_041",
+    "language": "en",
+    "started_at": "2026-06-26T15:52:00.197Z",
+    "status": "closed",
+    "title": "Team chat #sales-floor",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Marta",
+        "text": "Lost a Spanish prospect, our coverage in Spain is too thin for their niche (hotels). They tested 3 searches and left."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "df20a4c078b1bd49"
+  },
+  {
+    "id": "tk_0022",
+    "source": "support_ticket",
+    "source_id": "tk_0022",
+    "account_id": "acc_021",
+    "language": "en",
+    "started_at": "2026-07-02T07:24:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Ethan Hughes",
+        "text": "CRM sync has been running for 6 hours. Is it stuck?"
+      },
+      {
+        "role": "staff",
+        "author": "Marta",
+        "text": "A large first sync can take a while, but 6 hours is too long. I've restarted it."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "8cb403064cd6eae7"
+  },
+  {
+    "id": "tk_0023",
+    "source": "support_ticket",
+    "source_id": "tk_0023",
+    "account_id": "acc_072",
+    "language": "nl",
+    "started_at": "2026-07-02T07:42:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Bram Mulder",
+        "text": "Hoi, ik zoek marketingbureaus in Nederland met 10 tot 50 medewerkers maar krijg vooral freelancers. Kan dat beter?"
+      },
+      {
+        "role": "staff",
+        "author": "Marta",
+        "text": "Hoi! Probeer de filter op aantal medewerkers in combinatie met 'bedrijfstype'. Ik geef je feedback door."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "c29d0622165cdb52"
+  },
+  {
+    "id": "tk_0024",
+    "source": "support_ticket",
+    "source_id": "tk_0024",
+    "account_id": "acc_051",
+    "language": "en",
+    "started_at": "2026-07-03T15:29:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Hannah Okafor",
+        "text": "Same company shows up 3 times with slightly different names (Acmeo, Acmeo BV, ACMEO). Can you merge companies?"
+      },
+      {
+        "role": "staff",
+        "author": "Tom",
+        "text": "There's no company merge yet. I've logged it as a request."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "6b1a338f845e4fc0"
+  },
+  {
+    "id": "tk_0025",
+    "source": "support_ticket",
+    "source_id": "tk_0025",
+    "account_id": "acc_009",
+    "language": "en",
+    "started_at": "2026-07-04T07:22:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Hannah Okafor",
+        "text": "How do I upload our do-not-contact list? We have 3000 domains to exclude."
+      },
+      {
+        "role": "staff",
+        "author": "Tom",
+        "text": "Under Settings, Exclusions. Domain lists are supported."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "3774d3c29b001bce"
+  },
+  {
+    "id": "tk_0026",
+    "source": "support_ticket",
+    "source_id": "tk_0026",
+    "account_id": "acc_011",
+    "language": "en",
+    "started_at": "2026-07-04T11:14:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Daniel Brooks",
+        "text": "Mailbox disconnected on Friday, I found out on Wednesday. Why no email or alert?"
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "Alerts exist but go to the account owner, not the user. We're changing that."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "66d3b40fca643251"
+  },
+  {
+    "id": "tk_0027",
+    "source": "support_ticket",
+    "source_id": "tk_0027",
+    "account_id": "acc_018",
+    "language": "en",
+    "started_at": "2026-07-04T11:18:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Hannah Reyes",
+        "text": "Why is there a charge for 'additional mailbox'? I thought mailboxes were included."
+      },
+      {
+        "role": "staff",
+        "author": "Leila",
+        "text": "Two are included on Growth, extra ones are paid. I can remove the third."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "5a0b32f6331b83bd"
+  },
+  {
+    "id": "tk_0028",
+    "source": "support_ticket",
+    "source_id": "tk_0028",
+    "account_id": "acc_040",
+    "language": "en",
+    "started_at": "2026-07-04T11:55:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Noah Hartley",
+        "text": "The {company} variable shows 'Inc.' and 'GmbH' in emails. Can it drop the legal suffix?"
+      },
+      {
+        "role": "staff",
+        "author": "Marta",
+        "text": "There's a 'clean company name' option. I've turned it on for you."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "d2050f1a62c7238d"
+  },
+  {
+    "id": "tk_0029",
+    "source": "support_ticket",
+    "source_id": "tk_0029",
+    "account_id": "acc_047",
+    "language": "en",
+    "started_at": "2026-07-05T08:23:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Daniel Nakamura",
+        "text": "The new two-way sync works really well. Our CRM finally matches what's in the tool. Thanks to whoever built it."
+      },
+      {
+        "role": "staff",
+        "author": "Tom",
+        "text": "I'll pass it on, thank you!"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "dde3299bc0f788f6"
+  },
+  {
+    "id": "tk_0030",
+    "source": "support_ticket",
+    "source_id": "tk_0030",
+    "account_id": "acc_008",
+    "language": "en",
+    "started_at": "2026-07-05T10:04:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Ethan Walsh",
+        "text": "Honestly we're a 3 person team, we can't spend days on DNS and warm-up. If it keeps going to spam we'll go back to sending by hand."
+      },
+      {
+        "role": "staff",
+        "author": "Marta",
+        "text": "Understood. I can set up the DNS records with you in a 15 min call."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "3fd80556289616ef"
+  },
+  {
+    "id": "call_0009",
+    "source": "sales_call",
+    "source_id": "call_0009",
+    "account_id": "acc_015",
+    "language": "en",
+    "started_at": "2026-07-06T07:16:00.000Z",
+    "status": "closed",
+    "title": "Discovery call: Cobalt Logistics",
+    "messages": [
+      {
+        "role": "staff",
+        "author": "Nadia Peeters",
+        "text": "Which markets do you target?"
+      },
+      {
+        "role": "customer",
+        "author": "Samuel Reyes",
+        "text": "Manufacturing in Germany and Austria, mid-size. 200 to 1000 employees."
+      },
+      {
+        "role": "staff",
+        "author": "Nadia Peeters",
+        "text": "Our DACH coverage is solid for that size."
+      },
+      {
+        "role": "customer",
+        "author": "Samuel Reyes",
+        "text": "We tested two databases already. Both had maybe 60% valid emails. If yours is the same, we don't need it."
+      },
+      {
+        "role": "staff",
+        "author": "Nadia Peeters",
+        "text": "We verify emails every 90 days, and you only pay for verified ones."
+      },
+      {
+        "role": "customer",
+        "author": "Samuel Reyes",
+        "text": "Then show me a sample of 100 from my market and we'll check them ourselves."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "edac430d776ace4f"
+  },
+  {
+    "id": "tk_0031",
+    "source": "support_ticket",
+    "source_id": "tk_0031",
+    "account_id": "acc_041",
+    "language": "en",
+    "started_at": "2026-07-06T16:52:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Maya Adeyemi",
+        "text": "Do you have a warm-up feature? My new domain goes straight to spam and I don't know where to start."
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "We don't have built-in warm-up yet. Our guide lists the steps and partners."
+      },
+      {
+        "role": "customer",
+        "author": "Maya Adeyemi",
+        "text": "Every other tool has it. Please add it."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "62472956755797ef"
+  },
+  {
+    "id": "tk_0032",
+    "source": "support_ticket",
+    "source_id": "tk_0032",
+    "account_id": "acc_027",
+    "language": "en",
+    "started_at": "2026-07-07T07:30:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Olivia Carter",
+        "text": "Notes I add here don't go to the CRM, only emails do."
+      },
+      {
+        "role": "staff",
+        "author": "Marta",
+        "text": "Notes sync is coming. Today only activity syncs."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "deea43fcbd2d19b5"
+  },
+  {
+    "id": "tk_0033",
+    "source": "support_ticket",
+    "source_id": "tk_0033",
+    "account_id": "acc_036",
+    "language": "en",
+    "started_at": "2026-07-07T11:58:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Grace Mensah",
+        "text": "There's an auto top-up of credits I never activated. 3 charges this month."
+      },
+      {
+        "role": "staff",
+        "author": "Tom",
+        "text": "Auto top-up was turned on during your trial. I've turned it off and refunded the last charge."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "d666d27adf28b826"
+  },
+  {
+    "id": "tk_0034",
+    "source": "support_ticket",
+    "source_id": "tk_0034",
+    "account_id": "acc_043",
+    "language": "en",
+    "started_at": "2026-07-09T15:10:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Grace Lindqvist",
+        "text": "Do you have an integration with our calling tool? We want calls logged next to emails."
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "Not yet, but webhooks can do it. Here's the guide."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "50fad53f45030136"
+  },
+  {
+    "id": "tk_0035",
+    "source": "support_ticket",
+    "source_id": "tk_0035",
+    "account_id": "acc_011",
+    "language": "en",
+    "started_at": "2026-07-10T09:52:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Daniel Brooks",
+        "text": "I imported a CSV and now half my contacts are there twice. One person got the same email two times from two different sequences."
+      },
+      {
+        "role": "staff",
+        "author": "Leila",
+        "text": "That happens when the email casing differs between the two lists. I've merged the duplicates for you."
+      },
+      {
+        "role": "customer",
+        "author": "Daniel Brooks",
+        "text": "Please make the import detect it. The prospect was not amused."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "ca8f969bc9e5359e"
+  },
+  {
+    "id": "call_0010",
+    "source": "sales_call",
+    "source_id": "call_0010",
+    "account_id": "acc_034",
+    "language": "en",
+    "started_at": "2026-07-10T09:53:00.000Z",
+    "status": "closed",
+    "title": "Product demo: Brightfold Labs",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Priya Walsh",
+        "text": "How do you keep LinkedIn accounts safe? I've read horror stories."
+      },
+      {
+        "role": "staff",
+        "author": "Ruth Verbeke",
+        "text": "We cap daily actions and spread them out like a human would."
+      },
+      {
+        "role": "customer",
+        "author": "Priya Walsh",
+        "text": "Can I set my own caps? I want to be more careful than your defaults."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "484a5152daaa7398"
+  },
+  {
+    "id": "tk_0036",
+    "source": "support_ticket",
+    "source_id": "tk_0036",
+    "account_id": "acc_005",
+    "language": "en",
+    "started_at": "2026-07-12T08:52:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Daniel Brooks",
+        "text": "We're an agency and would love to discuss a partnership. Who should I talk to?"
+      },
+      {
+        "role": "staff",
+        "author": "Marta",
+        "text": "I'll forward you to our partnerships team."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "a3740d69727a3fbf"
+  },
+  {
+    "id": "call_0011",
+    "source": "sales_call",
+    "source_id": "call_0011",
+    "account_id": "acc_012",
+    "language": "en",
+    "started_at": "2026-07-13T09:00:00.000Z",
+    "status": "closed",
+    "title": "Account call: Ironbark Systems",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Hannah Hartley",
+        "text": "Our new DPO asked how we handle opt-outs across tools. If someone unsubscribes here, it doesn't reach our CRM or newsletter tool."
+      },
+      {
+        "role": "customer",
+        "author": "Hannah Hartley",
+        "text": "We need one do-not-contact list that syncs everywhere."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "d0fedc0c1f50dd80"
+  },
+  {
+    "id": "tk_0037",
+    "source": "support_ticket",
+    "source_id": "tk_0037",
+    "account_id": "acc_033",
+    "language": "en",
+    "started_at": "2026-07-13T14:56:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Ethan Brooks",
+        "text": "company names come out in ALL CAPS from the import. 'Hi, I love what BRIGHTWAVE SOLUTIONS BV is doing' looks like spam"
+      },
+      {
+        "role": "staff",
+        "author": "Marta",
+        "text": "Good catch. There's a 'clean company name' option on import. I'll share that it should be on by default."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "5b9f13570f4db7ba"
+  },
+  {
+    "id": "tk_0038",
+    "source": "support_ticket",
+    "source_id": "tk_0038",
+    "account_id": "acc_013",
+    "language": "en",
+    "started_at": "2026-07-13T16:47:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Maya Mensah",
+        "text": "Someone on our do-not-contact list got an email from a new sequence. How is that possible? This is a GDPR problem for us."
+      },
+      {
+        "role": "staff",
+        "author": "Marta",
+        "text": "The list was applied at the account level but the contact was imported again with a different email. We're fixing the match logic."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "2adf49ea4cac594b"
+  },
+  {
+    "id": "tk_0039",
+    "source": "support_ticket",
+    "source_id": "tk_0039",
+    "account_id": "acc_086",
+    "language": "es",
+    "started_at": "2026-07-15T11:22:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Pablo Romero",
+        "text": "Mi buzón se desconecta cada día. ¿Hay alguna solución?"
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "Estamos trabajando en ello. Mientras tanto, te envío los pasos para reconectar."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "07ad1eb9b9c2c264"
+  },
+  {
+    "id": "tk_0040",
+    "source": "support_ticket",
+    "source_id": "tk_0040",
+    "account_id": "acc_054",
+    "language": "en",
+    "started_at": "2026-07-17T12:05:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Olivia Lindqvist",
+        "text": "Can I find duplicates in my contacts? I have 15k and I'm sure there are many."
+      },
+      {
+        "role": "staff",
+        "author": "Leila",
+        "text": "There's no duplicate finder yet. An export and a spreadsheet check is the workaround."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "058ef84af3698543"
+  },
+  {
+    "id": "tk_0041",
+    "source": "support_ticket",
+    "source_id": "tk_0041",
+    "account_id": "acc_051",
+    "language": "en",
+    "started_at": "2026-07-17T13:08:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Hannah Adeyemi",
+        "text": "Mailbox disconnected again after I changed my password. Expected?"
+      },
+      {
+        "role": "staff",
+        "author": "Marta",
+        "text": "Yes, a password change requires reconnecting. We'll make the message clearer."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "3366d86ad4e8f0c1"
+  },
+  {
+    "id": "tk_0042",
+    "source": "support_ticket",
+    "source_id": "tk_0042",
+    "account_id": "acc_033",
+    "language": "en",
+    "started_at": "2026-07-17T14:05:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Ethan Brooks",
+        "text": "Auto-replies like 'thanks for your message' are counted as real replies in my stats."
+      },
+      {
+        "role": "staff",
+        "author": "Leila",
+        "text": "Thanks, our detection misses some formats. Could you forward one?"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "cc3e4b5db9c2d466"
+  },
+  {
+    "id": "call_0012",
+    "source": "sales_call",
+    "source_id": "call_0012",
+    "account_id": "acc_084",
+    "language": "de",
+    "started_at": "2026-07-20T07:28:00.000Z",
+    "status": "closed",
+    "title": "Kundengespräch: Harbor Finance",
+    "messages": [
+      {
+        "role": "staff",
+        "author": "Ruth Verbeke",
+        "text": "Wie läuft es mit dem Tool?"
+      },
+      {
+        "role": "customer",
+        "author": "Tobias Becker",
+        "text": "Gut, aber die Rechnungen sind ein Chaos. Jeden Monat ein anderer Betrag, und niemand versteht warum."
+      },
+      {
+        "role": "customer",
+        "author": "Tobias Becker",
+        "text": "Unsere Buchhaltung will eine Rechnung pro Monat, nicht drei für Nachkäufe."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "1082de726fdd6fc1"
+  },
+  {
+    "id": "tk_0043",
+    "source": "support_ticket",
+    "source_id": "tk_0043",
+    "account_id": "acc_042",
+    "language": "en",
+    "started_at": "2026-07-20T09:47:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Samuel Okafor",
+        "text": "Webhook for 'reply received' stopped firing yesterday."
+      },
+      {
+        "role": "staff",
+        "author": "Leila",
+        "text": "Thanks, there was an incident. It's back and the missed events were resent."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "262e268d37e4d378"
+  },
+  {
+    "id": "slack_1784550660_258823",
+    "source": "internal_discussion",
+    "source_id": "1784550660.258823",
+    "account_id": "acc_054",
+    "language": "en",
+    "started_at": "2026-07-20T12:31:00.258Z",
+    "status": "closed",
+    "title": "Team chat #support-escalations",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Jonas",
+        "text": "Bug: replies from shared inboxes (sales@...) aren't matched, sequences keep going. 4 customers affected."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "14463852683177c9"
+  },
+  {
+    "id": "tk_0044",
+    "source": "support_ticket",
+    "source_id": "tk_0044",
+    "account_id": "acc_049",
+    "language": "en",
+    "started_at": "2026-07-20T14:28:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Noah Patel",
+        "text": "Lost my phone, can't log in because of 2FA. Urgent, I have a sequence to launch today."
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "I've reset 2FA after verifying your identity. You can log in now."
+      },
+      {
+        "role": "customer",
+        "author": "Noah Patel",
+        "text": "Thanks for the quick help!"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "eef0a6eacfdb0833"
+  },
+  {
+    "id": "tk_0045",
+    "source": "support_ticket",
+    "source_id": "tk_0045",
+    "account_id": "acc_010",
+    "language": "en",
+    "started_at": "2026-07-20T15:13:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Ryan Doyle",
+        "text": "Third month in a row with a bounce rate above 10% on your data. We're switching to another provider at renewal."
+      },
+      {
+        "role": "staff",
+        "author": "Tom",
+        "text": "I'm sorry to hear that. Can I ask our data team to review your last lists before you decide?"
+      },
+      {
+        "role": "customer",
+        "author": "Ryan Doyle",
+        "text": "You can, but my mind is pretty much made up."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "1299bc6c70e2ceed"
+  },
+  {
+    "id": "call_0013",
+    "source": "sales_call",
+    "source_id": "call_0013",
+    "account_id": "acc_004",
+    "language": "en",
+    "started_at": "2026-07-21T15:27:00.000Z",
+    "status": "closed",
+    "title": "Trial follow-up: Ironbark Consulting",
+    "messages": [
+      {
+        "role": "staff",
+        "author": "Kevin Dumont",
+        "text": "Your trial ends Friday. How did it go?"
+      },
+      {
+        "role": "customer",
+        "author": "Olivia Fischer",
+        "text": "The sequences are good. But I used all trial credits in two days just testing searches. I couldn't really try the data."
+      },
+      {
+        "role": "customer",
+        "author": "Olivia Fischer",
+        "text": "And the paid plan's credits seem low for us. 1000 a month is maybe two campaigns."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "a94ff3031bea5bb7"
+  },
+  {
+    "id": "call_0014",
+    "source": "sales_call",
+    "source_id": "call_0014",
+    "account_id": "acc_031",
+    "language": "en",
+    "started_at": "2026-07-22T08:04:00.000Z",
+    "status": "closed",
+    "title": "Quarterly review: Copperline Systems",
+    "messages": [
+      {
+        "role": "staff",
+        "author": "Ruth Verbeke",
+        "text": "Anything about reporting?"
+      },
+      {
+        "role": "customer",
+        "author": "Amara Patel",
+        "text": "Open rates are useless since Apple's privacy change. I need replies and meetings per step, not opens."
+      },
+      {
+        "role": "customer",
+        "author": "Amara Patel",
+        "text": "And export to our BI tool. A CSV per week isn't a strategy."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "e2585a1446ddc091"
+  },
+  {
+    "id": "tk_0046",
+    "source": "support_ticket",
+    "source_id": "tk_0046",
+    "account_id": "acc_054",
+    "language": "en",
+    "started_at": "2026-07-22T10:42:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Olivia Lindqvist",
+        "text": "How do I transfer sequences from a rep who left to another rep?"
+      },
+      {
+        "role": "staff",
+        "author": "Tom",
+        "text": "Admins can reassign under Team. I'll show you."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "2f4fa82373d1d095"
+  },
+  {
+    "id": "tk_0047",
+    "source": "support_ticket",
+    "source_id": "tk_0047",
+    "account_id": "acc_003",
+    "language": "en",
+    "started_at": "2026-07-25T11:32:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "James Lindqvist",
+        "text": "Just signed up for the trial. There are so many settings. Where do I even start?"
+      },
+      {
+        "role": "staff",
+        "author": "Leila",
+        "text": "Welcome! The checklist on the home page has 4 steps. I can also book you a 20 min setup call."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "e0157e0d3966c372"
+  },
+  {
+    "id": "tk_0048",
+    "source": "support_ticket",
+    "source_id": "tk_0048",
+    "account_id": "acc_041",
+    "language": "en",
+    "started_at": "2026-07-25T16:04:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Maya Adeyemi",
+        "text": "I can't map our custom 'lead source' field. The dropdown only shows standard fields."
+      },
+      {
+        "role": "staff",
+        "author": "Marta",
+        "text": "Custom field mapping is on the roadmap for Q1."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "a1e713a5416f3ceb"
+  },
+  {
+    "id": "tk_0049",
+    "source": "support_ticket",
+    "source_id": "tk_0049",
+    "account_id": "acc_046",
+    "language": "en",
+    "started_at": "2026-07-27T09:52:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Amara Patel",
+        "text": "Payment receipt: your payment of €99.00 was received. This is an automated message, please do not reply."
+      }
+    ],
+    "noise": {
+      "is_noise": true,
+      "reason": "automated"
+    },
+    "content_hash": "74e6801af86ea8ca"
+  },
+  {
+    "id": "tk_0050",
+    "source": "support_ticket",
+    "source_id": "tk_0050",
+    "account_id": "acc_009",
+    "language": "en",
+    "started_at": "2026-07-28T13:58:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Hannah Okafor",
+        "text": "How are credits counted? I revealed 50 emails and 120 credits are gone."
+      },
+      {
+        "role": "staff",
+        "author": "Marta",
+        "text": "Phone numbers cost 2 credits each, and you had 'reveal phone' on. I'll restore 70 credits."
+      },
+      {
+        "role": "customer",
+        "author": "Hannah Okafor",
+        "text": "That should be much clearer before I click"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "d3ee40bb1e25b4d6"
+  },
+  {
+    "id": "tk_0051",
+    "source": "support_ticket",
+    "source_id": "tk_0051",
+    "account_id": "acc_007",
+    "language": "en",
+    "started_at": "2026-07-29T12:39:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Hannah Reyes",
+        "text": "Is there A/B testing on subject lines? I want to know which one gets more replies."
+      },
+      {
+        "role": "staff",
+        "author": "Tom",
+        "text": "Not yet. You can clone the sequence and split contacts, but it's manual."
+      },
+      {
+        "role": "customer",
+        "author": "Hannah Reyes",
+        "text": "that's a lot of work for something basic"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "50167f842c3e0f7c"
+  },
+  {
+    "id": "tk_0052",
+    "source": "support_ticket",
+    "source_id": "tk_0052",
+    "account_id": "acc_046",
+    "language": "en",
+    "started_at": "2026-07-30T10:23:00.000Z",
+    "status": "open",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Maya Walsh",
+        "text": "Can't add a teammate, the invite button is greyed out."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "f6b7e37050c5656e"
+  },
+  {
+    "id": "tk_0053",
+    "source": "support_ticket",
+    "source_id": "tk_0053",
+    "account_id": "acc_085",
+    "language": "de",
+    "started_at": "2026-07-31T07:36:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Laura Wagner",
+        "text": "Hallo, die Sequenz schickt die zweite Mail auch an Leute, die schon geantwortet haben. Das ist uns jetzt dreimal passiert."
+      },
+      {
+        "role": "staff",
+        "author": "Marta",
+        "text": "Hallo, danke für den Hinweis. Wir prüfen das sofort."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "d86628db915acc0f"
+  },
+  {
+    "id": "tk_0054",
+    "source": "support_ticket",
+    "source_id": "tk_0054",
+    "account_id": "acc_090",
+    "language": "es",
+    "started_at": "2026-07-31T12:12:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Elena Delgado",
+        "text": "Tengo contactos duplicados después de importar dos listas. ¿Cómo los junto?"
+      },
+      {
+        "role": "staff",
+        "author": "Marta",
+        "text": "Por ahora hay que borrarlos a mano. Te paso los pasos."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "43c204163785f4ef"
+  },
+  {
+    "id": "call_0015",
+    "source": "sales_call",
+    "source_id": "call_0015",
+    "account_id": "acc_041",
+    "language": "en",
+    "started_at": "2026-07-31T14:23:00.000Z",
+    "status": "closed",
+    "title": "Discovery call: Ironbark Legal",
+    "messages": [
+      {
+        "role": "staff",
+        "author": "Marco Silva",
+        "text": "So tell me how you do outbound today."
+      },
+      {
+        "role": "customer",
+        "author": "Maya Adeyemi",
+        "text": "Honestly it's a mess. We have a spreadsheet of leads, we send from Gmail by hand, and follow-ups depend on who remembers."
+      },
+      {
+        "role": "staff",
+        "author": "Marco Silva",
+        "text": "And what made you look at tools now?"
+      },
+      {
+        "role": "customer",
+        "author": "Maya Adeyemi",
+        "text": "We hired two SDRs. I can't have them copy-pasting all day. The thing I worry about most is spam. A friend's startup burned their main domain with another tool."
+      },
+      {
+        "role": "staff",
+        "author": "Marco Silva",
+        "text": "That's a common worry. We recommend a separate sending domain and low daily volumes."
+      },
+      {
+        "role": "customer",
+        "author": "Maya Adeyemi",
+        "text": "Okay. And price matters, we're 8 people. If it's more than a hundred per seat it's a hard sell to my co-founder."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "e5228b0799bae50b"
+  },
+  {
+    "id": "tk_0055",
+    "source": "support_ticket",
+    "source_id": "tk_0055",
+    "account_id": "acc_008",
+    "language": "en",
+    "started_at": "2026-08-02T16:11:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Ethan Walsh",
+        "text": "Cancel my subscription please. Reply rate is zero because nothing reaches the inbox. Tried everything in your guide."
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "Sorry to see you go. I've scheduled the cancellation for your renewal date."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "f29f8dfd338545cf"
+  },
+  {
+    "id": "tk_0056",
+    "source": "support_ticket",
+    "source_id": "tk_0056",
+    "account_id": "acc_028",
+    "language": "en",
+    "started_at": "2026-08-02T16:45:00.000Z",
+    "status": "open",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Samuel Doyle",
+        "text": "Sequence stuck on 'scheduling' for 2 hours now, nothing goes out. Help please"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "6bc11fa995dc0734"
+  },
+  {
+    "id": "tk_0057",
+    "source": "support_ticket",
+    "source_id": "tk_0057",
+    "account_id": "acc_007",
+    "language": "en",
+    "started_at": "2026-08-03T07:18:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Hannah Reyes",
+        "text": "I want to cancel but the button says 'contact us'. Why can't I just cancel?"
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "Annual plans are cancelled by our team. I've done it for you."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "2f2258f0885958ab"
+  },
+  {
+    "id": "tk_0058",
+    "source": "support_ticket",
+    "source_id": "tk_0058",
+    "account_id": "acc_010",
+    "language": "en",
+    "started_at": "2026-08-04T09:01:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Ryan Doyle",
+        "text": "I was charged €1,188 for an annual renewal. I thought I was on monthly! Nobody reminded me."
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "Your plan was annual from the start. We send a reminder 30 days before, but it may have gone to the previous admin."
+      },
+      {
+        "role": "customer",
+        "author": "Ryan Doyle",
+        "text": "Then you need to send it to all admins. I want a refund."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "a86c518610b6ea6d"
+  },
+  {
+    "id": "tk_0059",
+    "source": "support_ticket",
+    "source_id": "tk_0059",
+    "account_id": "acc_042",
+    "language": "en",
+    "started_at": "2026-08-04T12:30:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Samuel Okafor",
+        "text": "Can't find any contacts at companies under 10 people. Is the database only for bigger companies?"
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "Small companies are less covered, yes. It's on the data roadmap."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "2bc9b8130706deed"
+  },
+  {
+    "id": "tk_0060",
+    "source": "support_ticket",
+    "source_id": "tk_0060",
+    "account_id": "acc_076",
+    "language": "nl",
+    "started_at": "2026-08-04T14:42:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Sanne Bakker",
+        "text": "Mijn LinkedIn-stappen worden overgeslagen sinds de update van gisteren."
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "Bedankt, we kijken ernaar."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "54bee3405539a852"
+  },
+  {
+    "id": "call_0016",
+    "source": "sales_call",
+    "source_id": "call_0016",
+    "account_id": "acc_004",
+    "language": "en",
+    "started_at": "2026-08-04T15:43:00.000Z",
+    "status": "closed",
+    "title": "Onboarding call: Ironbark Consulting",
+    "messages": [
+      {
+        "role": "staff",
+        "author": "Kevin Dumont",
+        "text": "Let's connect your mailbox first."
+      },
+      {
+        "role": "customer",
+        "author": "Olivia Fischer",
+        "text": "I tried yesterday, it asked for admin approval and I'm not admin. I gave up."
+      },
+      {
+        "role": "staff",
+        "author": "Kevin Dumont",
+        "text": "Your IT admin needs to approve once. I'll send them the link."
+      },
+      {
+        "role": "customer",
+        "author": "Olivia Fischer",
+        "text": "Then the import. My CSV has first and last name in one column, is that a problem?"
+      },
+      {
+        "role": "staff",
+        "author": "Kevin Dumont",
+        "text": "Yes, you'll need to split it, otherwise first-name variables will show the full name."
+      },
+      {
+        "role": "customer",
+        "author": "Olivia Fischer",
+        "text": "Would be nice if the import split it for me."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "21d74b18982de263"
+  },
+  {
+    "id": "tk_0061",
+    "source": "support_ticket",
+    "source_id": "tk_0061",
+    "account_id": "acc_002",
+    "language": "en",
+    "started_at": "2026-08-05T08:22:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Noah Hughes",
+        "text": "The constant disconnects are killing us. Two sales reps, both reconnecting every morning. We'll look at other tools if this isn't fixed soon."
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "Fair. The fix ships in the next two weeks. I'll update you personally."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "655eedadce1954b8"
+  },
+  {
+    "id": "tk_0062",
+    "source": "support_ticket",
+    "source_id": "tk_0062",
+    "account_id": "acc_023",
+    "language": "en",
+    "started_at": "2026-08-05T11:38:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "James Reyes",
+        "text": "Your help center articles are out of date. Screenshots show the old menu."
+      },
+      {
+        "role": "staff",
+        "author": "Tom",
+        "text": "Thanks, the docs team is updating them this month."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "4dddc9bad91705e1"
+  },
+  {
+    "id": "slack_1785929940_654441",
+    "source": "internal_discussion",
+    "source_id": "1785929940.654441",
+    "account_id": "acc_054",
+    "language": "en",
+    "started_at": "2026-08-05T11:39:00.654Z",
+    "status": "closed",
+    "title": "Team chat #customer-feedback",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Ines",
+        "text": "Credits again. Customer thought 'enrich list' was free because 'search' is. Burned 800 credits on day one."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "a15a854d29e52208"
+  },
+  {
+    "id": "tk_0063",
+    "source": "support_ticket",
+    "source_id": "tk_0063",
+    "account_id": "acc_023",
+    "language": "en",
+    "started_at": "2026-08-05T15:40:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Ryan Lindqvist",
+        "text": "google workspace keeps saying 'reconnect your mailbox'. annoying."
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "Sorry! Your admin may need to approve the app for the whole domain. Here's how."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "d5b3e1a9630463a9"
+  },
+  {
+    "id": "tk_0064",
+    "source": "support_ticket",
+    "source_id": "tk_0064",
+    "account_id": "acc_009",
+    "language": "en",
+    "started_at": "2026-08-08T07:57:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Hannah Okafor",
+        "text": "My Outlook mailbox disconnects every 2 or 3 days. I have to reconnect it each time and my sequences pause in between."
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "Known issue with Microsoft sign-in tokens. A fix is being tested."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "cc155b5def66536b"
+  },
+  {
+    "id": "tk_0065",
+    "source": "support_ticket",
+    "source_id": "tk_0065",
+    "account_id": "acc_053",
+    "language": "en",
+    "started_at": "2026-08-09T07:46:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Ryan Adeyemi",
+        "text": "Need to change the signature in 40 steps across 12 sequences. Is there any bulk edit? Doing it one by one takes hours."
+      },
+      {
+        "role": "staff",
+        "author": "Tom",
+        "text": "No bulk edit yet. Tip: use a snippet for the signature next time, then one change updates all."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "53c4603dd3536202"
+  },
+  {
+    "id": "tk_0066",
+    "source": "support_ticket",
+    "source_id": "tk_0066",
+    "account_id": "acc_028",
+    "language": "en",
+    "started_at": "2026-08-10T14:14:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Noah Walsh",
+        "text": "Emails sent from sequences don't show up in our CRM timeline. Our sales manager can't see what reps are doing."
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "Activity sync is on per sequence. I've turned it on for all of yours."
+      },
+      {
+        "role": "customer",
+        "author": "Noah Walsh",
+        "text": "Thanks. Why is it off by default though"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "985d4a7327ac6315"
+  },
+  {
+    "id": "call_0017",
+    "source": "sales_call",
+    "source_id": "call_0017",
+    "account_id": "acc_002",
+    "language": "en",
+    "started_at": "2026-08-12T16:34:00.000Z",
+    "status": "closed",
+    "title": "Cancellation call: Velvet Logistics",
+    "messages": [
+      {
+        "role": "staff",
+        "author": "Aisha Benali",
+        "text": "What would have made you stay?"
+      },
+      {
+        "role": "customer",
+        "author": "Noah Hughes",
+        "text": "Two of us got LinkedIn restrictions in the same month. That's our main channel. We can't take that risk again."
+      },
+      {
+        "role": "customer",
+        "author": "Noah Hughes",
+        "text": "The tool should have slowed down by itself when LinkedIn started warning us."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "c3203beda12d6ec0"
+  },
+  {
+    "id": "tk_0067",
+    "source": "support_ticket",
+    "source_id": "tk_0067",
+    "account_id": "acc_051",
+    "language": "en",
+    "started_at": "2026-08-14T14:19:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Daniel Hughes",
+        "text": "We send 400 emails a day from one mailbox and everything goes to spam now. Should we limit it? The tool never warned us."
+      },
+      {
+        "role": "staff",
+        "author": "Tom",
+        "text": "We recommend under 50 a day per mailbox. You're right that the tool should warn. I'll pass it on."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "c2c8b7ad590b1f6f"
+  },
+  {
+    "id": "tk_0068",
+    "source": "support_ticket",
+    "source_id": "tk_0068",
+    "account_id": "acc_012",
+    "language": "en",
+    "started_at": "2026-08-15T12:51:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "James Doyle",
+        "text": "Our legal team says every email must have an unsubscribe link. Can I add one automatically to all steps?"
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "Yes, under Settings, Compliance. It adds a footer to every step."
+      },
+      {
+        "role": "customer",
+        "author": "James Doyle",
+        "text": "Great. Would be nice if it was on by default for EU contacts."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "5a63aab2811bbeb9"
+  },
+  {
+    "id": "tk_0069",
+    "source": "support_ticket",
+    "source_id": "tk_0069",
+    "account_id": "acc_006",
+    "language": "en",
+    "started_at": "2026-08-16T09:37:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Noah Okafor",
+        "text": "The sync overwrote phone numbers in our CRM with empty values."
+      },
+      {
+        "role": "staff",
+        "author": "Leila",
+        "text": "That's a bug when a field is empty here. Fixed now, and I'll help restore the data."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "eebf64f8f9c86e66"
+  },
+  {
+    "id": "tk_0070",
+    "source": "support_ticket",
+    "source_id": "tk_0070",
+    "account_id": "acc_003",
+    "language": "en",
+    "started_at": "2026-08-17T08:03:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Daniel Patel",
+        "text": "AI writer keeps making emails longer than I asked. I said 80 words, got 200."
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "Thanks, the length setting isn't strict enough yet. Reported."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "76741cfbf2b7c27c"
+  },
+  {
+    "id": "slack_1786964460_352280",
+    "source": "internal_discussion",
+    "source_id": "1786964460.352280",
+    "account_id": "acc_002",
+    "language": "en",
+    "started_at": "2026-08-17T11:01:00.352Z",
+    "status": "closed",
+    "title": "Team chat #customer-feedback",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Kevin Dumont",
+        "text": "Churn reason on exit form: 'AI emails hurt our reply rate, went back to writing by hand, don't need the plan anymore'"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "6692d802ed3ce082"
+  },
+  {
+    "id": "slack_1787040000_372317",
+    "source": "internal_discussion",
+    "source_id": "1787040000.372317",
+    "account_id": "acc_007",
+    "language": "en",
+    "started_at": "2026-08-18T08:00:00.372Z",
+    "status": "closed",
+    "title": "Team chat #support-escalations",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Ruth Verbeke",
+        "text": "Outlook disconnects again. 6 customers this morning. Same error as last week."
+      },
+      {
+        "role": "internal",
+        "author": "Chiara Rossi",
+        "text": "eng says the token refresh fix ships next sprint"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "35bc6c700d9155e1"
+  },
+  {
+    "id": "tk_0071",
+    "source": "support_ticket",
+    "source_id": "tk_0071",
+    "account_id": "acc_021",
+    "language": "en",
+    "started_at": "2026-08-18T08:20:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Ethan Hughes",
+        "text": "Is there a template sequence to start from? Building from zero is hard the first time."
+      },
+      {
+        "role": "staff",
+        "author": "Leila",
+        "text": "Yes, the template gallery has 12. It's under New sequence."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "1a02107baec5cba7"
+  },
+  {
+    "id": "slack_1787150820_093206",
+    "source": "internal_discussion",
+    "source_id": "1787150820.093206",
+    "account_id": "acc_077",
+    "language": "nl",
+    "started_at": "2026-08-19T14:47:00.093Z",
+    "status": "closed",
+    "title": "Team chat #customer-feedback",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Ines",
+        "text": "Klant zegt: 'in jullie database vind ik geen enkele tandartspraktijk in Vlaanderen'. Klopt, die niche dekken we slecht."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "4c2d17e0117bbebb"
+  },
+  {
+    "id": "tk_0072",
+    "source": "support_ticket",
+    "source_id": "tk_0072",
+    "account_id": "acc_051",
+    "language": "en",
+    "started_at": "2026-08-19T15:45:00.000Z",
+    "status": "open",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Hannah Okafor",
+        "text": "Where do I give the AI writer info about my product? It keeps describing us wrong"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "f80dfa607e632ad6"
+  },
+  {
+    "id": "tk_0073",
+    "source": "support_ticket",
+    "source_id": "tk_0073",
+    "account_id": "acc_029",
+    "language": "en",
+    "started_at": "2026-08-20T07:04:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Amara Patel",
+        "text": "Login link in the email expired before I clicked it. Third time today."
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "The link lasts 15 minutes. You can also set a password in your profile."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "5ac012a88632660e"
+  },
+  {
+    "id": "tk_0074",
+    "source": "support_ticket",
+    "source_id": "tk_0074",
+    "account_id": "acc_036",
+    "language": "en",
+    "started_at": "2026-08-21T08:26:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Grace Mensah",
+        "text": "Setup call with Marta was super helpful, we launched our first sequence in 30 min."
+      },
+      {
+        "role": "staff",
+        "author": "Marta",
+        "text": "Glad to hear it! I'll let her know."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "4d29cad0c362ac61"
+  },
+  {
+    "id": "tk_0075",
+    "source": "support_ticket",
+    "source_id": "tk_0075",
+    "account_id": "acc_018",
+    "language": "en",
+    "started_at": "2026-08-21T09:11:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Hannah Reyes",
+        "text": "A contact replied on LinkedIn but the email sequence kept going."
+      },
+      {
+        "role": "staff",
+        "author": "Marta",
+        "text": "Replies on one channel don't stop the other yet. We're working on it."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "0382662a5257fb93"
+  },
+  {
+    "id": "tk_0076",
+    "source": "support_ticket",
+    "source_id": "tk_0076",
+    "account_id": "acc_007",
+    "language": "en",
+    "started_at": "2026-08-21T16:42:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Hannah Reyes",
+        "text": "What does the grey dot next to an email mean? Verified or not? I can't find it anywhere."
+      },
+      {
+        "role": "staff",
+        "author": "Leila",
+        "text": "Grey means not verified in the last 90 days. Fair point that it isn't explained, I'll share that."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "e507f2c0ab66295c"
+  },
+  {
+    "id": "tk_0077",
+    "source": "support_ticket",
+    "source_id": "tk_0077",
+    "account_id": "acc_007",
+    "language": "en",
+    "started_at": "2026-08-22T08:55:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Hannah Reyes",
+        "text": "Where is the cancel button? I've looked everywhere. Do I really have to email you?"
+      },
+      {
+        "role": "staff",
+        "author": "Tom",
+        "text": "Cancellation is under Billing, Plan, at the bottom. I can also do it for you."
+      },
+      {
+        "role": "customer",
+        "author": "Hannah Reyes",
+        "text": "It shouldn't be hidden like that."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "08e4fedaf035c86f"
+  },
+  {
+    "id": "tk_0078",
+    "source": "support_ticket",
+    "source_id": "tk_0078",
+    "account_id": "acc_074",
+    "language": "nl",
+    "started_at": "2026-08-23T08:23:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Wouter Maes",
+        "text": "Iemand heeft zich afgemeld maar kreeg toch nog een mail. Hoe kan dat?"
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "De afmelding kwam binnen terwijl de mail al ingepland stond. We bekijken dit."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "c3684fcce2694137"
+  },
+  {
+    "id": "tk_0079",
+    "source": "support_ticket",
+    "source_id": "tk_0079",
+    "account_id": "acc_050",
+    "language": "en",
+    "started_at": "2026-08-23T10:29:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Owen Okafor",
+        "text": "About 1 in 8 emails from my last export bounced. Is that normal?"
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "It's higher than usual. I've asked the data team to re-verify that list."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "271be2e125ea53a0"
+  },
+  {
+    "id": "tk_0080",
+    "source": "support_ticket",
+    "source_id": "tk_0080",
+    "account_id": null,
+    "language": "unknown",
+    "started_at": "2026-08-23T16:49:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Ethan Adeyemi",
+        "text": "Is this the support for the project management app? I can't log in to my boards."
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "I think you're looking for a different company, sorry!"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "a379d4df0ee1dd08"
+  },
+  {
+    "id": "tk_0081",
+    "source": "support_ticket",
+    "source_id": "tk_0081",
+    "account_id": "acc_088",
+    "language": "es",
+    "started_at": "2026-08-24T14:35:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Carmen Delgado",
+        "text": "Todos nuestros correos van a spam desde hace un mes."
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "Lo revisamos juntos. Te mando la guía de configuración."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "9e38d6c5dc6837f2"
+  },
+  {
+    "id": "call_0018",
+    "source": "sales_call",
+    "source_id": "call_0018",
+    "account_id": "acc_006",
+    "language": "en",
+    "started_at": "2026-08-27T07:44:00.000Z",
+    "status": "closed",
+    "title": "Account call: Ivory Labs",
+    "messages": [
+      {
+        "role": "staff",
+        "author": "Ruth Verbeke",
+        "text": "Have you tried the new AI writer?"
+      },
+      {
+        "role": "customer",
+        "author": "Noah Okafor",
+        "text": "Once. It wrote a nice email, but in a voice nobody on our team has. Very American and very excited."
+      },
+      {
+        "role": "customer",
+        "author": "Noah Okafor",
+        "text": "We sell to Belgian accountants. They want short and polite, not 'Hey there!'."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "b9b9df362b92c94d"
+  },
+  {
+    "id": "tk_0082",
+    "source": "support_ticket",
+    "source_id": "tk_0082",
+    "account_id": "acc_012",
+    "language": "en",
+    "started_at": "2026-08-29T09:55:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "James Doyle",
+        "text": "The contact says 'verified' but the email bounced the next day."
+      },
+      {
+        "role": "staff",
+        "author": "Marta",
+        "text": "Thanks, I've reported it so the record gets re-checked."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "a39f32a94479c86f"
+  },
+  {
+    "id": "tk_0083",
+    "source": "support_ticket",
+    "source_id": "tk_0083",
+    "account_id": "acc_007",
+    "language": "en",
+    "started_at": "2026-09-01T10:59:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Hannah Reyes",
+        "text": "I'm a solo founder. €99 a month is a lot when I'm only sending to 300 prospects. Is there a smaller plan?"
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "Starter is our smallest plan. We sometimes run founder discounts, I'll check."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "56b17784864840c2"
+  },
+  {
+    "id": "tk_0084",
+    "source": "support_ticket",
+    "source_id": "tk_0084",
+    "account_id": "acc_012",
+    "language": "en",
+    "started_at": "2026-09-01T13:55:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Hannah Hartley",
+        "text": "Open rate fell from 45% to 12% in a month. Pretty sure we're in spam. How do I check?"
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "Open rates are less reliable now, but a drop that big usually means spam. Try the placement test in Settings."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "340cb16b53a3b4d4"
+  },
+  {
+    "id": "slack_1788333060_724841",
+    "source": "internal_discussion",
+    "source_id": "1788333060.724841",
+    "account_id": "acc_032",
+    "language": "en",
+    "started_at": "2026-09-02T07:11:00.724Z",
+    "status": "closed",
+    "title": "Team chat #customer-feedback",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Jonas",
+        "text": "From an account call: 'we spend the first 10 minutes of every day reconnecting mailboxes'"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "a9b224f842a18a5d"
+  },
+  {
+    "id": "tk_0085",
+    "source": "support_ticket",
+    "source_id": "tk_0085",
+    "account_id": "acc_003",
+    "language": "en",
+    "started_at": "2026-09-02T08:37:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Noah Mensah",
+        "text": "Out of office replies stop my sequences. Half of August my prospects were on holiday so most sequences just died."
+      },
+      {
+        "role": "staff",
+        "author": "Marta",
+        "text": "Out-of-office detection exists but misses some formats. Can you forward an example?"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "9d66ecc7ba8b59fb"
+  },
+  {
+    "id": "tk_0086",
+    "source": "support_ticket",
+    "source_id": "tk_0086",
+    "account_id": "acc_004",
+    "language": "en",
+    "started_at": "2026-09-02T09:01:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Leo Hughes",
+        "text": "I can't search my inbox by company name, only by person."
+      },
+      {
+        "role": "staff",
+        "author": "Leila",
+        "text": "Company search in the inbox is on our list."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "71d1ba8d5e6837ff"
+  },
+  {
+    "id": "tk_0087",
+    "source": "support_ticket",
+    "source_id": "tk_0087",
+    "account_id": "acc_048",
+    "language": "en",
+    "started_at": "2026-09-03T08:17:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "James Patel",
+        "text": "We sell to logistics companies in Sweden and Norway. Search gives me 14 results for a market where there should be hundreds."
+      },
+      {
+        "role": "staff",
+        "author": "Tom",
+        "text": "Our Nordic coverage is thinner than Western Europe, you're right. I've passed this to the data team."
+      },
+      {
+        "role": "customer",
+        "author": "James Patel",
+        "text": "Then I can't really use the database for my main market. Is it on the roadmap?"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "7b2e236275c8be85"
+  },
+  {
+    "id": "slack_1788441660_274476",
+    "source": "internal_discussion",
+    "source_id": "1788441660.274476",
+    "account_id": "acc_046",
+    "language": "en",
+    "started_at": "2026-09-03T13:21:00.274Z",
+    "status": "closed",
+    "title": "Team chat #customer-feedback",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Jonas",
+        "text": "AI writer feedback from 3 calls today, same theme: 'sounds like every other AI email'. People like the speed, not the voice."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "cd175b607e81131d"
+  },
+  {
+    "id": "tk_0088",
+    "source": "support_ticket",
+    "source_id": "tk_0088",
+    "account_id": "acc_035",
+    "language": "en",
+    "started_at": "2026-09-04T12:05:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Chloe Reyes",
+        "text": "."
+      }
+    ],
+    "noise": {
+      "is_noise": true,
+      "reason": "empty"
+    },
+    "content_hash": "9efcbdb9727b31b3"
+  },
+  {
+    "id": "tk_0089",
+    "source": "support_ticket",
+    "source_id": "tk_0089",
+    "account_id": "acc_025",
+    "language": "en",
+    "started_at": "2026-09-04T15:19:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Olivia Hughes",
+        "text": "Why did our invoice go up? We didn't add anyone."
+      },
+      {
+        "role": "staff",
+        "author": "Leila",
+        "text": "A seat was added when a colleague accepted an invite on the 3rd. Shall I remove it?"
+      },
+      {
+        "role": "customer",
+        "author": "Olivia Hughes",
+        "text": "Yes please. Adding a seat should ask the admin first."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "14eb5754702b7a40"
+  },
+  {
+    "id": "tk_0090",
+    "source": "support_ticket",
+    "source_id": "tk_0090",
+    "account_id": "acc_011",
+    "language": "en",
+    "started_at": "2026-09-05T10:44:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Daniel Brooks",
+        "text": "Does adding a link in the first email send it to spam? Our marketing team says yes, sales says no. Who's right"
+      },
+      {
+        "role": "staff",
+        "author": "Leila",
+        "text": "Links in the first email can lower placement, especially shortened ones. We have a guide on it."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "97bb36189c1c63c8"
+  },
+  {
+    "id": "tk_0091",
+    "source": "support_ticket",
+    "source_id": "tk_0091",
+    "account_id": "acc_029",
+    "language": "en",
+    "started_at": "2026-09-07T10:11:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Amara Patel",
+        "text": "My sequence paused itself and nobody told me. I lost a full week of sending before I noticed."
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "It paused because the mailbox disconnected. We should have notified you, sorry."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "7ceef62df84db889"
+  },
+  {
+    "id": "slack_1788857400_916179",
+    "source": "internal_discussion",
+    "source_id": "1788857400.916179",
+    "account_id": "acc_028",
+    "language": "en",
+    "started_at": "2026-09-08T08:50:00.916Z",
+    "status": "closed",
+    "title": "Team chat #support-escalations",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Ines",
+        "text": "Escalation: AI writer invented a partnership between the prospect and a competitor. Customer caught it after sending. Very upset."
+      },
+      {
+        "role": "internal",
+        "author": "Aisha Benali",
+        "text": "flagging to the AI team now"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "36aa08aad1ac94ba"
+  },
+  {
+    "id": "call_0019",
+    "source": "sales_call",
+    "source_id": "call_0019",
+    "account_id": "acc_041",
+    "language": "en",
+    "started_at": "2026-09-08T12:37:00.000Z",
+    "status": "closed",
+    "title": "Product demo: Ironbark Legal",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Maya Adeyemi",
+        "text": "Before we go further: where is the data stored, and can we get single sign-on?"
+      },
+      {
+        "role": "staff",
+        "author": "Kevin Dumont",
+        "text": "Data is stored in the EU. SSO is on the Scale plan."
+      },
+      {
+        "role": "customer",
+        "author": "Maya Adeyemi",
+        "text": "Okay. And permissions. Our SDRs shouldn't be able to export the whole database."
+      },
+      {
+        "role": "staff",
+        "author": "Kevin Dumont",
+        "text": "Today members can export. Granular roles are on the roadmap."
+      },
+      {
+        "role": "customer",
+        "author": "Maya Adeyemi",
+        "text": "That's important for us. Our security team will ask."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "395b65f6374a0de1"
+  },
+  {
+    "id": "slack_1788879420_456725",
+    "source": "internal_discussion",
+    "source_id": "1788879420.456725",
+    "account_id": "acc_034",
+    "language": "en",
+    "started_at": "2026-09-08T14:57:00.456Z",
+    "status": "closed",
+    "title": "Team chat #support-escalations",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Kevin Dumont",
+        "text": "3 customers with LinkedIn restrictions this week. All were sending 30+ invites a day."
+      },
+      {
+        "role": "internal",
+        "author": "Aisha Benali",
+        "text": "Should our defaults be lower? One of them said 'your defaults got me banned'"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "8cd82b64a854572b"
+  },
+  {
+    "id": "slack_1788886500_991861",
+    "source": "internal_discussion",
+    "source_id": "1788886500.991861",
+    "account_id": "acc_018",
+    "language": "en",
+    "started_at": "2026-09-08T16:55:00.991Z",
+    "status": "closed",
+    "title": "Team chat #sales-floor",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Marta",
+        "text": "Founders keep saying Starter is too expensive for one person. Lost 4 trials to cheaper tools this month."
+      },
+      {
+        "role": "internal",
+        "author": "Chiara Rossi",
+        "text": "same. a solo plan would close a lot of these"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "f3b1d640551cf519"
+  },
+  {
+    "id": "tk_0092",
+    "source": "support_ticket",
+    "source_id": "tk_0092",
+    "account_id": "acc_049",
+    "language": "en",
+    "started_at": "2026-09-10T14:47:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Priya Nakamura",
+        "text": "How do I copy a sequence to my colleague's account? We want the same one for both of us."
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "Sequences can only be shared on the Growth plan and above."
+      },
+      {
+        "role": "customer",
+        "author": "Priya Nakamura",
+        "text": "Hm. Copy paste it is then."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "7a5a8a6fb1f4c8b8"
+  },
+  {
+    "id": "slack_1789123860_586366",
+    "source": "internal_discussion",
+    "source_id": "1789123860.586366",
+    "account_id": "acc_027",
+    "language": "en",
+    "started_at": "2026-09-11T10:51:00.586Z",
+    "status": "closed",
+    "title": "Team chat #support-escalations",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Sven Aerts",
+        "text": "Several customers say the app is slow today, contacts page and inbox mostly. Status page says all green, which doesn't help."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "34fa2e7ce85b5956"
+  },
+  {
+    "id": "tk_0093",
+    "source": "support_ticket",
+    "source_id": "tk_0093",
+    "account_id": null,
+    "language": "unknown",
+    "started_at": "2026-09-12T11:10:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Zoe Walsh",
+        "text": "Hi, I saw you're hiring an SDR. Can I send my CV here?"
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "Thanks for your interest! Please apply through our careers page."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "0b7e7c4bb2781c64"
+  },
+  {
+    "id": "tk_0094",
+    "source": "support_ticket",
+    "source_id": "tk_0094",
+    "account_id": "acc_071",
+    "language": "nl",
+    "started_at": "2026-09-12T13:09:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Eva Claes",
+        "text": "Al onze mails komen in de spam terecht. Hebben jullie een test om te zien waarom?"
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "Ja, de plaatsingstest onder Instellingen. Ik stuur je de link."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "494a640f801bb7db"
+  },
+  {
+    "id": "tk_0095",
+    "source": "support_ticket",
+    "source_id": "tk_0095",
+    "account_id": "acc_008",
+    "language": "en",
+    "started_at": "2026-09-12T13:12:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Ethan Walsh",
+        "text": "My credits reset date isn't shown anywhere. When do I get new credits?"
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "On your billing date each month. We'll show it on the credits page."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "b41a7cbcdaa52843"
+  },
+  {
+    "id": "tk_0096",
+    "source": "support_ticket",
+    "source_id": "tk_0096",
+    "account_id": "acc_049",
+    "language": "en",
+    "started_at": "2026-09-14T10:10:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Noah Patel",
+        "text": "I'd love one inbox for email and LinkedIn replies. Now I switch between tabs all day and miss messages."
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "Unified inbox is on our roadmap. I'll add your vote."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "65052e2f832465d9"
+  },
+  {
+    "id": "tk_0097",
+    "source": "support_ticket",
+    "source_id": "tk_0097",
+    "account_id": "acc_062",
+    "language": "fr",
+    "started_at": "2026-09-14T10:18:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Camille Moreau",
+        "text": "Le rédacteur IA écrit en anglais même quand le contact est français. Il faut tout traduire à la main."
+      },
+      {
+        "role": "staff",
+        "author": "Marta",
+        "text": "Vous pouvez choisir la langue dans les réglages de l'étape. On note que ce devrait être automatique."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "c32cd2ae5b79dfa5"
+  },
+  {
+    "id": "tk_0098",
+    "source": "support_ticket",
+    "source_id": "tk_0098",
+    "account_id": "acc_014",
+    "language": "en",
+    "started_at": "2026-09-14T11:50:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Daniel Brooks",
+        "text": "Email went out as 'Hi ,' with no first name. To 80 people. The variable was empty for those contacts."
+      },
+      {
+        "role": "staff",
+        "author": "Marta",
+        "text": "Really sorry. You can set a fallback value, like 'Hi there', in the variable menu."
+      },
+      {
+        "role": "customer",
+        "author": "Daniel Brooks",
+        "text": "Why isn't there a check before sending? This should be blocked."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "2fc82f91fc49f3f5"
+  },
+  {
+    "id": "slack_1789459320_916747",
+    "source": "internal_discussion",
+    "source_id": "1789459320.916747",
+    "account_id": "acc_017",
+    "language": "en",
+    "started_at": "2026-09-15T08:02:00.916Z",
+    "status": "closed",
+    "title": "Team chat #product-requests",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Jonas",
+        "text": "Top request in my calls this month: custom field mapping for the CRM. Heard it 5 times."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "86f918a6996928bd"
+  },
+  {
+    "id": "call_0020",
+    "source": "sales_call",
+    "source_id": "call_0020",
+    "account_id": "acc_002",
+    "language": "en",
+    "started_at": "2026-09-15T15:39:00.000Z",
+    "status": "closed",
+    "title": "Renewal check-in: Velvet Logistics",
+    "messages": [
+      {
+        "role": "staff",
+        "author": "Ruth Verbeke",
+        "text": "Your renewal is next month. How is it going?"
+      },
+      {
+        "role": "customer",
+        "author": "Noah Hughes",
+        "text": "Not great. Since the summer our reply rate halved. We think most emails go to spam."
+      },
+      {
+        "role": "staff",
+        "author": "Ruth Verbeke",
+        "text": "Did you run the placement test?"
+      },
+      {
+        "role": "customer",
+        "author": "Noah Hughes",
+        "text": "Yes, 70% spam at Gmail. We followed your guide, set up the DNS, lowered volumes. Still bad. My boss is asking why we pay for this."
+      },
+      {
+        "role": "staff",
+        "author": "Ruth Verbeke",
+        "text": "Let me get our deliverability specialist on a call this week."
+      },
+      {
+        "role": "customer",
+        "author": "Noah Hughes",
+        "text": "Please do, because right now we're not renewing."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "097e2116cc4a8063"
+  },
+  {
+    "id": "tk_0099",
+    "source": "support_ticket",
+    "source_id": "tk_0099",
+    "account_id": "acc_041",
+    "language": "en",
+    "started_at": "2026-09-16T08:16:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Maya Adeyemi",
+        "text": "Two of my reps contacted the same prospect the same day. Can't the tool warn when someone else already has the contact in a sequence?"
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "There's a 'contact owner' rule you can enable. I'll show you."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "2c28a3926fde5aad"
+  },
+  {
+    "id": "tk_0100",
+    "source": "support_ticket",
+    "source_id": "tk_0100",
+    "account_id": "acc_036",
+    "language": "en",
+    "started_at": "2026-09-16T12:09:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Priya Nakamura",
+        "text": "Adding 500 contacts to a sequence takes several minutes and the page freezes."
+      },
+      {
+        "role": "staff",
+        "author": "Leila",
+        "text": "Large adds run in the background now; refresh after a minute."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "345e291929229dea"
+  },
+  {
+    "id": "tk_0101",
+    "source": "support_ticket",
+    "source_id": "tk_0101",
+    "account_id": "acc_018",
+    "language": "en",
+    "started_at": "2026-09-16T13:30:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Zoe Adeyemi",
+        "text": "Inbox is so slow today. Clicking a reply takes ages to open."
+      },
+      {
+        "role": "staff",
+        "author": "Tom",
+        "text": "We had a slowdown this morning, it's resolved now."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "6b1dfc037aeac0f6"
+  },
+  {
+    "id": "tk_0102",
+    "source": "support_ticket",
+    "source_id": "tk_0102",
+    "account_id": "acc_051",
+    "language": "en",
+    "started_at": "2026-09-17T11:22:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Hannah Okafor",
+        "text": "Just wanted to say the new phone number field is great. Hit rate on our call blocks went up noticeably."
+      },
+      {
+        "role": "staff",
+        "author": "Leila",
+        "text": "Love to hear it, thanks for telling us!"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "04b5f5fa9b48e1c8"
+  },
+  {
+    "id": "tk_0103",
+    "source": "support_ticket",
+    "source_id": "tk_0103",
+    "account_id": "acc_035",
+    "language": "en",
+    "started_at": "2026-09-20T07:50:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Chloe Reyes",
+        "text": "Your health check says my domain is fine but everything lands in spam anyway."
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "The check covers setup, not reputation. Let's look at your sending volume."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "713b0dab71734abd"
+  },
+  {
+    "id": "tk_0104",
+    "source": "support_ticket",
+    "source_id": "tk_0104",
+    "account_id": "acc_059",
+    "language": "fr",
+    "started_at": "2026-09-20T15:03:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Inès Rousseau",
+        "text": "La synchronisation avec notre CRM s'arrête toutes les nuits sans message d'erreur."
+      },
+      {
+        "role": "staff",
+        "author": "Marta",
+        "text": "On regarde les journaux et je reviens vers vous."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "e364126f5c9e7833"
+  },
+  {
+    "id": "tk_0105",
+    "source": "support_ticket",
+    "source_id": "tk_0105",
+    "account_id": "acc_067",
+    "language": "nl",
+    "started_at": "2026-09-21T16:55:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Lieke Peeters",
+        "text": "Ik ben afwezig tot en met vrijdag. Uw e-mail wordt niet doorgestuurd."
+      }
+    ],
+    "noise": {
+      "is_noise": true,
+      "reason": "automated"
+    },
+    "content_hash": "adf7d57d66428555"
+  },
+  {
+    "id": "tk_0106",
+    "source": "support_ticket",
+    "source_id": "tk_0106",
+    "account_id": "acc_053",
+    "language": "en",
+    "started_at": "2026-09-22T14:18:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Ryan Adeyemi",
+        "text": "A prospect replied 'not interested' and still got two follow-ups. He was furious and posted about it on LinkedIn."
+      },
+      {
+        "role": "staff",
+        "author": "Leila",
+        "text": "I'm really sorry. The reply came from a different address than the one we emailed, so it wasn't matched. We're looking at a fix."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "36d06fa2e7a0d6e9"
+  },
+  {
+    "id": "tk_0107",
+    "source": "support_ticket",
+    "source_id": "tk_0107",
+    "account_id": "acc_037",
+    "language": "en",
+    "started_at": "2026-09-22T16:53:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Zoe Carter",
+        "text": "The contacts page takes 15 seconds to load with 20k contacts. Every filter change is another 15 seconds."
+      },
+      {
+        "role": "staff",
+        "author": "Leila",
+        "text": "We know large lists are slow. Improvements are in progress."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "615837ef50c2fed6"
+  },
+  {
+    "id": "tk_0108",
+    "source": "support_ticket",
+    "source_id": "tk_0108",
+    "account_id": "acc_023",
+    "language": "en",
+    "started_at": "2026-09-24T09:11:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "James Reyes",
+        "text": "Search filter for 'healthcare' returns pharma giants only. I need small clinics and dental groups. Is there a way to filter by company size AND sub-industry?"
+      },
+      {
+        "role": "staff",
+        "author": "Leila",
+        "text": "Sub-industry filters aren't available yet. You can combine industry with headcount, which may help."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "5f838bf0ee7ac3ac"
+  },
+  {
+    "id": "tk_0109",
+    "source": "support_ticket",
+    "source_id": "tk_0109",
+    "account_id": "acc_042",
+    "language": "en",
+    "started_at": "2026-09-24T12:02:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Ryan Lindqvist",
+        "text": "Half the LinkedIn steps show 'skipped' with no reason. The contacts have LinkedIn profiles, I checked."
+      },
+      {
+        "role": "staff",
+        "author": "Leila",
+        "text": "Skips happen when the extension is closed when the step is due. We'll add the reason to the log."
+      },
+      {
+        "role": "customer",
+        "author": "Ryan Lindqvist",
+        "text": "So I need to keep my browser open all day?"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "aeb698e2e75a6e3d"
+  },
+  {
+    "id": "tk_0110",
+    "source": "support_ticket",
+    "source_id": "tk_0110",
+    "account_id": "acc_040",
+    "language": "en",
+    "started_at": "2026-09-24T13:44:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Noah Hartley",
+        "text": "Sync status says 'error 429' since yesterday. What does that mean and what do I do?"
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "Your CRM is limiting how many requests we send. It retries by itself; I've slowed the sync for your account."
+      },
+      {
+        "role": "customer",
+        "author": "Noah Hartley",
+        "text": "Would help if the error said that in plain words"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "11a88ddaa643eaf0"
+  },
+  {
+    "id": "tk_0111",
+    "source": "support_ticket",
+    "source_id": "tk_0111",
+    "account_id": "acc_024",
+    "language": "en",
+    "started_at": "2026-09-25T07:11:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Samuel Brooks",
+        "text": "Hi, I exported 200 contacts from the database last week and 31 of them bounced. That's way too many, my domain is going to get burned."
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "Sorry about that. Can you share the list name? I'll check when those emails were last verified."
+      },
+      {
+        "role": "customer",
+        "author": "Samuel Brooks",
+        "text": "Fintech CFOs Benelux. Most bounces are people who left their company months ago."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "9f6a6d3d9520dd84"
+  },
+  {
+    "id": "tk_0112",
+    "source": "support_ticket",
+    "source_id": "tk_0112",
+    "account_id": "acc_023",
+    "language": "en",
+    "started_at": "2026-09-25T08:24:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Ryan Lindqvist",
+        "text": "Saved a sequence, got a spinner, then it said 'something went wrong'. Lost 20 minutes of edits."
+      },
+      {
+        "role": "staff",
+        "author": "Marta",
+        "text": "Sorry. Autosave is coming so this won't happen again."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "b539a5e14babd9cf"
+  },
+  {
+    "id": "tk_0113",
+    "source": "support_ticket",
+    "source_id": "tk_0113",
+    "account_id": "acc_042",
+    "language": "en",
+    "started_at": "2026-09-25T12:50:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Daniel Doyle",
+        "text": "Can the AI writer use the prospect's latest LinkedIn post? That would make it less generic."
+      },
+      {
+        "role": "staff",
+        "author": "Leila",
+        "text": "That's being explored. I've added your vote."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "27be546c633ea428"
+  },
+  {
+    "id": "slack_1790349180_803924",
+    "source": "internal_discussion",
+    "source_id": "1790349180.803924",
+    "account_id": "acc_009",
+    "language": "en",
+    "started_at": "2026-09-25T15:13:00.803Z",
+    "status": "closed",
+    "title": "Team chat #product-requests",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Aisha Benali",
+        "text": "Managers keep asking for a team dashboard: meetings booked per rep per week. They export to spreadsheets today."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "091802bd89877d7c"
+  },
+  {
+    "id": "tk_0114",
+    "source": "support_ticket",
+    "source_id": "tk_0114",
+    "account_id": "acc_046",
+    "language": "en",
+    "started_at": "2026-09-27T14:56:00.000Z",
+    "status": "open",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Amara Patel",
+        "text": "Spam again. Third ticket about this. Please escalate."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "57c40381ad5e7cdc"
+  },
+  {
+    "id": "call_0021",
+    "source": "sales_call",
+    "source_id": "call_0021",
+    "account_id": "acc_031",
+    "language": "en",
+    "started_at": "2026-09-28T14:07:00.000Z",
+    "status": "closed",
+    "title": "Account call: Copperline Systems",
+    "messages": [
+      {
+        "role": "staff",
+        "author": "Nadia Peeters",
+        "text": "You've been using the AI writer for a month. Thoughts?"
+      },
+      {
+        "role": "customer",
+        "author": "Amara Adeyemi",
+        "text": "Mixed. For the first email it's decent. For follow-ups it repeats the first email in different words, which prospects notice."
+      },
+      {
+        "role": "customer",
+        "author": "Amara Adeyemi",
+        "text": "Also it doesn't know our product. It writes about 'streamlining workflows' and we sell forklifts."
+      },
+      {
+        "role": "staff",
+        "author": "Nadia Peeters",
+        "text": "You can add a product description in the writer settings."
+      },
+      {
+        "role": "customer",
+        "author": "Amara Adeyemi",
+        "text": "I didn't know that. That should be part of setup, not hidden."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "3b10c5d7fecf89ce"
+  },
+  {
+    "id": "call_0022",
+    "source": "sales_call",
+    "source_id": "call_0022",
+    "account_id": "acc_003",
+    "language": "en",
+    "started_at": "2026-09-28T15:50:00.000Z",
+    "status": "closed",
+    "title": "Discovery call: Pebble Legal",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "James Lindqvist",
+        "text": "Our current tool keeps sending follow-ups after people reply from their phone. Different email alias, so it isn't detected."
+      },
+      {
+        "role": "customer",
+        "author": "James Lindqvist",
+        "text": "We had a prospect reply 'stop emailing me' and get two more. That's the reason we're looking."
+      },
+      {
+        "role": "staff",
+        "author": "Marco Silva",
+        "text": "We match replies on the thread, not only the address, so aliases are covered."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "d14a5e8de844e57f"
+  },
+  {
+    "id": "tk_0115",
+    "source": "support_ticket",
+    "source_id": "tk_0115",
+    "account_id": "acc_065",
+    "language": "fr",
+    "started_at": "2026-09-28T16:11:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Sarah Girard",
+        "text": "Je suis absent jusqu'au 2 septembre. Votre message sera traité à mon retour."
+      }
+    ],
+    "noise": {
+      "is_noise": true,
+      "reason": "automated"
+    },
+    "content_hash": "990005c44d9cc2bd"
+  },
+  {
+    "id": "tk_0116",
+    "source": "support_ticket",
+    "source_id": "tk_0116",
+    "account_id": "acc_031",
+    "language": "en",
+    "started_at": "2026-09-30T08:06:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Amara Patel",
+        "text": "hi"
+      }
+    ],
+    "noise": {
+      "is_noise": true,
+      "reason": "empty"
+    },
+    "content_hash": "951330f92684c660"
+  },
+  {
+    "id": "slack_1790764380_313014",
+    "source": "internal_discussion",
+    "source_id": "1790764380.313014",
+    "account_id": "acc_035",
+    "language": "en",
+    "started_at": "2026-09-30T10:33:00.313Z",
+    "status": "closed",
+    "title": "Team chat #customer-feedback",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Ruth Verbeke",
+        "text": "Customer sent a list of 50 contacts where 12 had left their company. Asking for credits back and 'a database that's actually up to date'"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "1677bd21ea1c6c36"
+  },
+  {
+    "id": "call_0023",
+    "source": "sales_call",
+    "source_id": "call_0023",
+    "account_id": "acc_022",
+    "language": "en",
+    "started_at": "2026-09-30T15:22:00.000Z",
+    "status": "closed",
+    "title": "Account call: Northgate Software",
+    "messages": [
+      {
+        "role": "staff",
+        "author": "Marco Silva",
+        "text": "How is the team finding the AI writer?"
+      },
+      {
+        "role": "customer",
+        "author": "Leo Adeyemi",
+        "text": "The juniors love it. They used to stare at a blank page. Now they edit a draft and send."
+      },
+      {
+        "role": "customer",
+        "author": "Leo Adeyemi",
+        "text": "My only ask: let me save our own examples so it learns our style. Right now every draft starts from zero."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "7847b125651c4358"
+  },
+  {
+    "id": "tk_0117",
+    "source": "support_ticket",
+    "source_id": "tk_0117",
+    "account_id": "acc_042",
+    "language": "en",
+    "started_at": "2026-09-30T15:44:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Samuel Okafor",
+        "text": "I opened a ticket 4 days ago and got no answer. For a paid tool that's not ok."
+      },
+      {
+        "role": "staff",
+        "author": "Tom",
+        "text": "You're right, sorry. We had a backlog. Here's the answer to your original question."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "35d7a8139e3fc304"
+  },
+  {
+    "id": "tk_0118",
+    "source": "support_ticket",
+    "source_id": "tk_0118",
+    "account_id": "acc_045",
+    "language": "en",
+    "started_at": "2026-10-01T08:50:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Amara Fischer",
+        "text": "I have 6 sequences running and no idea which one actually books meetings. The stats show opens and replies but not meetings."
+      },
+      {
+        "role": "staff",
+        "author": "Tom",
+        "text": "Meetings are tracked if you mark the reply as 'meeting booked'. I know it's manual."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "fa282b7bdde2d93f"
+  },
+  {
+    "id": "slack_1790853660_416783",
+    "source": "internal_discussion",
+    "source_id": "1790853660.416783",
+    "account_id": "acc_064",
+    "language": "fr",
+    "started_at": "2026-10-01T11:21:00.416Z",
+    "status": "closed",
+    "title": "Team chat #customer-feedback",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Jonas",
+        "text": "Retour client FR : 'la moitié de nos mails arrivent en spam, on hésite à continuer'"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "58a2e6fdb68ec629"
+  },
+  {
+    "id": "tk_0119",
+    "source": "support_ticket",
+    "source_id": "tk_0119",
+    "account_id": "acc_031",
+    "language": "en",
+    "started_at": "2026-10-01T12:14:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Amara Patel",
+        "text": "Can I downgrade mid-year on an annual plan?"
+      },
+      {
+        "role": "staff",
+        "author": "Leila",
+        "text": "Downgrades apply at renewal on annual plans."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "7a633e8a55b50e5e"
+  },
+  {
+    "id": "tk_0120",
+    "source": "support_ticket",
+    "source_id": "tk_0120",
+    "account_id": "acc_062",
+    "language": "fr",
+    "started_at": "2026-10-01T15:05:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Camille Moreau",
+        "text": "Beaucoup de contacts ont changé d'entreprise et la base ne le sait pas."
+      },
+      {
+        "role": "staff",
+        "author": "Marta",
+        "text": "Merci, je transmets à l'équipe data."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "19087fa83bbcabf3"
+  },
+  {
+    "id": "tk_0121",
+    "source": "support_ticket",
+    "source_id": "tk_0121",
+    "account_id": "acc_020",
+    "language": "en",
+    "started_at": "2026-10-02T09:07:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "James Brooks",
+        "text": "I want my team lead to see all reps' sequences without being admin. Is there a manager role?"
+      },
+      {
+        "role": "staff",
+        "author": "Tom",
+        "text": "Not yet. Today it's admin or member. I've added your vote."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "2ff788d9ceef8cc6"
+  },
+  {
+    "id": "tk_0122",
+    "source": "support_ticket",
+    "source_id": "tk_0122",
+    "account_id": "acc_046",
+    "language": "en",
+    "started_at": "2026-10-02T11:08:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Amara Patel",
+        "text": "We're a two person team. Do you have a startup discount?"
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "We have a startup program for the first year. I'll send details."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "b950d94492d8e409"
+  },
+  {
+    "id": "tk_0123",
+    "source": "support_ticket",
+    "source_id": "tk_0123",
+    "account_id": "acc_011",
+    "language": "en",
+    "started_at": "2026-10-03T16:52:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Daniel Brooks",
+        "text": "When a prospect replies, can you create a deal in the CRM automatically? Right now my reps do it by hand and forget half."
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "Not today, but you can do it with our webhook and an automation tool."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "f7c0c91950190d00"
+  },
+  {
+    "id": "tk_0124",
+    "source": "support_ticket",
+    "source_id": "tk_0124",
+    "account_id": "acc_023",
+    "language": "en",
+    "started_at": "2026-10-04T12:30:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "James Reyes",
+        "text": "Search keeps spinning when I add more than 3 filters. After a minute it just shows nothing. Chrome, latest version."
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "Thanks, we can reproduce it with 4+ filters. Engineering is on it."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "991055946b3a17d2"
+  },
+  {
+    "id": "tk_0125",
+    "source": "support_ticket",
+    "source_id": "tk_0125",
+    "account_id": "acc_012",
+    "language": "en",
+    "started_at": "2026-10-04T16:47:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Daniel Nakamura",
+        "text": "Our invoice is missing our VAT number so our accountant can't book it. Can you resend?"
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "Done. You can add the VAT number in Billing so it appears on future invoices."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "e050dfc3f566c3f7"
+  },
+  {
+    "id": "slack_1791186780_955324",
+    "source": "internal_discussion",
+    "source_id": "1791186780.955324",
+    "account_id": "acc_001",
+    "language": "en",
+    "started_at": "2026-10-05T07:53:00.955Z",
+    "status": "closed",
+    "title": "Team chat #customer-feedback",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Sven Aerts",
+        "text": "Customer call: 'we're paying for a tool that sends our emails to spam'. Renewal in 3 weeks, at risk."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "71b13ef18fa8b4e9"
+  },
+  {
+    "id": "slack_1791195420_951854",
+    "source": "internal_discussion",
+    "source_id": "1791195420.951854",
+    "account_id": "acc_022",
+    "language": "en",
+    "started_at": "2026-10-05T10:17:00.951Z",
+    "status": "closed",
+    "title": "Team chat #sales-floor",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Ruth Verbeke",
+        "text": "closed a 6 seat deal, the AI writer demo did it. CEO said 'my team will actually send follow-ups now'"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "9ba5658167d744a8"
+  },
+  {
+    "id": "tk_0126",
+    "source": "support_ticket",
+    "source_id": "tk_0126",
+    "account_id": "acc_065",
+    "language": "fr",
+    "started_at": "2026-10-05T10:59:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Antoine Rousseau",
+        "text": "Bonjour, j'ai reçu une facture alors que j'avais annulé en août. Pouvez-vous vérifier ?"
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "Bonjour, l'annulation n'avait pas été confirmée. Je vous rembourse et je clôture le compte."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "d38dd5ae3e21f941"
+  },
+  {
+    "id": "tk_0127",
+    "source": "support_ticket",
+    "source_id": "tk_0127",
+    "account_id": "acc_033",
+    "language": "en",
+    "started_at": "2026-10-05T15:12:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Ethan Brooks",
+        "text": "Is there a calendar integration so meetings booked from emails are counted?"
+      },
+      {
+        "role": "staff",
+        "author": "Tom",
+        "text": "Not yet. You can mark replies as 'meeting booked' manually."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "25a0eb9cfb5dced8"
+  },
+  {
+    "id": "tk_0128",
+    "source": "support_ticket",
+    "source_id": "tk_0128",
+    "account_id": "acc_045",
+    "language": "en",
+    "started_at": "2026-10-07T12:33:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Amara Fischer",
+        "text": "Can I send one sequence from 3 mailboxes, rotating? To spread volume."
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "Mailbox rotation is available on Scale."
+      },
+      {
+        "role": "customer",
+        "author": "Amara Fischer",
+        "text": "We're on Growth and can't justify Scale just for that."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "639f66621d63180a"
+  },
+  {
+    "id": "slack_1791456960_692017",
+    "source": "internal_discussion",
+    "source_id": "1791456960.692017",
+    "account_id": "acc_026",
+    "language": "en",
+    "started_at": "2026-10-08T10:56:00.692Z",
+    "status": "closed",
+    "title": "Team chat #customer-feedback",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Marta",
+        "text": "Customer posted a review saying our cancel flow is a 'dark pattern'. They needed 3 emails to cancel."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "8d860e2952f05eb0"
+  },
+  {
+    "id": "slack_1791550020_556434",
+    "source": "internal_discussion",
+    "source_id": "1791550020.556434",
+    "account_id": "acc_006",
+    "language": "en",
+    "started_at": "2026-10-09T12:47:00.556Z",
+    "status": "closed",
+    "title": "Team chat #customer-feedback",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Marta",
+        "text": "Mid-market prospect's legal team wants proof that unsubscribes are honored within 24h. We don't have a report for that."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "ea3a10a4794d286a"
+  },
+  {
+    "id": "tk_0129",
+    "source": "support_ticket",
+    "source_id": "tk_0129",
+    "account_id": "acc_011",
+    "language": "en",
+    "started_at": "2026-10-10T12:15:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Daniel Brooks",
+        "text": "My LinkedIn is restricted for a week. That's my main channel. I'm scared to turn the LinkedIn steps back on."
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "I'm sorry. We'll review your settings so it doesn't happen again."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "302c098ccaa205fd"
+  },
+  {
+    "id": "tk_0130",
+    "source": "support_ticket",
+    "source_id": "tk_0130",
+    "account_id": "acc_008",
+    "language": "en",
+    "started_at": "2026-10-10T14:08:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Ethan Walsh",
+        "text": "Can I pause LinkedIn steps for all sequences at once? LinkedIn warned me again."
+      },
+      {
+        "role": "staff",
+        "author": "Leila",
+        "text": "There's no global pause yet. You can pause each sequence."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "1d4b81928049f092"
+  },
+  {
+    "id": "tk_0131",
+    "source": "support_ticket",
+    "source_id": "tk_0131",
+    "account_id": "acc_085",
+    "language": "de",
+    "started_at": "2026-10-13T08:53:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Jonas Hofmann",
+        "text": "Unsere Mails landen bei fast allen Empfängern im Spam. Gibt es eine Möglichkeit, das Postfach aufzuwärmen?"
+      },
+      {
+        "role": "staff",
+        "author": "Leila",
+        "text": "Eine Aufwärmfunktion gibt es noch nicht. Ich schicke Ihnen unseren Leitfaden."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "d51a742611b5e96d"
+  },
+  {
+    "id": "tk_0132",
+    "source": "support_ticket",
+    "source_id": "tk_0132",
+    "account_id": "acc_019",
+    "language": "en",
+    "started_at": "2026-10-13T11:31:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Leo Nakamura",
+        "text": "I don't understand the difference between a delay and a wait condition. I set up a sequence and step 2 went out the same minute as step 1."
+      },
+      {
+        "role": "staff",
+        "author": "Tom",
+        "text": "A delay counts from the previous step, a wait condition waits for an event. Step 2 had 0 days delay. I fixed it for you."
+      },
+      {
+        "role": "customer",
+        "author": "Leo Nakamura",
+        "text": "Ok, the UI should really make that clearer."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "476e48f0df241a04"
+  },
+  {
+    "id": "slack_1791908760_639831",
+    "source": "internal_discussion",
+    "source_id": "1791908760.639831",
+    "account_id": "acc_034",
+    "language": "en",
+    "started_at": "2026-10-13T16:26:00.639Z",
+    "status": "closed",
+    "title": "Team chat #product-requests",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Sven Aerts",
+        "text": "Warm-up request again, from 2 prospects today. Both chose a competitor that has it built in."
+      },
+      {
+        "role": "internal",
+        "author": "Aisha Benali",
+        "text": "+1, heard the same on my calls"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "e58334205ea756c6"
+  },
+  {
+    "id": "slack_1791995220_257809",
+    "source": "internal_discussion",
+    "source_id": "1791995220.257809",
+    "account_id": "acc_015",
+    "language": "en",
+    "started_at": "2026-10-14T16:27:00.257Z",
+    "status": "closed",
+    "title": "Team chat #sales-floor",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Ines",
+        "text": "Demo froze twice in front of a prospect today. Sequence page with 3000 contacts. Embarrassing."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "c0002565600b83d4"
+  },
+  {
+    "id": "tk_0133",
+    "source": "support_ticket",
+    "source_id": "tk_0133",
+    "account_id": "acc_054",
+    "language": "en",
+    "started_at": "2026-10-15T07:41:00.000Z",
+    "status": "open",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Olivia Lindqvist",
+        "text": "LinkedIn messages not sending since this morning, the step says 'pending' forever"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "44ffaa6480993a76"
+  },
+  {
+    "id": "tk_0134",
+    "source": "support_ticket",
+    "source_id": "tk_0134",
+    "account_id": "acc_043",
+    "language": "en",
+    "started_at": "2026-10-15T11:32:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Grace Lindqvist",
+        "text": "What are SPF and DKIM and why does your health check say mine are missing? I'm a sales rep, not an IT person."
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "They're settings that prove you own your domain. I'll write the exact records for your IT team."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "0383dda6ea18d750"
+  },
+  {
+    "id": "tk_0135",
+    "source": "support_ticket",
+    "source_id": "tk_0135",
+    "account_id": "acc_011",
+    "language": "en",
+    "started_at": "2026-10-16T14:04:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Daniel Brooks",
+        "text": "Please add a filter for 'recently hired' or 'new in role'. That's when people buy."
+      },
+      {
+        "role": "staff",
+        "author": "Marta",
+        "text": "Good idea, I've added it to our requests."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "a5b9d262cdff5a6a"
+  },
+  {
+    "id": "tk_0136",
+    "source": "support_ticket",
+    "source_id": "tk_0136",
+    "account_id": "acc_033",
+    "language": "en",
+    "started_at": "2026-10-17T07:13:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Ethan Brooks",
+        "text": "Same contact appears in my list twice, once with a Gmail address and once with work email."
+      },
+      {
+        "role": "staff",
+        "author": "Leila",
+        "text": "We match on email only, so both stay. I've logged your request to match on name and company."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "2405fa16a4329cb5"
+  },
+  {
+    "id": "tk_0137",
+    "source": "support_ticket",
+    "source_id": "tk_0137",
+    "account_id": "acc_038",
+    "language": "en",
+    "started_at": "2026-10-19T11:39:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Hannah Carter",
+        "text": "Can I add a personalized video to an email step? Prospects respond well to video."
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "Not natively. You can paste a link to a video tool."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "e7078ce09225a70f"
+  },
+  {
+    "id": "tk_0138",
+    "source": "support_ticket",
+    "source_id": "tk_0138",
+    "account_id": "acc_015",
+    "language": "en",
+    "started_at": "2026-10-20T12:18:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Samuel Reyes",
+        "text": "What counts as a 'reply' in your stats? My numbers don't match my inbox."
+      },
+      {
+        "role": "staff",
+        "author": "Leila",
+        "text": "Replies include auto-replies today. We'll make that clearer."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "85ce9e9053276b03"
+  },
+  {
+    "id": "tk_0139",
+    "source": "support_ticket",
+    "source_id": "tk_0139",
+    "account_id": "acc_010",
+    "language": "en",
+    "started_at": "2026-10-21T12:10:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Ryan Doyle",
+        "text": "Price went up 20% at renewal and nobody told us beforehand."
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "Price changes are announced by email 60 days before. I'll check where it went."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "5f15e1f6de8c79eb"
+  },
+  {
+    "id": "tk_0140",
+    "source": "support_ticket",
+    "source_id": "tk_0140",
+    "account_id": "acc_014",
+    "language": "en",
+    "started_at": "2026-10-22T09:02:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Daniel Brooks",
+        "text": "The browser extension logged me out of LinkedIn twice today. Is that normal?"
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "No. Please update to the latest version, it fixes a session issue."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "6970603045281401"
+  },
+  {
+    "id": "tk_0141",
+    "source": "support_ticket",
+    "source_id": "tk_0141",
+    "account_id": "acc_049",
+    "language": "en",
+    "started_at": "2026-10-22T09:35:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Noah Hartley",
+        "text": "The AI wrote that the prospect 'recently raised a Series B'. They didn't. I almost sent it. This could really hurt us."
+      },
+      {
+        "role": "staff",
+        "author": "Marta",
+        "text": "That's serious, thank you. Can you share the prospect so we can see where it came from?"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "0b3afa0721d09ab9"
+  },
+  {
+    "id": "call_0024",
+    "source": "sales_call",
+    "source_id": "call_0024",
+    "account_id": "acc_006",
+    "language": "en",
+    "started_at": "2026-10-22T10:32:00.000Z",
+    "status": "closed",
+    "title": "Account call: Ivory Labs",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Noah Okafor",
+        "text": "Deliverability is our number one problem now. More than data, more than anything."
+      },
+      {
+        "role": "customer",
+        "author": "Noah Okafor",
+        "text": "We'd pay extra for a proper inbox placement report per mailbox, every week."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "3fd9fa39033333c7"
+  },
+  {
+    "id": "slack_1792668720_078954",
+    "source": "internal_discussion",
+    "source_id": "1792668720.078954",
+    "account_id": "acc_015",
+    "language": "en",
+    "started_at": "2026-10-22T11:32:00.078Z",
+    "status": "closed",
+    "title": "Team chat #product-requests",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Sven Aerts",
+        "text": "AI writer should detect the prospect's language. German customers keep getting English drafts and switching manually."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "58c387c9de5a350b"
+  },
+  {
+    "id": "tk_0142",
+    "source": "support_ticket",
+    "source_id": "tk_0142",
+    "account_id": "acc_010",
+    "language": "en",
+    "started_at": "2026-10-23T15:23:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Ryan Doyle",
+        "text": "We bought the plan for the AI writer, but our reply rate dropped since we use it. Everything sounds like a robot. Thinking about cancelling."
+      },
+      {
+        "role": "staff",
+        "author": "Leila",
+        "text": "Can I set up a call with our onboarding team to tune it with you first?"
+      },
+      {
+        "role": "customer",
+        "author": "Ryan Doyle",
+        "text": "OK, one call. If it doesn't help we stop."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "8464dae2464412e1"
+  },
+  {
+    "id": "tk_0143",
+    "source": "support_ticket",
+    "source_id": "tk_0143",
+    "account_id": "acc_034",
+    "language": "en",
+    "started_at": "2026-10-24T10:01:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Amara Adeyemi",
+        "text": "Hello?"
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "Hi! How can I help?"
+      }
+    ],
+    "noise": {
+      "is_noise": true,
+      "reason": "empty"
+    },
+    "content_hash": "b318de83a904541e"
+  },
+  {
+    "id": "tk_0144",
+    "source": "support_ticket",
+    "source_id": "tk_0144",
+    "account_id": "acc_007",
+    "language": "en",
+    "started_at": "2026-10-25T07:19:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Hannah Reyes",
+        "text": "Would be great if the sequence paused on out-of-office and restarted on the return date in the message."
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "Nice idea, adding it to our requests board."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "dc3b5f13a4605e43"
+  },
+  {
+    "id": "tk_0145",
+    "source": "support_ticket",
+    "source_id": "tk_0145",
+    "account_id": "acc_074",
+    "language": "nl",
+    "started_at": "2026-10-25T14:18:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Wouter Maes",
+        "text": "Ik krijg een factuur voor een gebruiker die al weg is."
+      },
+      {
+        "role": "staff",
+        "author": "Tom",
+        "text": "Excuses, ik heb de plek verwijderd en het bedrag teruggestort."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "c1bdae08638353ef"
+  },
+  {
+    "id": "slack_1793013060_385912",
+    "source": "internal_discussion",
+    "source_id": "1793013060.385912",
+    "account_id": "acc_051",
+    "language": "en",
+    "started_at": "2026-10-26T11:11:00.385Z",
+    "status": "closed",
+    "title": "Team chat #customer-feedback",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Sven Aerts",
+        "text": "Ops lead at a customer: 'every Monday I clean up what your sync broke over the weekend'. Mostly duplicates and wrong owners."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "dc20d68cc803f0c4"
+  },
+  {
+    "id": "tk_0146",
+    "source": "support_ticket",
+    "source_id": "tk_0146",
+    "account_id": "acc_031",
+    "language": "en",
+    "started_at": "2026-10-27T08:01:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Amara Patel",
+        "text": "AI drafts are way too formal for our market. We're a Dutch startup, nobody writes 'I hope this message finds you well'."
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "You can set a tone in the writer settings. Casual should help."
+      },
+      {
+        "role": "customer",
+        "author": "Amara Patel",
+        "text": "Tried casual, now it uses emojis. There's no middle."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "31aa391b54337bf6"
+  },
+  {
+    "id": "tk_0147",
+    "source": "support_ticket",
+    "source_id": "tk_0147",
+    "account_id": "acc_008",
+    "language": "en",
+    "started_at": "2026-10-27T10:12:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Ethan Walsh",
+        "text": "Deliverability has been bad for two months. We're not renewing unless it's fixed."
+      },
+      {
+        "role": "staff",
+        "author": "Leila",
+        "text": "I understand. I'm escalating to our deliverability specialist today."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "1fff3ee2a3bdf6e5"
+  },
+  {
+    "id": "tk_0148",
+    "source": "support_ticket",
+    "source_id": "tk_0148",
+    "account_id": "acc_002",
+    "language": "en",
+    "started_at": "2026-10-27T16:32:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Noah Hughes",
+        "text": "Our emails have been in spam for six weeks. We pay for a sending tool that doesn't deliver. I want to cancel at the end of the month."
+      },
+      {
+        "role": "staff",
+        "author": "Leila",
+        "text": "I understand. Before you go, can our deliverability specialist look at your setup? No charge."
+      },
+      {
+        "role": "customer",
+        "author": "Noah Hughes",
+        "text": "Fine, but I'm not promising anything."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "2e6d21aaa1095df7"
+  },
+  {
+    "id": "tk_0149",
+    "source": "support_ticket",
+    "source_id": "tk_0149",
+    "account_id": "acc_023",
+    "language": "en",
+    "started_at": "2026-10-28T12:09:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Ryan Lindqvist",
+        "text": "Since last week almost all my emails land in spam at Gmail addresses. Nothing changed on my side."
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "Gmail tightened its rules for bulk senders. Let's check your domain setup together, I'll send a guide."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "05a205a79d68f66b"
+  },
+  {
+    "id": "tk_0150",
+    "source": "support_ticket",
+    "source_id": "tk_0150",
+    "account_id": "acc_044",
+    "language": "en",
+    "started_at": "2026-10-28T12:50:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Ryan Walsh",
+        "text": "We went from 30% replies to almost nothing in 3 weeks. Spam? What do we do?"
+      },
+      {
+        "role": "staff",
+        "author": "Tom",
+        "text": "Most likely spam placement. Let's run the placement test together."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "21830a331d59acd4"
+  },
+  {
+    "id": "call_0025",
+    "source": "sales_call",
+    "source_id": "call_0025",
+    "account_id": "acc_002",
+    "language": "en",
+    "started_at": "2026-10-29T07:24:00.000Z",
+    "status": "closed",
+    "title": "Win-back call: Velvet Logistics",
+    "messages": [
+      {
+        "role": "staff",
+        "author": "Marco Silva",
+        "text": "You left us in the spring. What would bring you back?"
+      },
+      {
+        "role": "customer",
+        "author": "Noah Hughes",
+        "text": "The disconnects. We left because our mailboxes dropped every week."
+      },
+      {
+        "role": "staff",
+        "author": "Marco Silva",
+        "text": "That was fixed in September."
+      },
+      {
+        "role": "customer",
+        "author": "Noah Hughes",
+        "text": "Good to know. And if the price for small teams changed, we'd look again."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "1583e5bfc9a26546"
+  },
+  {
+    "id": "tk_0151",
+    "source": "support_ticket",
+    "source_id": "tk_0151",
+    "account_id": "acc_022",
+    "language": "en",
+    "started_at": "2026-10-30T10:19:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "James Hartley",
+        "text": "if an email bounces do i get the credit back?? I paid for data that doesnt work"
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "Not automatically today, but I've added 40 credits to your account as a goodwill gesture."
+      },
+      {
+        "role": "customer",
+        "author": "James Hartley",
+        "text": "ok thanks. it should be automatic tbh"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "fb221f03ae3801b8"
+  },
+  {
+    "id": "tk_0152",
+    "source": "support_ticket",
+    "source_id": "tk_0152",
+    "account_id": "acc_030",
+    "language": "en",
+    "started_at": "2026-10-31T12:05:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Grace Brooks",
+        "text": "Our IT requires single sign-on for all tools. Do you support it?"
+      },
+      {
+        "role": "staff",
+        "author": "Tom",
+        "text": "SSO is available on Scale."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "d8ff712f19a34495"
+  },
+  {
+    "id": "tk_0153",
+    "source": "support_ticket",
+    "source_id": "tk_0153",
+    "account_id": "acc_059",
+    "language": "fr",
+    "started_at": "2026-11-01T14:37:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Antoine Chevalier",
+        "text": "Bonjour, la recherche ne trouve presque aucun contact dans les PME en Belgique francophone. C'est notre marché principal."
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "Bonjour, merci pour le retour. Je transmets à l'équipe data."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "7d921b25c949671a"
+  },
+  {
+    "id": "slack_1793629920_163435",
+    "source": "internal_discussion",
+    "source_id": "1793629920.163435",
+    "account_id": "acc_078",
+    "language": "de",
+    "started_at": "2026-11-02T14:32:00.163Z",
+    "status": "closed",
+    "title": "Team chat #customer-feedback",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Aisha Benali",
+        "text": "Kunde aus Wien: 'Die LinkedIn-Schritte werden ständig übersprungen, das macht die ganze Sequenz kaputt.'"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "b4b2da2c93e4de0a"
+  },
+  {
+    "id": "tk_0154",
+    "source": "support_ticket",
+    "source_id": "tk_0154",
+    "account_id": "acc_001",
+    "language": "en",
+    "started_at": "2026-11-02T15:29:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Noah Carter",
+        "text": "Every sync creates new contacts in our CRM instead of updating existing ones. We now have 1200 duplicates to clean."
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "That's due to the matching field. We match on email by default; your CRM uses a work email field. I've changed the mapping."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "7bf53c9a655e3b88"
+  },
+  {
+    "id": "slack_1793695140_498682",
+    "source": "internal_discussion",
+    "source_id": "1793695140.498682",
+    "account_id": "acc_010",
+    "language": "en",
+    "started_at": "2026-11-03T08:39:00.498Z",
+    "status": "closed",
+    "title": "Team chat #support-escalations",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Chiara Rossi",
+        "text": "Angry customer: annual renewal charged, they swear they cancelled. Cancel flow didn't send a confirmation email. Refund approved."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "9a474a636c0cfccb"
+  },
+  {
+    "id": "call_0026",
+    "source": "sales_call",
+    "source_id": "call_0026",
+    "account_id": "acc_041",
+    "language": "en",
+    "started_at": "2026-11-03T10:15:00.000Z",
+    "status": "closed",
+    "title": "Discovery call: Ironbark Legal",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Maya Adeyemi",
+        "text": "We have 25 reps. Main problem: two reps contacting the same account. It looks unprofessional."
+      },
+      {
+        "role": "customer",
+        "author": "Maya Adeyemi",
+        "text": "And we need territory rules. Belgium for this rep, Netherlands for that one."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "af95c0e12c9c4061"
+  },
+  {
+    "id": "call_0027",
+    "source": "sales_call",
+    "source_id": "call_0027",
+    "account_id": "acc_001",
+    "language": "en",
+    "started_at": "2026-11-03T14:19:00.000Z",
+    "status": "closed",
+    "title": "Quarterly review: Tidewater Consulting",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Noah Carter",
+        "text": "Since October, Outlook recipients basically never see our emails. Gmail is a bit better."
+      },
+      {
+        "role": "customer",
+        "author": "Noah Carter",
+        "text": "My reps are losing faith in outbound. If this continues, we'll cut the budget next year."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "d336903c190bcc17"
+  },
+  {
+    "id": "tk_0155",
+    "source": "support_ticket",
+    "source_id": "tk_0155",
+    "account_id": "acc_081",
+    "language": "de",
+    "started_at": "2026-11-04T08:22:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Felix Schulz",
+        "text": "Ich habe gekündigt, aber keine Bestätigung bekommen. Ist das Konto wirklich gekündigt?"
+      },
+      {
+        "role": "staff",
+        "author": "Leila",
+        "text": "Ja, die Kündigung ist aktiv. Ich schicke Ihnen die Bestätigung."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "65f02826a8135b81"
+  },
+  {
+    "id": "slack_1793798760_255093",
+    "source": "internal_discussion",
+    "source_id": "1793798760.255093",
+    "account_id": "acc_041",
+    "language": "en",
+    "started_at": "2026-11-04T13:26:00.255Z",
+    "status": "closed",
+    "title": "Team chat #customer-feedback",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Aisha Benali",
+        "text": "Trial users who don't connect a mailbox on day one almost never convert. Most get stuck at the admin approval screen."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "8a898b38228971d0"
+  },
+  {
+    "id": "tk_0156",
+    "source": "support_ticket",
+    "source_id": "tk_0156",
+    "account_id": "acc_010",
+    "language": "en",
+    "started_at": "2026-11-05T10:52:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Ryan Doyle",
+        "text": "The new conditional step (if opened, then LinkedIn) is exactly what we needed. Reply rate on our main sequence is clearly up."
+      },
+      {
+        "role": "staff",
+        "author": "Leila",
+        "text": "Thanks so much, I'll share this with the team."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "226909514f9c0b1c"
+  },
+  {
+    "id": "slack_1793880060_319349",
+    "source": "internal_discussion",
+    "source_id": "1793880060.319349",
+    "account_id": "acc_010",
+    "language": "en",
+    "started_at": "2026-11-05T12:01:00.319Z",
+    "status": "closed",
+    "title": "Team chat #product-requests",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Ines",
+        "text": "Odd one: customer wants to send physical gifts as a sequence step. Probably niche, logging it."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "b710dfbc5756b3d0"
+  },
+  {
+    "id": "slack_1793881560_145228",
+    "source": "internal_discussion",
+    "source_id": "1793881560.145228",
+    "account_id": "acc_024",
+    "language": "en",
+    "started_at": "2026-11-05T12:26:00.145Z",
+    "status": "closed",
+    "title": "Team chat #customer-feedback",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Ines",
+        "text": "Customer frustrated that LinkedIn steps need the browser open. Quote: 'I'm not going to leave my laptop on all weekend for your tool'"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "ba160d4b00e1a2c9"
+  },
+  {
+    "id": "tk_0157",
+    "source": "support_ticket",
+    "source_id": "tk_0157",
+    "account_id": "acc_017",
+    "language": "en",
+    "started_at": "2026-11-05T12:32:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Olivia Hartley",
+        "text": "Emails to my US prospects go out at 3am their time. Can the sending window follow the prospect's timezone?"
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "Yes, enable 'prospect timezone' in the sequence settings. It's off by default."
+      },
+      {
+        "role": "customer",
+        "author": "Olivia Hartley",
+        "text": "Found it, thanks. Should be on by default imo."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "a7c83606980300cb"
+  },
+  {
+    "id": "tk_0158",
+    "source": "support_ticket",
+    "source_id": "tk_0158",
+    "account_id": "acc_020",
+    "language": "en",
+    "started_at": "2026-11-06T07:32:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "James Brooks",
+        "text": "FYI the disconnects stopped since your update. First full month without reconnecting. Thanks!"
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "Great news, thanks for letting us know."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "d3b71144f4427be3"
+  },
+  {
+    "id": "tk_0159",
+    "source": "support_ticket",
+    "source_id": "tk_0159",
+    "account_id": "acc_016",
+    "language": "en",
+    "started_at": "2026-11-06T11:06:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Maya Reyes",
+        "text": "Thank you Jonas, you went above and beyond to fix our CRM mapping. Best support of any tool we use."
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "That's very kind, thank you!"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "c74a46bdb1495476"
+  },
+  {
+    "id": "tk_0160",
+    "source": "support_ticket",
+    "source_id": "tk_0160",
+    "account_id": "acc_019",
+    "language": "en",
+    "started_at": "2026-11-09T08:04:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Leo Nakamura",
+        "text": "Lots of job titles are outdated. I emailed a 'Head of Sales' who has been a CEO somewhere else for a year. Embarrassing."
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "Thanks for flagging it. Our data refreshes monthly, but some profiles lag. I've reported this one."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "42cd7d8265f36318"
+  },
+  {
+    "id": "tk_0161",
+    "source": "support_ticket",
+    "source_id": "tk_0161",
+    "account_id": "acc_076",
+    "language": "nl",
+    "started_at": "2026-11-09T09:33:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Sanne Bakker",
+        "text": "Mijn credits waren na een week al op. Hoe kan dat?"
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "Bij het verrijken van een lijst worden credits per contact gebruikt. Ik stuur je een overzicht."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "eb98cb676a65f8e6"
+  },
+  {
+    "id": "tk_0162",
+    "source": "support_ticket",
+    "source_id": "tk_0162",
+    "account_id": "acc_034",
+    "language": "en",
+    "started_at": "2026-11-10T07:47:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Amara Adeyemi",
+        "text": "Love the 'shorten' button in the AI writer. Small thing, big time saver."
+      },
+      {
+        "role": "staff",
+        "author": "Marta",
+        "text": "Thanks for the kind words!"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "5195e08b9f7ec66a"
+  },
+  {
+    "id": "slack_1794302520_942718",
+    "source": "internal_discussion",
+    "source_id": "1794302520.942718",
+    "account_id": "acc_003",
+    "language": "en",
+    "started_at": "2026-11-10T09:22:00.942Z",
+    "status": "closed",
+    "title": "Team chat #product-requests",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Jonas",
+        "text": "Request: LinkedIn voice notes as a step. Two customers asked this week, they say voice gets much better replies."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "88f00a909562f828"
+  },
+  {
+    "id": "tk_0163",
+    "source": "support_ticket",
+    "source_id": "tk_0163",
+    "account_id": "acc_037",
+    "language": "en",
+    "started_at": "2026-11-10T15:27:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Priya Okafor",
+        "text": "I hit the AI writing limit on day 10 of the month. Is that per user or per account?"
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "Per user. Growth has 300 drafts a month, Scale has unlimited."
+      },
+      {
+        "role": "customer",
+        "author": "Priya Okafor",
+        "text": "300 is nothing when you run 5 sequences"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "6060017755bfe9e3"
+  },
+  {
+    "id": "slack_1794391080_916895",
+    "source": "internal_discussion",
+    "source_id": "1794391080.916895",
+    "account_id": "acc_001",
+    "language": "en",
+    "started_at": "2026-11-11T09:58:00.916Z",
+    "status": "closed",
+    "title": "Team chat #support-escalations",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Aisha Benali",
+        "text": "Seeing a wave of spam complaints since the Gmail sender rules changed. 9 tickets this week, all small teams sending from their main domain."
+      },
+      {
+        "role": "internal",
+        "author": "Chiara Rossi",
+        "text": "Can we push the 'use a separate domain' advice into onboarding? We keep explaining it after the damage is done."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "16d93d6b461d15ea"
+  },
+  {
+    "id": "call_0028",
+    "source": "sales_call",
+    "source_id": "call_0028",
+    "account_id": "acc_058",
+    "language": "fr",
+    "started_at": "2026-11-12T08:05:00.000Z",
+    "status": "closed",
+    "title": "Appel découverte: Foxglove Finance",
+    "messages": [
+      {
+        "role": "staff",
+        "author": "Aisha Benali",
+        "text": "Vous utilisez quel outil aujourd'hui ?"
+      },
+      {
+        "role": "customer",
+        "author": "Thomas Rousseau",
+        "text": "Un concurrent, mais nos boîtes mail se déconnectent tout le temps. On perd des journées d'envoi."
+      },
+      {
+        "role": "staff",
+        "author": "Aisha Benali",
+        "text": "Chez nous, la connexion est stable depuis notre mise à jour de septembre."
+      },
+      {
+        "role": "customer",
+        "author": "Thomas Rousseau",
+        "text": "Et la base de données, elle couvre bien la France ? Les PME surtout."
+      },
+      {
+        "role": "staff",
+        "author": "Aisha Benali",
+        "text": "Oui, la France est bien couverte."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "97ce7514ab6a790b"
+  },
+  {
+    "id": "tk_0164",
+    "source": "support_ticket",
+    "source_id": "tk_0164",
+    "account_id": "acc_024",
+    "language": "en",
+    "started_at": "2026-11-13T07:55:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Olivia Reyes",
+        "text": "The AI writer gives me the same opener every time: 'I noticed your company is growing'. Prospects can smell it from a mile away."
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "Thanks. Adding more context in the prompt field helps, like a recent post or news item."
+      },
+      {
+        "role": "customer",
+        "author": "Olivia Reyes",
+        "text": "If I have to research each prospect anyway, what's the point?"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "423f795e03775d7b"
+  },
+  {
+    "id": "tk_0165",
+    "source": "support_ticket",
+    "source_id": "tk_0165",
+    "account_id": null,
+    "language": "unknown",
+    "started_at": "2026-11-13T08:19:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Grace Hughes",
+        "text": "This week in sales: 5 tips for better cold calls. Unsubscribe | View in browser"
+      }
+    ],
+    "noise": {
+      "is_noise": true,
+      "reason": "automated"
+    },
+    "content_hash": "05e09725eabfb22a"
+  },
+  {
+    "id": "tk_0166",
+    "source": "support_ticket",
+    "source_id": "tk_0166",
+    "account_id": "acc_021",
+    "language": "en",
+    "started_at": "2026-11-13T12:04:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Ethan Hughes",
+        "text": "Someone told me the open-tracking pixel hurts deliverability. Can I turn it off per sequence?"
+      },
+      {
+        "role": "staff",
+        "author": "Tom",
+        "text": "Yes, in each sequence's settings under Tracking."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "161b40cfdc7d8aa2"
+  },
+  {
+    "id": "tk_0167",
+    "source": "support_ticket",
+    "source_id": "tk_0167",
+    "account_id": null,
+    "language": "unknown",
+    "started_at": "2026-11-13T16:26:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Samuel Doyle",
+        "text": "Delivery Status Notification (Failure). The email account that you tried to reach does not exist."
+      }
+    ],
+    "noise": {
+      "is_noise": true,
+      "reason": "automated"
+    },
+    "content_hash": "63559680f4f788e0"
+  },
+  {
+    "id": "tk_0168",
+    "source": "support_ticket",
+    "source_id": "tk_0168",
+    "account_id": "acc_040",
+    "language": "en",
+    "started_at": "2026-11-14T12:51:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Samuel Hughes",
+        "text": "I edited a template and all my sequences using it changed too. I didn't want that. Is there an undo?"
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "Templates are linked. There's no undo, but I restored yesterday's version for you."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "071e41d8013218fd"
+  },
+  {
+    "id": "slack_1794835560_035201",
+    "source": "internal_discussion",
+    "source_id": "1794835560.035201",
+    "account_id": "acc_034",
+    "language": "en",
+    "started_at": "2026-11-16T13:26:00.035Z",
+    "status": "closed",
+    "title": "Team chat #support-escalations",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Chiara Rossi",
+        "text": "Customer contacted the same CFO twice from two reps. CFO replied to both: 'please get your act together'. Customer wants dedup across users."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "b87512a7e10c7b24"
+  },
+  {
+    "id": "tk_0169",
+    "source": "support_ticket",
+    "source_id": "tk_0169",
+    "account_id": "acc_078",
+    "language": "de",
+    "started_at": "2026-11-16T13:38:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Tobias Hofmann",
+        "text": "Gibt es eine Integration mit unserem Ticketsystem? Wir wollen Antworten automatisch weiterleiten."
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "Über Webhooks ist das möglich. Ich schicke Ihnen die Doku."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "b6717ecc42d0eec2"
+  },
+  {
+    "id": "tk_0170",
+    "source": "support_ticket",
+    "source_id": "tk_0170",
+    "account_id": "acc_022",
+    "language": "en",
+    "started_at": "2026-11-16T14:53:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Leo Adeyemi",
+        "text": "LinkedIn gave me a warning for 'automated activity'. I only send 20 invites a day through your tool. Is my account at risk?"
+      },
+      {
+        "role": "staff",
+        "author": "Marta",
+        "text": "20 a day is within safe limits. LinkedIn sometimes flags new accounts. Lower to 10 for two weeks."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "52ee99280881ddf8"
+  },
+  {
+    "id": "tk_0171",
+    "source": "support_ticket",
+    "source_id": "tk_0171",
+    "account_id": "acc_035",
+    "language": "en",
+    "started_at": "2026-11-17T12:13:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Chloe Reyes",
+        "text": "The chatbot keeps sending me help articles. I want a human."
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "Hi, I'm here now. What can I help with?"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "04438d7bbb6688a3"
+  },
+  {
+    "id": "tk_0172",
+    "source": "support_ticket",
+    "source_id": "tk_0172",
+    "account_id": "acc_034",
+    "language": "en",
+    "started_at": "2026-11-19T13:10:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Amara Adeyemi",
+        "text": "Unused credits disappear at the end of the month? I paid for them."
+      },
+      {
+        "role": "staff",
+        "author": "Marta",
+        "text": "Monthly credits don't roll over. Top-up credits do, for 12 months."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "e69fc4f7fdca07a4"
+  },
+  {
+    "id": "call_0029",
+    "source": "sales_call",
+    "source_id": "call_0029",
+    "account_id": "acc_090",
+    "language": "es",
+    "started_at": "2026-11-19T14:46:00.000Z",
+    "status": "closed",
+    "title": "Llamada de seguimiento: Foxglove Health",
+    "messages": [
+      {
+        "role": "staff",
+        "author": "Kevin Dumont",
+        "text": "¿Cómo va el equipo con las secuencias?"
+      },
+      {
+        "role": "customer",
+        "author": "Lucía Torres",
+        "text": "Bien, pero varias personas recibieron un seguimiento después de responder. Nos da mala imagen."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "b96cc054ec3df378"
+  },
+  {
+    "id": "tk_0173",
+    "source": "support_ticket",
+    "source_id": "tk_0173",
+    "account_id": "acc_067",
+    "language": "nl",
+    "started_at": "2026-11-19T16:10:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Lieke Peeters",
+        "text": "De AI-tekst klinkt als een vertaling uit het Engels. Niemand in Nederland schrijft zo."
+      },
+      {
+        "role": "staff",
+        "author": "Marta",
+        "text": "Dank je, we geven het door aan het team dat de AI-schrijver bouwt."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "4780dc0f3e8982e3"
+  },
+  {
+    "id": "tk_0174",
+    "source": "support_ticket",
+    "source_id": "tk_0174",
+    "account_id": "acc_049",
+    "language": "en",
+    "started_at": "2026-11-21T07:51:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Priya Nakamura",
+        "text": "Honestly the AI writer saves me an hour a day. I edit maybe 20% of what it writes. Good job."
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "That's great to hear, thank you!"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "70100f33a98092f9"
+  },
+  {
+    "id": "tk_0175",
+    "source": "support_ticket",
+    "source_id": "tk_0175",
+    "account_id": "acc_040",
+    "language": "en",
+    "started_at": "2026-11-21T11:40:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Noah Hartley",
+        "text": "Out of credits mid-campaign again. Can I get a warning at 20% left?"
+      },
+      {
+        "role": "staff",
+        "author": "Tom",
+        "text": "Low-credit alerts are a good idea. I've passed it on."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "d2d6ce2708ac7485"
+  },
+  {
+    "id": "tk_0176",
+    "source": "support_ticket",
+    "source_id": "tk_0176",
+    "account_id": "acc_020",
+    "language": "en",
+    "started_at": "2026-11-21T12:52:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "James Brooks",
+        "text": "Why can I only export 500 contacts at a time? I need 3000 for a campaign and doing it 6 times is silly."
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "The limit protects credit usage, but I understand. I'll pass it on."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "9f41c5c1309b1784"
+  },
+  {
+    "id": "tk_0177",
+    "source": "support_ticket",
+    "source_id": "tk_0177",
+    "account_id": "acc_010",
+    "language": "en",
+    "started_at": "2026-11-21T13:57:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Ryan Doyle",
+        "text": "Someone asked to be removed, I removed them, and they got an email from my colleague's sequence the next day."
+      },
+      {
+        "role": "staff",
+        "author": "Leila",
+        "text": "The opt-out was set on your contact, not the shared one. We're making it account-wide."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "8847053ce43c19c5"
+  },
+  {
+    "id": "tk_0178",
+    "source": "support_ticket",
+    "source_id": "tk_0178",
+    "account_id": "acc_032",
+    "language": "en",
+    "started_at": "2026-11-22T16:11:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Chloe Mensah",
+        "text": "Can you show the spam rate per mailbox? I have 6 and don't know which one is the problem."
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "Not per mailbox yet. I've logged it as a request."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "90a2c896e8e21cf4"
+  },
+  {
+    "id": "tk_0179",
+    "source": "support_ticket",
+    "source_id": "tk_0179",
+    "account_id": "acc_066",
+    "language": "fr",
+    "started_at": "2026-11-25T08:15:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Julien Fontaine",
+        "text": "Les accents dans les prénoms s'affichent mal dans les mails : 'Ã©' au lieu de 'é'."
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "Merci, c'est un problème d'encodage à l'import. On corrige."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "8053917505accfcc"
+  },
+  {
+    "id": "tk_0180",
+    "source": "support_ticket",
+    "source_id": "tk_0180",
+    "account_id": null,
+    "language": "unknown",
+    "started_at": "2026-11-25T14:54:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Chloe Adeyemi",
+        "text": "Invitation: Weekly sync @ Tue 10:00. Accept | Decline | Maybe"
+      }
+    ],
+    "noise": {
+      "is_noise": true,
+      "reason": "automated"
+    },
+    "content_hash": "23b00c86633693fa"
+  },
+  {
+    "id": "call_0030",
+    "source": "sales_call",
+    "source_id": "call_0030",
+    "account_id": "acc_069",
+    "language": "nl",
+    "started_at": "2026-11-25T16:27:00.000Z",
+    "status": "closed",
+    "title": "Kennismakingsgesprek: Keystone Partners",
+    "messages": [
+      {
+        "role": "staff",
+        "author": "Nadia Peeters",
+        "text": "Wat is jullie grootste uitdaging met outbound?"
+      },
+      {
+        "role": "customer",
+        "author": "Pieter Peeters",
+        "text": "We krijgen bijna geen antwoorden. Volgens mij komen onze mails in de spam."
+      },
+      {
+        "role": "customer",
+        "author": "Pieter Peeters",
+        "text": "En we willen LinkedIn en e-mail in één flow, nu doen we dat in twee tools."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "9fb906d7b9097f1d"
+  },
+  {
+    "id": "tk_0181",
+    "source": "support_ticket",
+    "source_id": "tk_0181",
+    "account_id": "acc_043",
+    "language": "en",
+    "started_at": "2026-11-26T07:04:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Grace Lindqvist",
+        "text": "Is it safe to run LinkedIn steps from two computers? I travel a lot."
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "Better from one place. LinkedIn may flag logins from different locations."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "9d662997dc050950"
+  },
+  {
+    "id": "tk_0182",
+    "source": "support_ticket",
+    "source_id": "tk_0182",
+    "account_id": "acc_027",
+    "language": "en",
+    "started_at": "2026-11-26T08:43:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Olivia Carter",
+        "text": "How many emails per day can I safely send from a new mailbox?"
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "Start at 20 a day and add 5 a week. Our guide has a schedule."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "bd6e8e001592ae24"
+  },
+  {
+    "id": "tk_0183",
+    "source": "support_ticket",
+    "source_id": "tk_0183",
+    "account_id": "acc_008",
+    "language": "en",
+    "started_at": "2026-11-26T09:50:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Ethan Walsh",
+        "text": "New users can see everyone's contacts. Can I restrict that?"
+      },
+      {
+        "role": "staff",
+        "author": "Leila",
+        "text": "Not yet. Visibility rules are on the roadmap."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "af4f185a93ec60de"
+  },
+  {
+    "id": "tk_0184",
+    "source": "support_ticket",
+    "source_id": "tk_0184",
+    "account_id": "acc_063",
+    "language": "fr",
+    "started_at": "2026-11-26T11:33:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Hugo Dubois",
+        "text": "Tous nos mails partent en spam chez Outlook depuis septembre. Qu'est-ce qui a changé ?"
+      },
+      {
+        "role": "staff",
+        "author": "Jonas",
+        "text": "Microsoft a renforcé ses filtres. On vérifie votre configuration ensemble ?"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "3f8cfcbdc95912ac"
+  },
+  {
+    "id": "slack_1795696980_434642",
+    "source": "internal_discussion",
+    "source_id": "1795696980.434642",
+    "account_id": "acc_047",
+    "language": "en",
+    "started_at": "2026-11-26T12:43:00.434Z",
+    "status": "closed",
+    "title": "Team chat #support-escalations",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Sven Aerts",
+        "text": "Another 'Hi {first_name}' incident. Raw variable went out to 200 contacts. Customer asked for a preview step before launch."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "6483574d70ef8816"
+  },
+  {
+    "id": "slack_1795766160_786056",
+    "source": "internal_discussion",
+    "source_id": "1795766160.786056",
+    "account_id": "acc_019",
+    "language": "en",
+    "started_at": "2026-11-27T07:56:00.786Z",
+    "status": "closed",
+    "title": "Team chat #support-escalations",
+    "messages": [
+      {
+        "role": "internal",
+        "author": "Marta",
+        "text": "Spam escalations are now the biggest category in my queue. More than billing."
+      },
+      {
+        "role": "internal",
+        "author": "Sven Aerts",
+        "text": "Customer quote from today: 'I don't care about features anymore, I just need my emails delivered'"
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "68f28a10726bd676"
+  },
+  {
+    "id": "tk_0185",
+    "source": "support_ticket",
+    "source_id": "tk_0185",
+    "account_id": "acc_040",
+    "language": "en",
+    "started_at": "2026-11-28T09:58:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Noah Hartley",
+        "text": "CSV import fails with 'invalid format' but doesn't say which row. 2000 rows, I can't check them all."
+      },
+      {
+        "role": "staff",
+        "author": "Tom",
+        "text": "Row 412 had a line break in a field. We'll show the row number in the error."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "74d44893368962a7"
+  },
+  {
+    "id": "tk_0186",
+    "source": "support_ticket",
+    "source_id": "tk_0186",
+    "account_id": "acc_084",
+    "language": "de",
+    "started_at": "2026-11-28T15:51:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Tobias Becker",
+        "text": "Seit Oktober kommen kaum noch Mails im Posteingang an. Was können wir tun?"
+      },
+      {
+        "role": "staff",
+        "author": "Tom",
+        "text": "Wir prüfen Ihre Domain-Einstellungen. Ich schicke Ihnen eine Checkliste."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "918ac079541f9abb"
+  },
+  {
+    "id": "tk_0187",
+    "source": "support_ticket",
+    "source_id": "tk_0187",
+    "account_id": "acc_009",
+    "language": "en",
+    "started_at": "2026-11-29T12:43:00.000Z",
+    "status": "closed",
+    "title": "Support ticket",
+    "messages": [
+      {
+        "role": "customer",
+        "author": "Hannah Okafor",
+        "text": "Our domain ended up on a blocklist. Can you help us get off it?"
+      },
+      {
+        "role": "staff",
+        "author": "Ines",
+        "text": "I'll send the delisting steps. Pausing sending for a week helps too."
+      }
+    ],
+    "noise": {
+      "is_noise": false,
+      "reason": null
+    },
+    "content_hash": "824603f42a174fe0"
+  }
+]

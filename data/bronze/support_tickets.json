@@ -1,0 +1,6638 @@
+[
+  {
+    "id": "tk_0001",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1780657560,
+    "updated_at": 1780664460,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0162",
+      "name": "Pablo Romero",
+      "email": "pablo.romero@pebblesystems.example",
+      "account_id": "acc_086"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0001_p1",
+        "author": {
+          "type": "user",
+          "name": "Pablo Romero"
+        },
+        "body": "<p>Hola, no entiendo por qué mis secuencias se detienen solas. Ya me pasó dos veces esta semana.</p>",
+        "created_at": 1780657560
+      },
+      {
+        "id": "tk_0001_p2",
+        "author": {
+          "type": "admin",
+          "name": "Marta"
+        },
+        "body": "<p>Hola, se detienen cuando el buzón se desconecta. Te ayudo a reconectarlo.</p>",
+        "created_at": 1780664460
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0002",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1780733400,
+    "updated_at": 1780736940,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0037",
+      "name": "James Reyes",
+      "email": "james.reyes@elmstoneenergy.example",
+      "account_id": "acc_023"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0002_p1",
+        "author": {
+          "type": "user",
+          "name": "James Reyes"
+        },
+        "body": "<p>I can't downgrade to Starter because I have 3 seats. I removed 2 users but it still says 3 seats.</p>",
+        "created_at": 1780733400
+      },
+      {
+        "id": "tk_0002_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>Seats are freed at the end of the billing period. I've done it manually for you.</p>",
+        "created_at": 1780736940
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0003",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1780735200,
+    "updated_at": 1780746120,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0078",
+      "name": "Samuel Okafor",
+      "email": "samuel.okafor@lanternflyanalytics.example",
+      "account_id": "acc_042"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0003_p1",
+        "author": {
+          "type": "user",
+          "name": "Samuel Okafor"
+        },
+        "body": "<p>My custom field 'last_event' doesn't show up in the variable list. I created it yesterday.</p>",
+        "created_at": 1780735200
+      },
+      {
+        "id": "tk_0003_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>Custom fields appear after a page refresh. If not, it's a known issue we're fixing.</p>",
+        "created_at": 1780746120
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0004",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1780834680,
+    "updated_at": 1780846860,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0038",
+      "name": "Olivia Reyes",
+      "email": "olivia.reyes@ironbarksoftware.example",
+      "account_id": "acc_024"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0004_p1",
+        "author": {
+          "type": "user",
+          "name": "Olivia Reyes"
+        },
+        "body": "<p>Any plans for dark mode? I work late and the white screen is harsh.</p>",
+        "created_at": 1780834680
+      },
+      {
+        "id": "tk_0004_p2",
+        "author": {
+          "type": "admin",
+          "name": "Marta"
+        },
+        "body": "<p>Not on the roadmap right now, but I'll log the request.</p>",
+        "created_at": 1780846860
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0005",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1780846380,
+    "updated_at": 1780850280,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0055",
+      "name": "Chloe Mensah",
+      "email": "chloe.mensah@driftwoodlearning.example",
+      "account_id": "acc_032"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0005_p1",
+        "author": {
+          "type": "user",
+          "name": "Chloe Mensah"
+        },
+        "body": "<p>Contacts synced to the CRM are all assigned to me, even the ones my colleague prospected. Ownership is wrong.</p>",
+        "created_at": 1780846380
+      },
+      {
+        "id": "tk_0005_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>Owner mapping uses the user who connected the integration. You can switch it to 'sequence owner' in settings.</p>",
+        "created_at": 1780850280
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0006",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1781107920,
+    "updated_at": 1781122080,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0100",
+      "name": "Ryan Adeyemi",
+      "email": "ryan.adeyemi@willowlearning.example",
+      "account_id": "acc_053"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0006_p1",
+        "author": {
+          "type": "user",
+          "name": "Ryan Adeyemi"
+        },
+        "body": "<p>Can replies be sorted automatically into interested / not now / not interested? We get 60 a day.</p>",
+        "created_at": 1781107920
+      },
+      {
+        "id": "tk_0006_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>Reply labels are coming soon, in the next quarter.</p>",
+        "created_at": 1781122080
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0007",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1781170740,
+    "updated_at": 1781180640,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0068",
+      "name": "Hannah Carter",
+      "email": "hannah.carter@foxgloverecruiting.example",
+      "account_id": "acc_038"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0007_p1",
+        "author": {
+          "type": "user",
+          "name": "Hannah Carter"
+        },
+        "body": "<p>Is there a mobile app? I'd like to answer replies on the go.</p>",
+        "created_at": 1781170740
+      },
+      {
+        "id": "tk_0007_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>No app yet, but the web app works on mobile browsers.</p>",
+        "created_at": 1781180640
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0008",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1781179080,
+    "updated_at": 1781179080,
+    "channel": "email",
+    "contact": {
+      "id": "ct_ext_auto-ooo",
+      "name": "Daniel Brooks",
+      "email": "daniel@auto-ooo.example",
+      "account_id": null
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0008_p1",
+        "author": {
+          "type": "user",
+          "name": "Daniel Brooks"
+        },
+        "body": "<p>I am out of the office until Monday with limited access to email. For urgent matters, contact my colleague.</p>",
+        "created_at": 1781179080
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0009",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1781351220,
+    "updated_at": 1781360460,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0043",
+      "name": "Olivia Carter",
+      "email": "olivia.carter@redwingsystems.example",
+      "account_id": "acc_027"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0009_p1",
+        "author": {
+          "type": "user",
+          "name": "Olivia Carter"
+        },
+        "body": "<p>We're pausing outbound over the summer. Can we pause the subscription instead of cancelling?</p>",
+        "created_at": 1781351220
+      },
+      {
+        "id": "tk_0009_p2",
+        "author": {
+          "type": "admin",
+          "name": "Marta"
+        },
+        "body": "<p>We don't offer pausing at the moment. You could downgrade to Starter for those months.</p>",
+        "created_at": 1781360460
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0010",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1781515140,
+    "updated_at": 1781516160,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0088",
+      "name": "James Patel",
+      "email": "james.patel@copperlinerobotics.example",
+      "account_id": "acc_048"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0010_p1",
+        "author": {
+          "type": "user",
+          "name": "James Patel"
+        },
+        "body": "<p>Connection request notes get cut at 200 characters but your editor allows 300. Mine went out cut mid-sentence.</p>",
+        "created_at": 1781515140
+      },
+      {
+        "id": "tk_0010_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>Good catch. LinkedIn lowered the limit, our editor hasn't caught up. Fix is coming.</p>",
+        "created_at": 1781516160
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0011",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1781685780,
+    "updated_at": 1781691060,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0023",
+      "name": "Daniel Brooks",
+      "email": "daniel.brooks@duskwoodsoftware.example",
+      "account_id": "acc_014"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0011_p1",
+        "author": {
+          "type": "user",
+          "name": "Daniel Brooks"
+        },
+        "body": "<p>Can the CRM sync run more often? Every 4 hours is too slow for our reps.</p>",
+        "created_at": 1781685780
+      },
+      {
+        "id": "tk_0011_p2",
+        "author": {
+          "type": "admin",
+          "name": "Tom"
+        },
+        "body": "<p>Hourly sync is available on Scale.</p>",
+        "created_at": 1781691060
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0012",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1781701560,
+    "updated_at": 1781713800,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0001",
+      "name": "Noah Carter",
+      "email": "noah.carter@tidewaterconsulting.example",
+      "account_id": "acc_001"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0012_p1",
+        "author": {
+          "type": "user",
+          "name": "Noah Carter"
+        },
+        "body": "<p>Mailbox status keeps flipping between connected and error.</p>",
+        "created_at": 1781701560
+      },
+      {
+        "id": "tk_0012_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>Known Microsoft token issue, a fix is being tested.</p>",
+        "created_at": 1781713800
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0013",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1781706480,
+    "updated_at": 1781712600,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0059",
+      "name": "Priya Walsh",
+      "email": "priya.walsh@brightfoldlabs.example",
+      "account_id": "acc_034"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0013_p1",
+        "author": {
+          "type": "user",
+          "name": "Priya Walsh"
+        },
+        "body": "<p>Charged twice this month. Please refund one.</p>",
+        "created_at": 1781706480
+      },
+      {
+        "id": "tk_0013_p2",
+        "author": {
+          "type": "admin",
+          "name": "Tom"
+        },
+        "body": "<p>Sorry about that, the duplicate is refunded.</p>",
+        "created_at": 1781712600
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0014",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1781769780,
+    "updated_at": 1781769780,
+    "channel": "email",
+    "contact": {
+      "id": "ct_ext_auto-noreply",
+      "name": "Noah Hartley",
+      "email": "noah@auto-noreply.example",
+      "account_id": null
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0014_p1",
+        "author": {
+          "type": "user",
+          "name": "Noah Hartley"
+        },
+        "body": "<p>Your password was changed. If this was you, no action is needed.</p>",
+        "created_at": 1781769780
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0015",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1781856420,
+    "updated_at": 1781862480,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0154",
+      "name": "Mia Hofmann",
+      "email": "mia.hofmann@juniperrobotics.example",
+      "account_id": "acc_081"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0015_p1",
+        "author": {
+          "type": "user",
+          "name": "Mia Hofmann"
+        },
+        "body": "<p>Für die Schweiz finde ich kaum Kontakte. Ist das geplant?</p>",
+        "created_at": 1781856420
+      },
+      {
+        "id": "tk_0015_p2",
+        "author": {
+          "type": "admin",
+          "name": "Tom"
+        },
+        "body": "<p>Die Schweiz wird gerade ausgebaut. Ich melde mich, sobald es neue Daten gibt.</p>",
+        "created_at": 1781862480
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0016",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1781939580,
+    "updated_at": 1781949540,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0027",
+      "name": "Olivia Hartley",
+      "email": "olivia.hartley@foxgloveanalytics.example",
+      "account_id": "acc_017"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0016_p1",
+        "author": {
+          "type": "user",
+          "name": "Olivia Hartley"
+        },
+        "body": "<p>Reports page times out when I select 'last 6 months'.</p>",
+        "created_at": 1781939580
+      },
+      {
+        "id": "tk_0016_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>Thanks, logged as a bug. Smaller ranges work in the meantime.</p>",
+        "created_at": 1781949540
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0017",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1781974680,
+    "updated_at": 1781974680,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0030",
+      "name": "Leo Nakamura",
+      "email": "leo.nakamura@zephyrlogistics.example",
+      "account_id": "acc_019"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0017_p1",
+        "author": {
+          "type": "user",
+          "name": "Leo Nakamura"
+        },
+        "body": "<p>test</p>",
+        "created_at": 1781974680
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0018",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1782030600,
+    "updated_at": 1782031320,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0034",
+      "name": "James Hartley",
+      "email": "james.hartley@northgatesoftware.example",
+      "account_id": "acc_022"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0018_p1",
+        "author": {
+          "type": "user",
+          "name": "James Hartley"
+        },
+        "body": "<p>Your API docs don't say which fields are required to create a contact. I keep getting a 400 with no detail.</p>",
+        "created_at": 1782030600
+      },
+      {
+        "id": "tk_0018_p2",
+        "author": {
+          "type": "admin",
+          "name": "Marta"
+        },
+        "body": "<p>Sorry about that. Email is required, everything else optional. We'll improve the error and docs.</p>",
+        "created_at": 1782031320
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0019",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1782394740,
+    "updated_at": 1782402060,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0015",
+      "name": "Ryan Doyle",
+      "email": "ryan.doyle@ivoryconsulting.example",
+      "account_id": "acc_010"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0019_p1",
+        "author": {
+          "type": "user",
+          "name": "Ryan Doyle"
+        },
+        "body": "<p>A competitor offers unlimited mailboxes for half your price. Why should we stay?</p>",
+        "created_at": 1782394740
+      },
+      {
+        "id": "tk_0019_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>Fair question. Our data and sequences are in one place, which saves setup. Happy to walk you through the value.</p>",
+        "created_at": 1782402060
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0020",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1782463800,
+    "updated_at": 1782470520,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0041",
+      "name": "Olivia Hughes",
+      "email": "olivia.hughes@saltmarshrobotics.example",
+      "account_id": "acc_025"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0020_p1",
+        "author": {
+          "type": "user",
+          "name": "Olivia Hughes"
+        },
+        "body": "<p>Profile visits step says 'done' but LinkedIn shows no visits from me.</p>",
+        "created_at": 1782463800
+      },
+      {
+        "id": "tk_0020_p2",
+        "author": {
+          "type": "admin",
+          "name": "Leila"
+        },
+        "body": "<p>Thanks, we're checking if the step really runs.</p>",
+        "created_at": 1782470520
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0021",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1782481260,
+    "updated_at": 1782481260,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0014",
+      "name": "Daniel Carter",
+      "email": "daniel.carter@umberconsulting.example",
+      "account_id": "acc_009"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0021_p1",
+        "author": {
+          "type": "user",
+          "name": "Daniel Carter"
+        },
+        "body": "<p>Hi! We help SaaS companies cut cloud costs by 30%. Who handles infrastructure at your company?</p>",
+        "created_at": 1782481260
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0022",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1782977040,
+    "updated_at": 1782988080,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0033",
+      "name": "Ethan Hughes",
+      "email": "ethan.hughes@keystonelabs.example",
+      "account_id": "acc_021"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0022_p1",
+        "author": {
+          "type": "user",
+          "name": "Ethan Hughes"
+        },
+        "body": "<p>CRM sync has been running for 6 hours. Is it stuck?</p>",
+        "created_at": 1782977040
+      },
+      {
+        "id": "tk_0022_p2",
+        "author": {
+          "type": "admin",
+          "name": "Marta"
+        },
+        "body": "<p>A large first sync can take a while, but 6 hours is too long. I've restarted it.</p>",
+        "created_at": 1782988080
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0023",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1782978120,
+    "updated_at": 1782990660,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0137",
+      "name": "Bram Mulder",
+      "email": "bram.mulder@goldcrestrobotics.example",
+      "account_id": "acc_072"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0023_p1",
+        "author": {
+          "type": "user",
+          "name": "Bram Mulder"
+        },
+        "body": "<p>Hoi, ik zoek marketingbureaus in Nederland met 10 tot 50 medewerkers maar krijg vooral freelancers. Kan dat beter?</p>",
+        "created_at": 1782978120
+      },
+      {
+        "id": "tk_0023_p2",
+        "author": {
+          "type": "admin",
+          "name": "Marta"
+        },
+        "body": "<p>Hoi! Probeer de filter op aantal medewerkers in combinatie met 'bedrijfstype'. Ik geef je feedback door.</p>",
+        "created_at": 1782990660
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0024",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1783092540,
+    "updated_at": 1783100580,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0096",
+      "name": "Hannah Okafor",
+      "email": "hannah.okafor@bluefinlegal.example",
+      "account_id": "acc_051"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0024_p1",
+        "author": {
+          "type": "user",
+          "name": "Hannah Okafor"
+        },
+        "body": "<p>Same company shows up 3 times with slightly different names (Acmeo, Acmeo BV, ACMEO). Can you merge companies?</p>",
+        "created_at": 1783092540
+      },
+      {
+        "id": "tk_0024_p2",
+        "author": {
+          "type": "admin",
+          "name": "Tom"
+        },
+        "body": "<p>There's no company merge yet. I've logged it as a request.</p>",
+        "created_at": 1783100580
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0025",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1783149720,
+    "updated_at": 1783151220,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0013",
+      "name": "Hannah Okafor",
+      "email": "hannah.okafor@umberconsulting.example",
+      "account_id": "acc_009"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0025_p1",
+        "author": {
+          "type": "user",
+          "name": "Hannah Okafor"
+        },
+        "body": "<p>How do I upload our do-not-contact list? We have 3000 domains to exclude.</p>",
+        "created_at": 1783149720
+      },
+      {
+        "id": "tk_0025_p2",
+        "author": {
+          "type": "admin",
+          "name": "Tom"
+        },
+        "body": "<p>Under Settings, Exclusions. Domain lists are supported.</p>",
+        "created_at": 1783151220
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0026",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1783163640,
+    "updated_at": 1783173720,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0016",
+      "name": "Daniel Brooks",
+      "email": "daniel.brooks@harborsoftware.example",
+      "account_id": "acc_011"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0026_p1",
+        "author": {
+          "type": "user",
+          "name": "Daniel Brooks"
+        },
+        "body": "<p>Mailbox disconnected on Friday, I found out on Wednesday. Why no email or alert?</p>",
+        "created_at": 1783163640
+      },
+      {
+        "id": "tk_0026_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>Alerts exist but go to the account owner, not the user. We're changing that.</p>",
+        "created_at": 1783173720
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0027",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1783163880,
+    "updated_at": 1783164180,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0029",
+      "name": "Hannah Reyes",
+      "email": "hannah.reyes@duskwoodsystems.example",
+      "account_id": "acc_018"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0027_p1",
+        "author": {
+          "type": "user",
+          "name": "Hannah Reyes"
+        },
+        "body": "<p>Why is there a charge for 'additional mailbox'? I thought mailboxes were included.</p>",
+        "created_at": 1783163880
+      },
+      {
+        "id": "tk_0027_p2",
+        "author": {
+          "type": "admin",
+          "name": "Leila"
+        },
+        "body": "<p>Two are included on Growth, extra ones are paid. I can remove the third.</p>",
+        "created_at": 1783164180
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0028",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1783166100,
+    "updated_at": 1783173540,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0074",
+      "name": "Noah Hartley",
+      "email": "noah.hartley@maplewoodpartners.example",
+      "account_id": "acc_040"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0028_p1",
+        "author": {
+          "type": "user",
+          "name": "Noah Hartley"
+        },
+        "body": "<p>The {company} variable shows 'Inc.' and 'GmbH' in emails. Can it drop the legal suffix?</p>",
+        "created_at": 1783166100
+      },
+      {
+        "id": "tk_0028_p2",
+        "author": {
+          "type": "admin",
+          "name": "Marta"
+        },
+        "body": "<p>There's a 'clean company name' option. I've turned it on for you.</p>",
+        "created_at": 1783173540
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0029",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1783239780,
+    "updated_at": 1783245180,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0087",
+      "name": "Daniel Nakamura",
+      "email": "daniel.nakamura@oakridgesystems.example",
+      "account_id": "acc_047"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0029_p1",
+        "author": {
+          "type": "user",
+          "name": "Daniel Nakamura"
+        },
+        "body": "<p>The new two-way sync works really well. Our CRM finally matches what's in the tool. Thanks to whoever built it.</p>",
+        "created_at": 1783239780
+      },
+      {
+        "id": "tk_0029_p2",
+        "author": {
+          "type": "admin",
+          "name": "Tom"
+        },
+        "body": "<p>I'll pass it on, thank you!</p>",
+        "created_at": 1783245180
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0030",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1783245840,
+    "updated_at": 1783246260,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0012",
+      "name": "Ethan Walsh",
+      "email": "ethan.walsh@keystonemanufacturing.example",
+      "account_id": "acc_008"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0030_p1",
+        "author": {
+          "type": "user",
+          "name": "Ethan Walsh"
+        },
+        "body": "<p>Honestly we're a 3 person team, we can't spend days on DNS and warm-up. If it keeps going to spam we'll go back to sending by hand.</p>",
+        "created_at": 1783245840
+      },
+      {
+        "id": "tk_0030_p2",
+        "author": {
+          "type": "admin",
+          "name": "Marta"
+        },
+        "body": "<p>Understood. I can set up the DNS records with you in a 15 min call.</p>",
+        "created_at": 1783246260
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0031",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1783356720,
+    "updated_at": 1783373040,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0075",
+      "name": "Maya Adeyemi",
+      "email": "maya.adeyemi@ironbarklegal.example",
+      "account_id": "acc_041"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0031_p1",
+        "author": {
+          "type": "user",
+          "name": "Maya Adeyemi"
+        },
+        "body": "<p>Do you have a warm-up feature? My new domain goes straight to spam and I don't know where to start.</p>",
+        "created_at": 1783356720
+      },
+      {
+        "id": "tk_0031_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>We don't have built-in warm-up yet. Our guide lists the steps and partners.</p>",
+        "created_at": 1783370100
+      },
+      {
+        "id": "tk_0031_p3",
+        "author": {
+          "type": "user",
+          "name": "Maya Adeyemi"
+        },
+        "body": "<p>Every other tool has it. Please add it.</p>",
+        "created_at": 1783373040
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0032",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1783409400,
+    "updated_at": 1783413120,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0043",
+      "name": "Olivia Carter",
+      "email": "olivia.carter@redwingsystems.example",
+      "account_id": "acc_027"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0032_p1",
+        "author": {
+          "type": "user",
+          "name": "Olivia Carter"
+        },
+        "body": "<p>Notes I add here don't go to the CRM, only emails do.</p>",
+        "created_at": 1783409400
+      },
+      {
+        "id": "tk_0032_p2",
+        "author": {
+          "type": "admin",
+          "name": "Marta"
+        },
+        "body": "<p>Notes sync is coming. Today only activity syncs.</p>",
+        "created_at": 1783413120
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0033",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1783425480,
+    "updated_at": 1783434240,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0062",
+      "name": "Grace Mensah",
+      "email": "grace.mensah@elmstonesystems.example",
+      "account_id": "acc_036"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0033_p1",
+        "author": {
+          "type": "user",
+          "name": "Grace Mensah"
+        },
+        "body": "<p>There's an auto top-up of credits I never activated. 3 charges this month.</p>",
+        "created_at": 1783425480
+      },
+      {
+        "id": "tk_0033_p2",
+        "author": {
+          "type": "admin",
+          "name": "Tom"
+        },
+        "body": "<p>Auto top-up was turned on during your trial. I've turned it off and refunded the last charge.</p>",
+        "created_at": 1783434240
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0034",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1783609800,
+    "updated_at": 1783623060,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0079",
+      "name": "Grace Lindqvist",
+      "email": "grace.lindqvist@kestrelsystems.example",
+      "account_id": "acc_043"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0034_p1",
+        "author": {
+          "type": "user",
+          "name": "Grace Lindqvist"
+        },
+        "body": "<p>Do you have an integration with our calling tool? We want calls logged next to emails.</p>",
+        "created_at": 1783609800
+      },
+      {
+        "id": "tk_0034_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>Not yet, but webhooks can do it. Here's the guide.</p>",
+        "created_at": 1783623060
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0035",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1783677120,
+    "updated_at": 1783699260,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0016",
+      "name": "Daniel Brooks",
+      "email": "daniel.brooks@harborsoftware.example",
+      "account_id": "acc_011"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0035_p1",
+        "author": {
+          "type": "user",
+          "name": "Daniel Brooks"
+        },
+        "body": "<p>I imported a CSV and now half my contacts are there twice. One person got the same email two times from two different sequences.</p>",
+        "created_at": 1783677120
+      },
+      {
+        "id": "tk_0035_p2",
+        "author": {
+          "type": "admin",
+          "name": "Leila"
+        },
+        "body": "<p>That happens when the email casing differs between the two lists. I've merged the duplicates for you.</p>",
+        "created_at": 1783687440
+      },
+      {
+        "id": "tk_0035_p3",
+        "author": {
+          "type": "user",
+          "name": "Daniel Brooks"
+        },
+        "body": "<p>Please make the import detect it. The prospect was not amused.</p>",
+        "created_at": 1783699260
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0036",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1783846320,
+    "updated_at": 1783850520,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0009",
+      "name": "Daniel Brooks",
+      "email": "daniel.brooks@duskwoodsecurity.example",
+      "account_id": "acc_005"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0036_p1",
+        "author": {
+          "type": "user",
+          "name": "Daniel Brooks"
+        },
+        "body": "<p>We're an agency and would love to discuss a partnership. Who should I talk to?</p>",
+        "created_at": 1783846320
+      },
+      {
+        "id": "tk_0036_p2",
+        "author": {
+          "type": "admin",
+          "name": "Marta"
+        },
+        "body": "<p>I'll forward you to our partnerships team.</p>",
+        "created_at": 1783850520
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0037",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1783954560,
+    "updated_at": 1783968900,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0057",
+      "name": "Ethan Brooks",
+      "email": "ethan.brooks@birchlegal.example",
+      "account_id": "acc_033"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0037_p1",
+        "author": {
+          "type": "user",
+          "name": "Ethan Brooks"
+        },
+        "body": "<p>company names come out in ALL CAPS from the import. 'Hi, I love what BRIGHTWAVE SOLUTIONS BV is doing' looks like spam</p>",
+        "created_at": 1783954560
+      },
+      {
+        "id": "tk_0037_p2",
+        "author": {
+          "type": "admin",
+          "name": "Marta"
+        },
+        "body": "<p>Good catch. There's a 'clean company name' option on import. I'll share that it should be on by default.</p>",
+        "created_at": 1783968900
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0038",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1783961220,
+    "updated_at": 1783974660,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0021",
+      "name": "Maya Mensah",
+      "email": "maya.mensah@goldcrestenergy.example",
+      "account_id": "acc_013"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0038_p1",
+        "author": {
+          "type": "user",
+          "name": "Maya Mensah"
+        },
+        "body": "<p>Someone on our do-not-contact list got an email from a new sequence. How is that possible? This is a GDPR problem for us.</p>",
+        "created_at": 1783961220
+      },
+      {
+        "id": "tk_0038_p2",
+        "author": {
+          "type": "admin",
+          "name": "Marta"
+        },
+        "body": "<p>The list was applied at the account level but the contact was imported again with a different email. We're fixing the match logic.</p>",
+        "created_at": 1783974660
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0039",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1784114520,
+    "updated_at": 1784123880,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0162",
+      "name": "Pablo Romero",
+      "email": "pablo.romero@pebblesystems.example",
+      "account_id": "acc_086"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0039_p1",
+        "author": {
+          "type": "user",
+          "name": "Pablo Romero"
+        },
+        "body": "<p>Mi buzón se desconecta cada día. ¿Hay alguna solución?</p>",
+        "created_at": 1784114520
+      },
+      {
+        "id": "tk_0039_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>Estamos trabajando en ello. Mientras tanto, te envío los pasos para reconectar.</p>",
+        "created_at": 1784123880
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0040",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1784289900,
+    "updated_at": 1784304240,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0101",
+      "name": "Olivia Lindqvist",
+      "email": "olivia.lindqvist@maplewoodlegal.example",
+      "account_id": "acc_054"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0040_p1",
+        "author": {
+          "type": "user",
+          "name": "Olivia Lindqvist"
+        },
+        "body": "<p>Can I find duplicates in my contacts? I have 15k and I'm sure there are many.</p>",
+        "created_at": 1784289900
+      },
+      {
+        "id": "tk_0040_p2",
+        "author": {
+          "type": "admin",
+          "name": "Leila"
+        },
+        "body": "<p>There's no duplicate finder yet. An export and a spreadsheet check is the workaround.</p>",
+        "created_at": 1784304240
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0041",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1784293680,
+    "updated_at": 1784305080,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0095",
+      "name": "Hannah Adeyemi",
+      "email": "hannah.adeyemi@bluefinlegal.example",
+      "account_id": "acc_051"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0041_p1",
+        "author": {
+          "type": "user",
+          "name": "Hannah Adeyemi"
+        },
+        "body": "<p>Mailbox disconnected again after I changed my password. Expected?</p>",
+        "created_at": 1784293680
+      },
+      {
+        "id": "tk_0041_p2",
+        "author": {
+          "type": "admin",
+          "name": "Marta"
+        },
+        "body": "<p>Yes, a password change requires reconnecting. We'll make the message clearer.</p>",
+        "created_at": 1784305080
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0042",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1784297100,
+    "updated_at": 1784300220,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0057",
+      "name": "Ethan Brooks",
+      "email": "ethan.brooks@birchlegal.example",
+      "account_id": "acc_033"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0042_p1",
+        "author": {
+          "type": "user",
+          "name": "Ethan Brooks"
+        },
+        "body": "<p>Auto-replies like 'thanks for your message' are counted as real replies in my stats.</p>",
+        "created_at": 1784297100
+      },
+      {
+        "id": "tk_0042_p2",
+        "author": {
+          "type": "admin",
+          "name": "Leila"
+        },
+        "body": "<p>Thanks, our detection misses some formats. Could you forward one?</p>",
+        "created_at": 1784300220
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0043",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1784540820,
+    "updated_at": 1784553300,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0078",
+      "name": "Samuel Okafor",
+      "email": "samuel.okafor@lanternflyanalytics.example",
+      "account_id": "acc_042"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0043_p1",
+        "author": {
+          "type": "user",
+          "name": "Samuel Okafor"
+        },
+        "body": "<p>Webhook for 'reply received' stopped firing yesterday.</p>",
+        "created_at": 1784540820
+      },
+      {
+        "id": "tk_0043_p2",
+        "author": {
+          "type": "admin",
+          "name": "Leila"
+        },
+        "body": "<p>Thanks, there was an incident. It's back and the missed events were resent.</p>",
+        "created_at": 1784553300
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0044",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1784557680,
+    "updated_at": 1784575680,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0091",
+      "name": "Noah Patel",
+      "email": "noah.patel@birchsecurity.example",
+      "account_id": "acc_049"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0044_p1",
+        "author": {
+          "type": "user",
+          "name": "Noah Patel"
+        },
+        "body": "<p>Lost my phone, can't log in because of 2FA. Urgent, I have a sequence to launch today.</p>",
+        "created_at": 1784557680
+      },
+      {
+        "id": "tk_0044_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>I've reset 2FA after verifying your identity. You can log in now.</p>",
+        "created_at": 1784569560
+      },
+      {
+        "id": "tk_0044_p3",
+        "author": {
+          "type": "user",
+          "name": "Noah Patel"
+        },
+        "body": "<p>Thanks for the quick help!</p>",
+        "created_at": 1784575680
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0045",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1784560380,
+    "updated_at": 1784571840,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0015",
+      "name": "Ryan Doyle",
+      "email": "ryan.doyle@ivoryconsulting.example",
+      "account_id": "acc_010"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0045_p1",
+        "author": {
+          "type": "user",
+          "name": "Ryan Doyle"
+        },
+        "body": "<p>Third month in a row with a bounce rate above 10% on your data. We're switching to another provider at renewal.</p>",
+        "created_at": 1784560380
+      },
+      {
+        "id": "tk_0045_p2",
+        "author": {
+          "type": "admin",
+          "name": "Tom"
+        },
+        "body": "<p>I'm sorry to hear that. Can I ask our data team to review your last lists before you decide?</p>",
+        "created_at": 1784565060
+      },
+      {
+        "id": "tk_0045_p3",
+        "author": {
+          "type": "user",
+          "name": "Ryan Doyle"
+        },
+        "body": "<p>You can, but my mind is pretty much made up.</p>",
+        "created_at": 1784571840
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0046",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1784716920,
+    "updated_at": 1784730540,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0101",
+      "name": "Olivia Lindqvist",
+      "email": "olivia.lindqvist@maplewoodlegal.example",
+      "account_id": "acc_054"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0046_p1",
+        "author": {
+          "type": "user",
+          "name": "Olivia Lindqvist"
+        },
+        "body": "<p>How do I transfer sequences from a rep who left to another rep?</p>",
+        "created_at": 1784716920
+      },
+      {
+        "id": "tk_0046_p2",
+        "author": {
+          "type": "admin",
+          "name": "Tom"
+        },
+        "body": "<p>Admins can reassign under Team. I'll show you.</p>",
+        "created_at": 1784730540
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0047",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1784979120,
+    "updated_at": 1784986380,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0005",
+      "name": "James Lindqvist",
+      "email": "james.lindqvist@pebblelegal.example",
+      "account_id": "acc_003"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0047_p1",
+        "author": {
+          "type": "user",
+          "name": "James Lindqvist"
+        },
+        "body": "<p>Just signed up for the trial. There are so many settings. Where do I even start?</p>",
+        "created_at": 1784979120
+      },
+      {
+        "id": "tk_0047_p2",
+        "author": {
+          "type": "admin",
+          "name": "Leila"
+        },
+        "body": "<p>Welcome! The checklist on the home page has 4 steps. I can also book you a 20 min setup call.</p>",
+        "created_at": 1784986380
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0048",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1784995440,
+    "updated_at": 1785005580,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0075",
+      "name": "Maya Adeyemi",
+      "email": "maya.adeyemi@ironbarklegal.example",
+      "account_id": "acc_041"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0048_p1",
+        "author": {
+          "type": "user",
+          "name": "Maya Adeyemi"
+        },
+        "body": "<p>I can't map our custom 'lead source' field. The dropdown only shows standard fields.</p>",
+        "created_at": 1784995440
+      },
+      {
+        "id": "tk_0048_p2",
+        "author": {
+          "type": "admin",
+          "name": "Marta"
+        },
+        "body": "<p>Custom field mapping is on the roadmap for Q1.</p>",
+        "created_at": 1785005580
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0049",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1785145920,
+    "updated_at": 1785145920,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0085",
+      "name": "Amara Patel",
+      "email": "amara.patel@brightfoldsoftware.example",
+      "account_id": "acc_046"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0049_p1",
+        "author": {
+          "type": "user",
+          "name": "Amara Patel"
+        },
+        "body": "<p>Payment receipt: your payment of €99.00 was received. This is an automated message, please do not reply.</p>",
+        "created_at": 1785145920
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0050",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1785247080,
+    "updated_at": 1785271680,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0013",
+      "name": "Hannah Okafor",
+      "email": "hannah.okafor@umberconsulting.example",
+      "account_id": "acc_009"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0050_p1",
+        "author": {
+          "type": "user",
+          "name": "Hannah Okafor"
+        },
+        "body": "<p>How are credits counted? I revealed 50 emails and 120 credits are gone.</p>",
+        "created_at": 1785247080
+      },
+      {
+        "id": "tk_0050_p2",
+        "author": {
+          "type": "admin",
+          "name": "Marta"
+        },
+        "body": "<p>Phone numbers cost 2 credits each, and you had 'reveal phone' on. I'll restore 70 credits.</p>",
+        "created_at": 1785258960
+      },
+      {
+        "id": "tk_0050_p3",
+        "author": {
+          "type": "user",
+          "name": "Hannah Okafor"
+        },
+        "body": "<p>That should be much clearer before I click</p>",
+        "created_at": 1785271680
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0051",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1785328740,
+    "updated_at": 1785350940,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0011",
+      "name": "Hannah Reyes",
+      "email": "hannah.reyes@amberrecruiting.example",
+      "account_id": "acc_007"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0051_p1",
+        "author": {
+          "type": "user",
+          "name": "Hannah Reyes"
+        },
+        "body": "<p>Is there A/B testing on subject lines? I want to know which one gets more replies.</p>",
+        "created_at": 1785328740
+      },
+      {
+        "id": "tk_0051_p2",
+        "author": {
+          "type": "admin",
+          "name": "Tom"
+        },
+        "body": "<p>Not yet. You can clone the sequence and split contacts, but it's manual.</p>",
+        "created_at": 1785337920
+      },
+      {
+        "id": "tk_0051_p3",
+        "author": {
+          "type": "user",
+          "name": "Hannah Reyes"
+        },
+        "body": "<p>that's a lot of work for something basic</p>",
+        "created_at": 1785350940
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0052",
+    "type": "conversation",
+    "state": "open",
+    "created_at": 1785406980,
+    "updated_at": 1785406980,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0086",
+      "name": "Maya Walsh",
+      "email": "maya.walsh@brightfoldsoftware.example",
+      "account_id": "acc_046"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0052_p1",
+        "author": {
+          "type": "user",
+          "name": "Maya Walsh"
+        },
+        "body": "<p>Can't add a teammate, the invite button is greyed out.</p>",
+        "created_at": 1785406980
+      }
+    ],
+    "tags": [
+      "waiting-on-us"
+    ]
+  },
+  {
+    "id": "tk_0053",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1785483360,
+    "updated_at": 1785496680,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0160",
+      "name": "Laura Wagner",
+      "email": "laura.wagner@harborlabs.example",
+      "account_id": "acc_085"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0053_p1",
+        "author": {
+          "type": "user",
+          "name": "Laura Wagner"
+        },
+        "body": "<p>Hallo, die Sequenz schickt die zweite Mail auch an Leute, die schon geantwortet haben. Das ist uns jetzt dreimal passiert.</p>",
+        "created_at": 1785483360
+      },
+      {
+        "id": "tk_0053_p2",
+        "author": {
+          "type": "admin",
+          "name": "Marta"
+        },
+        "body": "<p>Hallo, danke für den Hinweis. Wir prüfen das sofort.</p>",
+        "created_at": 1785496680
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0054",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1785499920,
+    "updated_at": 1785510900,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0170",
+      "name": "Elena Delgado",
+      "email": "elena.delgado@foxglovehealth.example",
+      "account_id": "acc_090"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0054_p1",
+        "author": {
+          "type": "user",
+          "name": "Elena Delgado"
+        },
+        "body": "<p>Tengo contactos duplicados después de importar dos listas. ¿Cómo los junto?</p>",
+        "created_at": 1785499920
+      },
+      {
+        "id": "tk_0054_p2",
+        "author": {
+          "type": "admin",
+          "name": "Marta"
+        },
+        "body": "<p>Por ahora hay que borrarlos a mano. Te paso los pasos.</p>",
+        "created_at": 1785510900
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0055",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1785687060,
+    "updated_at": 1785687540,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0012",
+      "name": "Ethan Walsh",
+      "email": "ethan.walsh@keystonemanufacturing.example",
+      "account_id": "acc_008"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0055_p1",
+        "author": {
+          "type": "user",
+          "name": "Ethan Walsh"
+        },
+        "body": "<p>Cancel my subscription please. Reply rate is zero because nothing reaches the inbox. Tried everything in your guide.</p>",
+        "created_at": 1785687060
+      },
+      {
+        "id": "tk_0055_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>Sorry to see you go. I've scheduled the cancellation for your renewal date.</p>",
+        "created_at": 1785687540
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0056",
+    "type": "conversation",
+    "state": "open",
+    "created_at": 1785689100,
+    "updated_at": 1785689100,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0046",
+      "name": "Samuel Doyle",
+      "email": "samuel.doyle@yarrowenergy.example",
+      "account_id": "acc_028"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0056_p1",
+        "author": {
+          "type": "user",
+          "name": "Samuel Doyle"
+        },
+        "body": "<p>Sequence stuck on 'scheduling' for 2 hours now, nothing goes out. Help please</p>",
+        "created_at": 1785689100
+      }
+    ],
+    "tags": [
+      "waiting-on-us"
+    ]
+  },
+  {
+    "id": "tk_0057",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1785741480,
+    "updated_at": 1785751080,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0011",
+      "name": "Hannah Reyes",
+      "email": "hannah.reyes@amberrecruiting.example",
+      "account_id": "acc_007"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0057_p1",
+        "author": {
+          "type": "user",
+          "name": "Hannah Reyes"
+        },
+        "body": "<p>I want to cancel but the button says 'contact us'. Why can't I just cancel?</p>",
+        "created_at": 1785741480
+      },
+      {
+        "id": "tk_0057_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>Annual plans are cancelled by our team. I've done it for you.</p>",
+        "created_at": 1785751080
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0058",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1785834060,
+    "updated_at": 1785855600,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0015",
+      "name": "Ryan Doyle",
+      "email": "ryan.doyle@ivoryconsulting.example",
+      "account_id": "acc_010"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0058_p1",
+        "author": {
+          "type": "user",
+          "name": "Ryan Doyle"
+        },
+        "body": "<p>I was charged €1,188 for an annual renewal. I thought I was on monthly! Nobody reminded me.</p>",
+        "created_at": 1785834060
+      },
+      {
+        "id": "tk_0058_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>Your plan was annual from the start. We send a reminder 30 days before, but it may have gone to the previous admin.</p>",
+        "created_at": 1785847200
+      },
+      {
+        "id": "tk_0058_p3",
+        "author": {
+          "type": "user",
+          "name": "Ryan Doyle"
+        },
+        "body": "<p>Then you need to send it to all admins. I want a refund.</p>",
+        "created_at": 1785855600
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0059",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1785846600,
+    "updated_at": 1785851160,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0078",
+      "name": "Samuel Okafor",
+      "email": "samuel.okafor@lanternflyanalytics.example",
+      "account_id": "acc_042"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0059_p1",
+        "author": {
+          "type": "user",
+          "name": "Samuel Okafor"
+        },
+        "body": "<p>Can't find any contacts at companies under 10 people. Is the database only for bigger companies?</p>",
+        "created_at": 1785846600
+      },
+      {
+        "id": "tk_0059_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>Small companies are less covered, yes. It's on the data roadmap.</p>",
+        "created_at": 1785851160
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0060",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1785854520,
+    "updated_at": 1785855300,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0144",
+      "name": "Sanne Bakker",
+      "email": "sanne.bakker@goldcrestconsulting.example",
+      "account_id": "acc_076"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0060_p1",
+        "author": {
+          "type": "user",
+          "name": "Sanne Bakker"
+        },
+        "body": "<p>Mijn LinkedIn-stappen worden overgeslagen sinds de update van gisteren.</p>",
+        "created_at": 1785854520
+      },
+      {
+        "id": "tk_0060_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>Bedankt, we kijken ernaar.</p>",
+        "created_at": 1785855300
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0061",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1785918120,
+    "updated_at": 1785923100,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0002",
+      "name": "Noah Hughes",
+      "email": "noah.hughes@velvetlogistics.example",
+      "account_id": "acc_002"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0061_p1",
+        "author": {
+          "type": "user",
+          "name": "Noah Hughes"
+        },
+        "body": "<p>The constant disconnects are killing us. Two sales reps, both reconnecting every morning. We'll look at other tools if this isn't fixed soon.</p>",
+        "created_at": 1785918120
+      },
+      {
+        "id": "tk_0061_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>Fair. The fix ships in the next two weeks. I'll update you personally.</p>",
+        "created_at": 1785923100
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0062",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1785929880,
+    "updated_at": 1785930660,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0037",
+      "name": "James Reyes",
+      "email": "james.reyes@elmstoneenergy.example",
+      "account_id": "acc_023"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0062_p1",
+        "author": {
+          "type": "user",
+          "name": "James Reyes"
+        },
+        "body": "<p>Your help center articles are out of date. Screenshots show the old menu.</p>",
+        "created_at": 1785929880
+      },
+      {
+        "id": "tk_0062_p2",
+        "author": {
+          "type": "admin",
+          "name": "Tom"
+        },
+        "body": "<p>Thanks, the docs team is updating them this month.</p>",
+        "created_at": 1785930660
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0063",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1785944400,
+    "updated_at": 1785953700,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0036",
+      "name": "Ryan Lindqvist",
+      "email": "ryan.lindqvist@elmstoneenergy.example",
+      "account_id": "acc_023"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0063_p1",
+        "author": {
+          "type": "user",
+          "name": "Ryan Lindqvist"
+        },
+        "body": "<p>google workspace keeps saying 'reconnect your mailbox'. annoying.</p>",
+        "created_at": 1785944400
+      },
+      {
+        "id": "tk_0063_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>Sorry! Your admin may need to approve the app for the whole domain. Here's how.</p>",
+        "created_at": 1785953700
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0064",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1786175820,
+    "updated_at": 1786185120,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0013",
+      "name": "Hannah Okafor",
+      "email": "hannah.okafor@umberconsulting.example",
+      "account_id": "acc_009"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0064_p1",
+        "author": {
+          "type": "user",
+          "name": "Hannah Okafor"
+        },
+        "body": "<p>My Outlook mailbox disconnects every 2 or 3 days. I have to reconnect it each time and my sequences pause in between.</p>",
+        "created_at": 1786175820
+      },
+      {
+        "id": "tk_0064_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>Known issue with Microsoft sign-in tokens. A fix is being tested.</p>",
+        "created_at": 1786185120
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0065",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1786261560,
+    "updated_at": 1786270140,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0100",
+      "name": "Ryan Adeyemi",
+      "email": "ryan.adeyemi@willowlearning.example",
+      "account_id": "acc_053"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0065_p1",
+        "author": {
+          "type": "user",
+          "name": "Ryan Adeyemi"
+        },
+        "body": "<p>Need to change the signature in 40 steps across 12 sequences. Is there any bulk edit? Doing it one by one takes hours.</p>",
+        "created_at": 1786261560
+      },
+      {
+        "id": "tk_0065_p2",
+        "author": {
+          "type": "admin",
+          "name": "Tom"
+        },
+        "body": "<p>No bulk edit yet. Tip: use a snippet for the signature next time, then one change updates all.</p>",
+        "created_at": 1786270140
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0066",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1786371240,
+    "updated_at": 1786376220,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0044",
+      "name": "Noah Walsh",
+      "email": "noah.walsh@yarrowenergy.example",
+      "account_id": "acc_028"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0066_p1",
+        "author": {
+          "type": "user",
+          "name": "Noah Walsh"
+        },
+        "body": "<p>Emails sent from sequences don't show up in our CRM timeline. Our sales manager can't see what reps are doing.</p>",
+        "created_at": 1786371240
+      },
+      {
+        "id": "tk_0066_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>Activity sync is on per sequence. I've turned it on for all of yours.</p>",
+        "created_at": 1786375320
+      },
+      {
+        "id": "tk_0066_p3",
+        "author": {
+          "type": "user",
+          "name": "Noah Walsh"
+        },
+        "body": "<p>Thanks. Why is it off by default though</p>",
+        "created_at": 1786376220
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0067",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1786717140,
+    "updated_at": 1786723440,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0094",
+      "name": "Daniel Hughes",
+      "email": "daniel.hughes@bluefinlegal.example",
+      "account_id": "acc_051"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0067_p1",
+        "author": {
+          "type": "user",
+          "name": "Daniel Hughes"
+        },
+        "body": "<p>We send 400 emails a day from one mailbox and everything goes to spam now. Should we limit it? The tool never warned us.</p>",
+        "created_at": 1786717140
+      },
+      {
+        "id": "tk_0067_p2",
+        "author": {
+          "type": "admin",
+          "name": "Tom"
+        },
+        "body": "<p>We recommend under 50 a day per mailbox. You're right that the tool should warn. I'll pass it on.</p>",
+        "created_at": 1786723440
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0068",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1786798260,
+    "updated_at": 1786801380,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0018",
+      "name": "James Doyle",
+      "email": "james.doyle@ironbarksystems.example",
+      "account_id": "acc_012"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0068_p1",
+        "author": {
+          "type": "user",
+          "name": "James Doyle"
+        },
+        "body": "<p>Our legal team says every email must have an unsubscribe link. Can I add one automatically to all steps?</p>",
+        "created_at": 1786798260
+      },
+      {
+        "id": "tk_0068_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>Yes, under Settings, Compliance. It adds a footer to every step.</p>",
+        "created_at": 1786800060
+      },
+      {
+        "id": "tk_0068_p3",
+        "author": {
+          "type": "user",
+          "name": "James Doyle"
+        },
+        "body": "<p>Great. Would be nice if it was on by default for EU contacts.</p>",
+        "created_at": 1786801380
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0069",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1786873020,
+    "updated_at": 1786874280,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0010",
+      "name": "Noah Okafor",
+      "email": "noah.okafor@ivorylabs.example",
+      "account_id": "acc_006"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0069_p1",
+        "author": {
+          "type": "user",
+          "name": "Noah Okafor"
+        },
+        "body": "<p>The sync overwrote phone numbers in our CRM with empty values.</p>",
+        "created_at": 1786873020
+      },
+      {
+        "id": "tk_0069_p2",
+        "author": {
+          "type": "admin",
+          "name": "Leila"
+        },
+        "body": "<p>That's a bug when a field is empty here. Fixed now, and I'll help restore the data.</p>",
+        "created_at": 1786874280
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0070",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1786953780,
+    "updated_at": 1786967100,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0004",
+      "name": "Daniel Patel",
+      "email": "daniel.patel@pebblelegal.example",
+      "account_id": "acc_003"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0070_p1",
+        "author": {
+          "type": "user",
+          "name": "Daniel Patel"
+        },
+        "body": "<p>AI writer keeps making emails longer than I asked. I said 80 words, got 200.</p>",
+        "created_at": 1786953780
+      },
+      {
+        "id": "tk_0070_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>Thanks, the length setting isn't strict enough yet. Reported.</p>",
+        "created_at": 1786967100
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0071",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1787041200,
+    "updated_at": 1787045700,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0033",
+      "name": "Ethan Hughes",
+      "email": "ethan.hughes@keystonelabs.example",
+      "account_id": "acc_021"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0071_p1",
+        "author": {
+          "type": "user",
+          "name": "Ethan Hughes"
+        },
+        "body": "<p>Is there a template sequence to start from? Building from zero is hard the first time.</p>",
+        "created_at": 1787041200
+      },
+      {
+        "id": "tk_0071_p2",
+        "author": {
+          "type": "admin",
+          "name": "Leila"
+        },
+        "body": "<p>Yes, the template gallery has 12. It's under New sequence.</p>",
+        "created_at": 1787045700
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0072",
+    "type": "conversation",
+    "state": "open",
+    "created_at": 1787154300,
+    "updated_at": 1787154300,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0096",
+      "name": "Hannah Okafor",
+      "email": "hannah.okafor@bluefinlegal.example",
+      "account_id": "acc_051"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0072_p1",
+        "author": {
+          "type": "user",
+          "name": "Hannah Okafor"
+        },
+        "body": "<p>Where do I give the AI writer info about my product? It keeps describing us wrong</p>",
+        "created_at": 1787154300
+      }
+    ],
+    "tags": [
+      "waiting-on-us"
+    ]
+  },
+  {
+    "id": "tk_0073",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1787209440,
+    "updated_at": 1787210340,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0049",
+      "name": "Amara Patel",
+      "email": "amara.patel@granitelogistics.example",
+      "account_id": "acc_029"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0073_p1",
+        "author": {
+          "type": "user",
+          "name": "Amara Patel"
+        },
+        "body": "<p>Login link in the email expired before I clicked it. Third time today.</p>",
+        "created_at": 1787209440
+      },
+      {
+        "id": "tk_0073_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>The link lasts 15 minutes. You can also set a password in your profile.</p>",
+        "created_at": 1787210340
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0074",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1787300760,
+    "updated_at": 1787309940,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0062",
+      "name": "Grace Mensah",
+      "email": "grace.mensah@elmstonesystems.example",
+      "account_id": "acc_036"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0074_p1",
+        "author": {
+          "type": "user",
+          "name": "Grace Mensah"
+        },
+        "body": "<p>Setup call with Marta was super helpful, we launched our first sequence in 30 min.</p>",
+        "created_at": 1787300760
+      },
+      {
+        "id": "tk_0074_p2",
+        "author": {
+          "type": "admin",
+          "name": "Marta"
+        },
+        "body": "<p>Glad to hear it! I'll let her know.</p>",
+        "created_at": 1787309940
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0075",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1787303460,
+    "updated_at": 1787314380,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0029",
+      "name": "Hannah Reyes",
+      "email": "hannah.reyes@duskwoodsystems.example",
+      "account_id": "acc_018"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0075_p1",
+        "author": {
+          "type": "user",
+          "name": "Hannah Reyes"
+        },
+        "body": "<p>A contact replied on LinkedIn but the email sequence kept going.</p>",
+        "created_at": 1787303460
+      },
+      {
+        "id": "tk_0075_p2",
+        "author": {
+          "type": "admin",
+          "name": "Marta"
+        },
+        "body": "<p>Replies on one channel don't stop the other yet. We're working on it.</p>",
+        "created_at": 1787314380
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0076",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1787330520,
+    "updated_at": 1787333760,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0011",
+      "name": "Hannah Reyes",
+      "email": "hannah.reyes@amberrecruiting.example",
+      "account_id": "acc_007"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0076_p1",
+        "author": {
+          "type": "user",
+          "name": "Hannah Reyes"
+        },
+        "body": "<p>What does the grey dot next to an email mean? Verified or not? I can't find it anywhere.</p>",
+        "created_at": 1787330520
+      },
+      {
+        "id": "tk_0076_p2",
+        "author": {
+          "type": "admin",
+          "name": "Leila"
+        },
+        "body": "<p>Grey means not verified in the last 90 days. Fair point that it isn't explained, I'll share that.</p>",
+        "created_at": 1787333760
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0077",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1787388900,
+    "updated_at": 1787410680,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0011",
+      "name": "Hannah Reyes",
+      "email": "hannah.reyes@amberrecruiting.example",
+      "account_id": "acc_007"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0077_p1",
+        "author": {
+          "type": "user",
+          "name": "Hannah Reyes"
+        },
+        "body": "<p>Where is the cancel button? I've looked everywhere. Do I really have to email you?</p>",
+        "created_at": 1787388900
+      },
+      {
+        "id": "tk_0077_p2",
+        "author": {
+          "type": "admin",
+          "name": "Tom"
+        },
+        "body": "<p>Cancellation is under Billing, Plan, at the bottom. I can also do it for you.</p>",
+        "created_at": 1787400180
+      },
+      {
+        "id": "tk_0077_p3",
+        "author": {
+          "type": "user",
+          "name": "Hannah Reyes"
+        },
+        "body": "<p>It shouldn't be hidden like that.</p>",
+        "created_at": 1787410680
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0078",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1787473380,
+    "updated_at": 1787477520,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0142",
+      "name": "Wouter Maes",
+      "email": "wouter.maes@elmstonemanufacturing.example",
+      "account_id": "acc_074"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0078_p1",
+        "author": {
+          "type": "user",
+          "name": "Wouter Maes"
+        },
+        "body": "<p>Iemand heeft zich afgemeld maar kreeg toch nog een mail. Hoe kan dat?</p>",
+        "created_at": 1787473380
+      },
+      {
+        "id": "tk_0078_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>De afmelding kwam binnen terwijl de mail al ingepland stond. We bekijken dit.</p>",
+        "created_at": 1787477520
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0079",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1787480940,
+    "updated_at": 1787490000,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0092",
+      "name": "Owen Okafor",
+      "email": "owen.okafor@foxglovesystems.example",
+      "account_id": "acc_050"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0079_p1",
+        "author": {
+          "type": "user",
+          "name": "Owen Okafor"
+        },
+        "body": "<p>About 1 in 8 emails from my last export bounced. Is that normal?</p>",
+        "created_at": 1787480940
+      },
+      {
+        "id": "tk_0079_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>It's higher than usual. I've asked the data team to re-verify that list.</p>",
+        "created_at": 1787490000
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0080",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1787503740,
+    "updated_at": 1787506800,
+    "channel": "email",
+    "contact": {
+      "id": "ct_ext_offtopic-wrong-company",
+      "name": "Ethan Adeyemi",
+      "email": "ethan@offtopic-wrong-company.example",
+      "account_id": null
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0080_p1",
+        "author": {
+          "type": "user",
+          "name": "Ethan Adeyemi"
+        },
+        "body": "<p>Is this the support for the project management app? I can't log in to my boards.</p>",
+        "created_at": 1787503740
+      },
+      {
+        "id": "tk_0080_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>I think you're looking for a different company, sorry!</p>",
+        "created_at": 1787506800
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0081",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1787582100,
+    "updated_at": 1787586900,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0166",
+      "name": "Carmen Delgado",
+      "email": "carmen.delgado@cinderconsulting.example",
+      "account_id": "acc_088"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0081_p1",
+        "author": {
+          "type": "user",
+          "name": "Carmen Delgado"
+        },
+        "body": "<p>Todos nuestros correos van a spam desde hace un mes.</p>",
+        "created_at": 1787582100
+      },
+      {
+        "id": "tk_0081_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>Lo revisamos juntos. Te mando la guía de configuración.</p>",
+        "created_at": 1787586900
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0082",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1787997300,
+    "updated_at": 1787999280,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0018",
+      "name": "James Doyle",
+      "email": "james.doyle@ironbarksystems.example",
+      "account_id": "acc_012"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0082_p1",
+        "author": {
+          "type": "user",
+          "name": "James Doyle"
+        },
+        "body": "<p>The contact says 'verified' but the email bounced the next day.</p>",
+        "created_at": 1787997300
+      },
+      {
+        "id": "tk_0082_p2",
+        "author": {
+          "type": "admin",
+          "name": "Marta"
+        },
+        "body": "<p>Thanks, I've reported it so the record gets re-checked.</p>",
+        "created_at": 1787999280
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0083",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1788260340,
+    "updated_at": 1788261120,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0011",
+      "name": "Hannah Reyes",
+      "email": "hannah.reyes@amberrecruiting.example",
+      "account_id": "acc_007"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0083_p1",
+        "author": {
+          "type": "user",
+          "name": "Hannah Reyes"
+        },
+        "body": "<p>I'm a solo founder. €99 a month is a lot when I'm only sending to 300 prospects. Is there a smaller plan?</p>",
+        "created_at": 1788260340
+      },
+      {
+        "id": "tk_0083_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>Starter is our smallest plan. We sometimes run founder discounts, I'll check.</p>",
+        "created_at": 1788261120
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0084",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1788270900,
+    "updated_at": 1788275580,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0019",
+      "name": "Hannah Hartley",
+      "email": "hannah.hartley@ironbarksystems.example",
+      "account_id": "acc_012"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0084_p1",
+        "author": {
+          "type": "user",
+          "name": "Hannah Hartley"
+        },
+        "body": "<p>Open rate fell from 45% to 12% in a month. Pretty sure we're in spam. How do I check?</p>",
+        "created_at": 1788270900
+      },
+      {
+        "id": "tk_0084_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>Open rates are less reliable now, but a drop that big usually means spam. Try the placement test in Settings.</p>",
+        "created_at": 1788275580
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0085",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1788338220,
+    "updated_at": 1788345300,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0003",
+      "name": "Noah Mensah",
+      "email": "noah.mensah@pebblelegal.example",
+      "account_id": "acc_003"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0085_p1",
+        "author": {
+          "type": "user",
+          "name": "Noah Mensah"
+        },
+        "body": "<p>Out of office replies stop my sequences. Half of August my prospects were on holiday so most sequences just died.</p>",
+        "created_at": 1788338220
+      },
+      {
+        "id": "tk_0085_p2",
+        "author": {
+          "type": "admin",
+          "name": "Marta"
+        },
+        "body": "<p>Out-of-office detection exists but misses some formats. Can you forward an example?</p>",
+        "created_at": 1788345300
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0086",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1788339660,
+    "updated_at": 1788343680,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0006",
+      "name": "Leo Hughes",
+      "email": "leo.hughes@ironbarkconsulting.example",
+      "account_id": "acc_004"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0086_p1",
+        "author": {
+          "type": "user",
+          "name": "Leo Hughes"
+        },
+        "body": "<p>I can't search my inbox by company name, only by person.</p>",
+        "created_at": 1788339660
+      },
+      {
+        "id": "tk_0086_p2",
+        "author": {
+          "type": "admin",
+          "name": "Leila"
+        },
+        "body": "<p>Company search in the inbox is on our list.</p>",
+        "created_at": 1788343680
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0087",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1788423420,
+    "updated_at": 1788444660,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0088",
+      "name": "James Patel",
+      "email": "james.patel@copperlinerobotics.example",
+      "account_id": "acc_048"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0087_p1",
+        "author": {
+          "type": "user",
+          "name": "James Patel"
+        },
+        "body": "<p>We sell to logistics companies in Sweden and Norway. Search gives me 14 results for a market where there should be hundreds.</p>",
+        "created_at": 1788423420
+      },
+      {
+        "id": "tk_0087_p2",
+        "author": {
+          "type": "admin",
+          "name": "Tom"
+        },
+        "body": "<p>Our Nordic coverage is thinner than Western Europe, you're right. I've passed this to the data team.</p>",
+        "created_at": 1788436440
+      },
+      {
+        "id": "tk_0087_p3",
+        "author": {
+          "type": "user",
+          "name": "James Patel"
+        },
+        "body": "<p>Then I can't really use the database for my main market. Is it on the roadmap?</p>",
+        "created_at": 1788444660
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0088",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1788523500,
+    "updated_at": 1788523500,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0061",
+      "name": "Chloe Reyes",
+      "email": "chloe.reyes@driftwoodanalytics.example",
+      "account_id": "acc_035"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0088_p1",
+        "author": {
+          "type": "user",
+          "name": "Chloe Reyes"
+        },
+        "body": "<p>.</p>",
+        "created_at": 1788523500
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0089",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1788535140,
+    "updated_at": 1788558540,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0041",
+      "name": "Olivia Hughes",
+      "email": "olivia.hughes@saltmarshrobotics.example",
+      "account_id": "acc_025"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0089_p1",
+        "author": {
+          "type": "user",
+          "name": "Olivia Hughes"
+        },
+        "body": "<p>Why did our invoice go up? We didn't add anyone.</p>",
+        "created_at": 1788535140
+      },
+      {
+        "id": "tk_0089_p2",
+        "author": {
+          "type": "admin",
+          "name": "Leila"
+        },
+        "body": "<p>A seat was added when a colleague accepted an invite on the 3rd. Shall I remove it?</p>",
+        "created_at": 1788548580
+      },
+      {
+        "id": "tk_0089_p3",
+        "author": {
+          "type": "user",
+          "name": "Olivia Hughes"
+        },
+        "body": "<p>Yes please. Adding a seat should ask the admin first.</p>",
+        "created_at": 1788558540
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0090",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1788605040,
+    "updated_at": 1788616080,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0016",
+      "name": "Daniel Brooks",
+      "email": "daniel.brooks@harborsoftware.example",
+      "account_id": "acc_011"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0090_p1",
+        "author": {
+          "type": "user",
+          "name": "Daniel Brooks"
+        },
+        "body": "<p>Does adding a link in the first email send it to spam? Our marketing team says yes, sales says no. Who's right</p>",
+        "created_at": 1788605040
+      },
+      {
+        "id": "tk_0090_p2",
+        "author": {
+          "type": "admin",
+          "name": "Leila"
+        },
+        "body": "<p>Links in the first email can lower placement, especially shortened ones. We have a guide on it.</p>",
+        "created_at": 1788616080
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0091",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1788775860,
+    "updated_at": 1788785460,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0049",
+      "name": "Amara Patel",
+      "email": "amara.patel@granitelogistics.example",
+      "account_id": "acc_029"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0091_p1",
+        "author": {
+          "type": "user",
+          "name": "Amara Patel"
+        },
+        "body": "<p>My sequence paused itself and nobody told me. I lost a full week of sending before I noticed.</p>",
+        "created_at": 1788775860
+      },
+      {
+        "id": "tk_0091_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>It paused because the mailbox disconnected. We should have notified you, sorry.</p>",
+        "created_at": 1788785460
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0092",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1789051620,
+    "updated_at": 1789061940,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0089",
+      "name": "Priya Nakamura",
+      "email": "priya.nakamura@birchsecurity.example",
+      "account_id": "acc_049"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0092_p1",
+        "author": {
+          "type": "user",
+          "name": "Priya Nakamura"
+        },
+        "body": "<p>How do I copy a sequence to my colleague's account? We want the same one for both of us.</p>",
+        "created_at": 1789051620
+      },
+      {
+        "id": "tk_0092_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>Sequences can only be shared on the Growth plan and above.</p>",
+        "created_at": 1789059960
+      },
+      {
+        "id": "tk_0092_p3",
+        "author": {
+          "type": "user",
+          "name": "Priya Nakamura"
+        },
+        "body": "<p>Hm. Copy paste it is then.</p>",
+        "created_at": 1789061940
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0093",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1789211400,
+    "updated_at": 1789213680,
+    "channel": "email",
+    "contact": {
+      "id": "ct_ext_offtopic-job",
+      "name": "Zoe Walsh",
+      "email": "zoe@offtopic-job.example",
+      "account_id": null
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0093_p1",
+        "author": {
+          "type": "user",
+          "name": "Zoe Walsh"
+        },
+        "body": "<p>Hi, I saw you're hiring an SDR. Can I send my CV here?</p>",
+        "created_at": 1789211400
+      },
+      {
+        "id": "tk_0093_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>Thanks for your interest! Please apply through our careers page.</p>",
+        "created_at": 1789213680
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0094",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1789218540,
+    "updated_at": 1789224180,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0133",
+      "name": "Eva Claes",
+      "email": "eva.claes@heronlearning.example",
+      "account_id": "acc_071"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0094_p1",
+        "author": {
+          "type": "user",
+          "name": "Eva Claes"
+        },
+        "body": "<p>Al onze mails komen in de spam terecht. Hebben jullie een test om te zien waarom?</p>",
+        "created_at": 1789218540
+      },
+      {
+        "id": "tk_0094_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>Ja, de plaatsingstest onder Instellingen. Ik stuur je de link.</p>",
+        "created_at": 1789224180
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0095",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1789218720,
+    "updated_at": 1789220820,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0012",
+      "name": "Ethan Walsh",
+      "email": "ethan.walsh@keystonemanufacturing.example",
+      "account_id": "acc_008"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0095_p1",
+        "author": {
+          "type": "user",
+          "name": "Ethan Walsh"
+        },
+        "body": "<p>My credits reset date isn't shown anywhere. When do I get new credits?</p>",
+        "created_at": 1789218720
+      },
+      {
+        "id": "tk_0095_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>On your billing date each month. We'll show it on the credits page.</p>",
+        "created_at": 1789220820
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0096",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1789380600,
+    "updated_at": 1789382520,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0091",
+      "name": "Noah Patel",
+      "email": "noah.patel@birchsecurity.example",
+      "account_id": "acc_049"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0096_p1",
+        "author": {
+          "type": "user",
+          "name": "Noah Patel"
+        },
+        "body": "<p>I'd love one inbox for email and LinkedIn replies. Now I switch between tabs all day and miss messages.</p>",
+        "created_at": 1789380600
+      },
+      {
+        "id": "tk_0096_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>Unified inbox is on our roadmap. I'll add your vote.</p>",
+        "created_at": 1789382520
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0097",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1789381080,
+    "updated_at": 1789393200,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0118",
+      "name": "Camille Moreau",
+      "email": "camille.moreau@cobaltpartners.example",
+      "account_id": "acc_062"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0097_p1",
+        "author": {
+          "type": "user",
+          "name": "Camille Moreau"
+        },
+        "body": "<p>Le rédacteur IA écrit en anglais même quand le contact est français. Il faut tout traduire à la main.</p>",
+        "created_at": 1789381080
+      },
+      {
+        "id": "tk_0097_p2",
+        "author": {
+          "type": "admin",
+          "name": "Marta"
+        },
+        "body": "<p>Vous pouvez choisir la langue dans les réglages de l'étape. On note que ce devrait être automatique.</p>",
+        "created_at": 1789393200
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0098",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1789386600,
+    "updated_at": 1789394400,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0023",
+      "name": "Daniel Brooks",
+      "email": "daniel.brooks@duskwoodsoftware.example",
+      "account_id": "acc_014"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0098_p1",
+        "author": {
+          "type": "user",
+          "name": "Daniel Brooks"
+        },
+        "body": "<p>Email went out as 'Hi ,' with no first name. To 80 people. The variable was empty for those contacts.</p>",
+        "created_at": 1789386600
+      },
+      {
+        "id": "tk_0098_p2",
+        "author": {
+          "type": "admin",
+          "name": "Marta"
+        },
+        "body": "<p>Really sorry. You can set a fallback value, like 'Hi there', in the variable menu.</p>",
+        "created_at": 1789391220
+      },
+      {
+        "id": "tk_0098_p3",
+        "author": {
+          "type": "user",
+          "name": "Daniel Brooks"
+        },
+        "body": "<p>Why isn't there a check before sending? This should be blocked.</p>",
+        "created_at": 1789394400
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0099",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1789546560,
+    "updated_at": 1789556280,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0075",
+      "name": "Maya Adeyemi",
+      "email": "maya.adeyemi@ironbarklegal.example",
+      "account_id": "acc_041"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0099_p1",
+        "author": {
+          "type": "user",
+          "name": "Maya Adeyemi"
+        },
+        "body": "<p>Two of my reps contacted the same prospect the same day. Can't the tool warn when someone else already has the contact in a sequence?</p>",
+        "created_at": 1789546560
+      },
+      {
+        "id": "tk_0099_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>There's a 'contact owner' rule you can enable. I'll show you.</p>",
+        "created_at": 1789556280
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0100",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1789560540,
+    "updated_at": 1789565100,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0063",
+      "name": "Priya Nakamura",
+      "email": "priya.nakamura@elmstonesystems.example",
+      "account_id": "acc_036"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0100_p1",
+        "author": {
+          "type": "user",
+          "name": "Priya Nakamura"
+        },
+        "body": "<p>Adding 500 contacts to a sequence takes several minutes and the page freezes.</p>",
+        "created_at": 1789560540
+      },
+      {
+        "id": "tk_0100_p2",
+        "author": {
+          "type": "admin",
+          "name": "Leila"
+        },
+        "body": "<p>Large adds run in the background now; refresh after a minute.</p>",
+        "created_at": 1789565100
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0101",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1789565400,
+    "updated_at": 1789574880,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0028",
+      "name": "Zoe Adeyemi",
+      "email": "zoe.adeyemi@duskwoodsystems.example",
+      "account_id": "acc_018"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0101_p1",
+        "author": {
+          "type": "user",
+          "name": "Zoe Adeyemi"
+        },
+        "body": "<p>Inbox is so slow today. Clicking a reply takes ages to open.</p>",
+        "created_at": 1789565400
+      },
+      {
+        "id": "tk_0101_p2",
+        "author": {
+          "type": "admin",
+          "name": "Tom"
+        },
+        "body": "<p>We had a slowdown this morning, it's resolved now.</p>",
+        "created_at": 1789574880
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0102",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1789644120,
+    "updated_at": 1789648200,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0096",
+      "name": "Hannah Okafor",
+      "email": "hannah.okafor@bluefinlegal.example",
+      "account_id": "acc_051"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0102_p1",
+        "author": {
+          "type": "user",
+          "name": "Hannah Okafor"
+        },
+        "body": "<p>Just wanted to say the new phone number field is great. Hit rate on our call blocks went up noticeably.</p>",
+        "created_at": 1789644120
+      },
+      {
+        "id": "tk_0102_p2",
+        "author": {
+          "type": "admin",
+          "name": "Leila"
+        },
+        "body": "<p>Love to hear it, thanks for telling us!</p>",
+        "created_at": 1789648200
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0103",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1789890600,
+    "updated_at": 1789894800,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0061",
+      "name": "Chloe Reyes",
+      "email": "chloe.reyes@driftwoodanalytics.example",
+      "account_id": "acc_035"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0103_p1",
+        "author": {
+          "type": "user",
+          "name": "Chloe Reyes"
+        },
+        "body": "<p>Your health check says my domain is fine but everything lands in spam anyway.</p>",
+        "created_at": 1789890600
+      },
+      {
+        "id": "tk_0103_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>The check covers setup, not reputation. Let's look at your sending volume.</p>",
+        "created_at": 1789894800
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0104",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1789916580,
+    "updated_at": 1789926000,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0111",
+      "name": "Inès Rousseau",
+      "email": "ines.rousseau@quarrysystems.example",
+      "account_id": "acc_059"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0104_p1",
+        "author": {
+          "type": "user",
+          "name": "Inès Rousseau"
+        },
+        "body": "<p>La synchronisation avec notre CRM s'arrête toutes les nuits sans message d'erreur.</p>",
+        "created_at": 1789916580
+      },
+      {
+        "id": "tk_0104_p2",
+        "author": {
+          "type": "admin",
+          "name": "Marta"
+        },
+        "body": "<p>On regarde les journaux et je reviens vers vous.</p>",
+        "created_at": 1789926000
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0105",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1790009700,
+    "updated_at": 1790009700,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0125",
+      "name": "Lieke Peeters",
+      "email": "lieke.peeters@goldcrestmanufacturing.example",
+      "account_id": "acc_067"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0105_p1",
+        "author": {
+          "type": "user",
+          "name": "Lieke Peeters"
+        },
+        "body": "<p>Ik ben afwezig tot en met vrijdag. Uw e-mail wordt niet doorgestuurd.</p>",
+        "created_at": 1790009700
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0106",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1790086680,
+    "updated_at": 1790095260,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0100",
+      "name": "Ryan Adeyemi",
+      "email": "ryan.adeyemi@willowlearning.example",
+      "account_id": "acc_053"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0106_p1",
+        "author": {
+          "type": "user",
+          "name": "Ryan Adeyemi"
+        },
+        "body": "<p>A prospect replied 'not interested' and still got two follow-ups. He was furious and posted about it on LinkedIn.</p>",
+        "created_at": 1790086680
+      },
+      {
+        "id": "tk_0106_p2",
+        "author": {
+          "type": "admin",
+          "name": "Leila"
+        },
+        "body": "<p>I'm really sorry. The reply came from a different address than the one we emailed, so it wasn't matched. We're looking at a fix.</p>",
+        "created_at": 1790095260
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0107",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1790095980,
+    "updated_at": 1790103780,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0066",
+      "name": "Zoe Carter",
+      "email": "zoe.carter@ironbarkanalytics.example",
+      "account_id": "acc_037"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0107_p1",
+        "author": {
+          "type": "user",
+          "name": "Zoe Carter"
+        },
+        "body": "<p>The contacts page takes 15 seconds to load with 20k contacts. Every filter change is another 15 seconds.</p>",
+        "created_at": 1790095980
+      },
+      {
+        "id": "tk_0107_p2",
+        "author": {
+          "type": "admin",
+          "name": "Leila"
+        },
+        "body": "<p>We know large lists are slow. Improvements are in progress.</p>",
+        "created_at": 1790103780
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0108",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1790241060,
+    "updated_at": 1790241180,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0037",
+      "name": "James Reyes",
+      "email": "james.reyes@elmstoneenergy.example",
+      "account_id": "acc_023"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0108_p1",
+        "author": {
+          "type": "user",
+          "name": "James Reyes"
+        },
+        "body": "<p>Search filter for 'healthcare' returns pharma giants only. I need small clinics and dental groups. Is there a way to filter by company size AND sub-industry?</p>",
+        "created_at": 1790241060
+      },
+      {
+        "id": "tk_0108_p2",
+        "author": {
+          "type": "admin",
+          "name": "Leila"
+        },
+        "body": "<p>Sub-industry filters aren't available yet. You can combine industry with headcount, which may help.</p>",
+        "created_at": 1790241180
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0109",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1790251320,
+    "updated_at": 1790266020,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0076",
+      "name": "Ryan Lindqvist",
+      "email": "ryan.lindqvist@lanternflyanalytics.example",
+      "account_id": "acc_042"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0109_p1",
+        "author": {
+          "type": "user",
+          "name": "Ryan Lindqvist"
+        },
+        "body": "<p>Half the LinkedIn steps show 'skipped' with no reason. The contacts have LinkedIn profiles, I checked.</p>",
+        "created_at": 1790251320
+      },
+      {
+        "id": "tk_0109_p2",
+        "author": {
+          "type": "admin",
+          "name": "Leila"
+        },
+        "body": "<p>Skips happen when the extension is closed when the step is due. We'll add the reason to the log.</p>",
+        "created_at": 1790256000
+      },
+      {
+        "id": "tk_0109_p3",
+        "author": {
+          "type": "user",
+          "name": "Ryan Lindqvist"
+        },
+        "body": "<p>So I need to keep my browser open all day?</p>",
+        "created_at": 1790266020
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0110",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1790257440,
+    "updated_at": 1790270100,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0074",
+      "name": "Noah Hartley",
+      "email": "noah.hartley@maplewoodpartners.example",
+      "account_id": "acc_040"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0110_p1",
+        "author": {
+          "type": "user",
+          "name": "Noah Hartley"
+        },
+        "body": "<p>Sync status says 'error 429' since yesterday. What does that mean and what do I do?</p>",
+        "created_at": 1790257440
+      },
+      {
+        "id": "tk_0110_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>Your CRM is limiting how many requests we send. It retries by itself; I've slowed the sync for your account.</p>",
+        "created_at": 1790258880
+      },
+      {
+        "id": "tk_0110_p3",
+        "author": {
+          "type": "user",
+          "name": "Noah Hartley"
+        },
+        "body": "<p>Would help if the error said that in plain words</p>",
+        "created_at": 1790270100
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0111",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1790320260,
+    "updated_at": 1790341080,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0039",
+      "name": "Samuel Brooks",
+      "email": "samuel.brooks@ironbarksoftware.example",
+      "account_id": "acc_024"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0111_p1",
+        "author": {
+          "type": "user",
+          "name": "Samuel Brooks"
+        },
+        "body": "<p>Hi, I exported 200 contacts from the database last week and 31 of them bounced. That's way too many, my domain is going to get burned.</p>",
+        "created_at": 1790320260
+      },
+      {
+        "id": "tk_0111_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>Sorry about that. Can you share the list name? I'll check when those emails were last verified.</p>",
+        "created_at": 1790327040
+      },
+      {
+        "id": "tk_0111_p3",
+        "author": {
+          "type": "user",
+          "name": "Samuel Brooks"
+        },
+        "body": "<p>Fintech CFOs Benelux. Most bounces are people who left their company months ago.</p>",
+        "created_at": 1790341080
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0112",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1790324640,
+    "updated_at": 1790335560,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0036",
+      "name": "Ryan Lindqvist",
+      "email": "ryan.lindqvist@elmstoneenergy.example",
+      "account_id": "acc_023"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0112_p1",
+        "author": {
+          "type": "user",
+          "name": "Ryan Lindqvist"
+        },
+        "body": "<p>Saved a sequence, got a spinner, then it said 'something went wrong'. Lost 20 minutes of edits.</p>",
+        "created_at": 1790324640
+      },
+      {
+        "id": "tk_0112_p2",
+        "author": {
+          "type": "admin",
+          "name": "Marta"
+        },
+        "body": "<p>Sorry. Autosave is coming so this won't happen again.</p>",
+        "created_at": 1790335560
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0113",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1790340600,
+    "updated_at": 1790346960,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0077",
+      "name": "Daniel Doyle",
+      "email": "daniel.doyle@lanternflyanalytics.example",
+      "account_id": "acc_042"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0113_p1",
+        "author": {
+          "type": "user",
+          "name": "Daniel Doyle"
+        },
+        "body": "<p>Can the AI writer use the prospect's latest LinkedIn post? That would make it less generic.</p>",
+        "created_at": 1790340600
+      },
+      {
+        "id": "tk_0113_p2",
+        "author": {
+          "type": "admin",
+          "name": "Leila"
+        },
+        "body": "<p>That's being explored. I've added your vote.</p>",
+        "created_at": 1790346960
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0114",
+    "type": "conversation",
+    "state": "open",
+    "created_at": 1790520960,
+    "updated_at": 1790520960,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0085",
+      "name": "Amara Patel",
+      "email": "amara.patel@brightfoldsoftware.example",
+      "account_id": "acc_046"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0114_p1",
+        "author": {
+          "type": "user",
+          "name": "Amara Patel"
+        },
+        "body": "<p>Spam again. Third ticket about this. Please escalate.</p>",
+        "created_at": 1790520960
+      }
+    ],
+    "tags": [
+      "waiting-on-us"
+    ]
+  },
+  {
+    "id": "tk_0115",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1790611860,
+    "updated_at": 1790611860,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0122",
+      "name": "Sarah Girard",
+      "email": "sarah.girard@cinderenergy.example",
+      "account_id": "acc_065"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0115_p1",
+        "author": {
+          "type": "user",
+          "name": "Sarah Girard"
+        },
+        "body": "<p>Je suis absent jusqu'au 2 septembre. Votre message sera traité à mon retour.</p>",
+        "created_at": 1790611860
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0116",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1790755560,
+    "updated_at": 1790755560,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0053",
+      "name": "Amara Patel",
+      "email": "amara.patel@copperlinesystems.example",
+      "account_id": "acc_031"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0116_p1",
+        "author": {
+          "type": "user",
+          "name": "Amara Patel"
+        },
+        "body": "<p>hi</p>",
+        "created_at": 1790755560
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0117",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1790783040,
+    "updated_at": 1790792580,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0078",
+      "name": "Samuel Okafor",
+      "email": "samuel.okafor@lanternflyanalytics.example",
+      "account_id": "acc_042"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0117_p1",
+        "author": {
+          "type": "user",
+          "name": "Samuel Okafor"
+        },
+        "body": "<p>I opened a ticket 4 days ago and got no answer. For a paid tool that's not ok.</p>",
+        "created_at": 1790783040
+      },
+      {
+        "id": "tk_0117_p2",
+        "author": {
+          "type": "admin",
+          "name": "Tom"
+        },
+        "body": "<p>You're right, sorry. We had a backlog. Here's the answer to your original question.</p>",
+        "created_at": 1790792580
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0118",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1790844600,
+    "updated_at": 1790850360,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0084",
+      "name": "Amara Fischer",
+      "email": "amara.fischer@lanternflyfinance.example",
+      "account_id": "acc_045"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0118_p1",
+        "author": {
+          "type": "user",
+          "name": "Amara Fischer"
+        },
+        "body": "<p>I have 6 sequences running and no idea which one actually books meetings. The stats show opens and replies but not meetings.</p>",
+        "created_at": 1790844600
+      },
+      {
+        "id": "tk_0118_p2",
+        "author": {
+          "type": "admin",
+          "name": "Tom"
+        },
+        "body": "<p>Meetings are tracked if you mark the reply as 'meeting booked'. I know it's manual.</p>",
+        "created_at": 1790850360
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0119",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1790856840,
+    "updated_at": 1790869380,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0053",
+      "name": "Amara Patel",
+      "email": "amara.patel@copperlinesystems.example",
+      "account_id": "acc_031"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0119_p1",
+        "author": {
+          "type": "user",
+          "name": "Amara Patel"
+        },
+        "body": "<p>Can I downgrade mid-year on an annual plan?</p>",
+        "created_at": 1790856840
+      },
+      {
+        "id": "tk_0119_p2",
+        "author": {
+          "type": "admin",
+          "name": "Leila"
+        },
+        "body": "<p>Downgrades apply at renewal on annual plans.</p>",
+        "created_at": 1790869380
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0120",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1790867100,
+    "updated_at": 1790869500,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0118",
+      "name": "Camille Moreau",
+      "email": "camille.moreau@cobaltpartners.example",
+      "account_id": "acc_062"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0120_p1",
+        "author": {
+          "type": "user",
+          "name": "Camille Moreau"
+        },
+        "body": "<p>Beaucoup de contacts ont changé d'entreprise et la base ne le sait pas.</p>",
+        "created_at": 1790867100
+      },
+      {
+        "id": "tk_0120_p2",
+        "author": {
+          "type": "admin",
+          "name": "Marta"
+        },
+        "body": "<p>Merci, je transmets à l'équipe data.</p>",
+        "created_at": 1790869500
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0121",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1790932020,
+    "updated_at": 1790940120,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0032",
+      "name": "James Brooks",
+      "email": "james.brooks@lanternflyrobotics.example",
+      "account_id": "acc_020"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0121_p1",
+        "author": {
+          "type": "user",
+          "name": "James Brooks"
+        },
+        "body": "<p>I want my team lead to see all reps' sequences without being admin. Is there a manager role?</p>",
+        "created_at": 1790932020
+      },
+      {
+        "id": "tk_0121_p2",
+        "author": {
+          "type": "admin",
+          "name": "Tom"
+        },
+        "body": "<p>Not yet. Today it's admin or member. I've added your vote.</p>",
+        "created_at": 1790940120
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0122",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1790939280,
+    "updated_at": 1790946180,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0085",
+      "name": "Amara Patel",
+      "email": "amara.patel@brightfoldsoftware.example",
+      "account_id": "acc_046"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0122_p1",
+        "author": {
+          "type": "user",
+          "name": "Amara Patel"
+        },
+        "body": "<p>We're a two person team. Do you have a startup discount?</p>",
+        "created_at": 1790939280
+      },
+      {
+        "id": "tk_0122_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>We have a startup program for the first year. I'll send details.</p>",
+        "created_at": 1790946180
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0123",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1791046320,
+    "updated_at": 1791047040,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0016",
+      "name": "Daniel Brooks",
+      "email": "daniel.brooks@harborsoftware.example",
+      "account_id": "acc_011"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0123_p1",
+        "author": {
+          "type": "user",
+          "name": "Daniel Brooks"
+        },
+        "body": "<p>When a prospect replies, can you create a deal in the CRM automatically? Right now my reps do it by hand and forget half.</p>",
+        "created_at": 1791046320
+      },
+      {
+        "id": "tk_0123_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>Not today, but you can do it with our webhook and an automation tool.</p>",
+        "created_at": 1791047040
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0124",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1791117000,
+    "updated_at": 1791123720,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0037",
+      "name": "James Reyes",
+      "email": "james.reyes@elmstoneenergy.example",
+      "account_id": "acc_023"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0124_p1",
+        "author": {
+          "type": "user",
+          "name": "James Reyes"
+        },
+        "body": "<p>Search keeps spinning when I add more than 3 filters. After a minute it just shows nothing. Chrome, latest version.</p>",
+        "created_at": 1791117000
+      },
+      {
+        "id": "tk_0124_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>Thanks, we can reproduce it with 4+ filters. Engineering is on it.</p>",
+        "created_at": 1791123720
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0125",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1791132420,
+    "updated_at": 1791143100,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0017",
+      "name": "Daniel Nakamura",
+      "email": "daniel.nakamura@ironbarksystems.example",
+      "account_id": "acc_012"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0125_p1",
+        "author": {
+          "type": "user",
+          "name": "Daniel Nakamura"
+        },
+        "body": "<p>Our invoice is missing our VAT number so our accountant can't book it. Can you resend?</p>",
+        "created_at": 1791132420
+      },
+      {
+        "id": "tk_0125_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>Done. You can add the VAT number in Billing so it appears on future invoices.</p>",
+        "created_at": 1791143100
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0126",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1791197940,
+    "updated_at": 1791210720,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0121",
+      "name": "Antoine Rousseau",
+      "email": "antoine.rousseau@cinderenergy.example",
+      "account_id": "acc_065"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0126_p1",
+        "author": {
+          "type": "user",
+          "name": "Antoine Rousseau"
+        },
+        "body": "<p>Bonjour, j'ai reçu une facture alors que j'avais annulé en août. Pouvez-vous vérifier ?</p>",
+        "created_at": 1791197940
+      },
+      {
+        "id": "tk_0126_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>Bonjour, l'annulation n'avait pas été confirmée. Je vous rembourse et je clôture le compte.</p>",
+        "created_at": 1791210720
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0127",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1791213120,
+    "updated_at": 1791221100,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0057",
+      "name": "Ethan Brooks",
+      "email": "ethan.brooks@birchlegal.example",
+      "account_id": "acc_033"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0127_p1",
+        "author": {
+          "type": "user",
+          "name": "Ethan Brooks"
+        },
+        "body": "<p>Is there a calendar integration so meetings booked from emails are counted?</p>",
+        "created_at": 1791213120
+      },
+      {
+        "id": "tk_0127_p2",
+        "author": {
+          "type": "admin",
+          "name": "Tom"
+        },
+        "body": "<p>Not yet. You can mark replies as 'meeting booked' manually.</p>",
+        "created_at": 1791221100
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0128",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1791376380,
+    "updated_at": 1791396720,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0084",
+      "name": "Amara Fischer",
+      "email": "amara.fischer@lanternflyfinance.example",
+      "account_id": "acc_045"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0128_p1",
+        "author": {
+          "type": "user",
+          "name": "Amara Fischer"
+        },
+        "body": "<p>Can I send one sequence from 3 mailboxes, rotating? To spread volume.</p>",
+        "created_at": 1791376380
+      },
+      {
+        "id": "tk_0128_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>Mailbox rotation is available on Scale.</p>",
+        "created_at": 1791385920
+      },
+      {
+        "id": "tk_0128_p3",
+        "author": {
+          "type": "user",
+          "name": "Amara Fischer"
+        },
+        "body": "<p>We're on Growth and can't justify Scale just for that.</p>",
+        "created_at": 1791396720
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0129",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1791634500,
+    "updated_at": 1791645060,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0016",
+      "name": "Daniel Brooks",
+      "email": "daniel.brooks@harborsoftware.example",
+      "account_id": "acc_011"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0129_p1",
+        "author": {
+          "type": "user",
+          "name": "Daniel Brooks"
+        },
+        "body": "<p>My LinkedIn is restricted for a week. That's my main channel. I'm scared to turn the LinkedIn steps back on.</p>",
+        "created_at": 1791634500
+      },
+      {
+        "id": "tk_0129_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>I'm sorry. We'll review your settings so it doesn't happen again.</p>",
+        "created_at": 1791645060
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0130",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1791641280,
+    "updated_at": 1791653280,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0012",
+      "name": "Ethan Walsh",
+      "email": "ethan.walsh@keystonemanufacturing.example",
+      "account_id": "acc_008"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0130_p1",
+        "author": {
+          "type": "user",
+          "name": "Ethan Walsh"
+        },
+        "body": "<p>Can I pause LinkedIn steps for all sequences at once? LinkedIn warned me again.</p>",
+        "created_at": 1791641280
+      },
+      {
+        "id": "tk_0130_p2",
+        "author": {
+          "type": "admin",
+          "name": "Leila"
+        },
+        "body": "<p>There's no global pause yet. You can pause each sequence.</p>",
+        "created_at": 1791653280
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0131",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1791881580,
+    "updated_at": 1791885840,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0161",
+      "name": "Jonas Hofmann",
+      "email": "jonas.hofmann@harborlabs.example",
+      "account_id": "acc_085"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0131_p1",
+        "author": {
+          "type": "user",
+          "name": "Jonas Hofmann"
+        },
+        "body": "<p>Unsere Mails landen bei fast allen Empfängern im Spam. Gibt es eine Möglichkeit, das Postfach aufzuwärmen?</p>",
+        "created_at": 1791881580
+      },
+      {
+        "id": "tk_0131_p2",
+        "author": {
+          "type": "admin",
+          "name": "Leila"
+        },
+        "body": "<p>Eine Aufwärmfunktion gibt es noch nicht. Ich schicke Ihnen unseren Leitfaden.</p>",
+        "created_at": 1791885840
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0132",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1791891060,
+    "updated_at": 1791898920,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0030",
+      "name": "Leo Nakamura",
+      "email": "leo.nakamura@zephyrlogistics.example",
+      "account_id": "acc_019"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0132_p1",
+        "author": {
+          "type": "user",
+          "name": "Leo Nakamura"
+        },
+        "body": "<p>I don't understand the difference between a delay and a wait condition. I set up a sequence and step 2 went out the same minute as step 1.</p>",
+        "created_at": 1791891060
+      },
+      {
+        "id": "tk_0132_p2",
+        "author": {
+          "type": "admin",
+          "name": "Tom"
+        },
+        "body": "<p>A delay counts from the previous step, a wait condition waits for an event. Step 2 had 0 days delay. I fixed it for you.</p>",
+        "created_at": 1791897180
+      },
+      {
+        "id": "tk_0132_p3",
+        "author": {
+          "type": "user",
+          "name": "Leo Nakamura"
+        },
+        "body": "<p>Ok, the UI should really make that clearer.</p>",
+        "created_at": 1791898920
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0133",
+    "type": "conversation",
+    "state": "open",
+    "created_at": 1792050060,
+    "updated_at": 1792050060,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0101",
+      "name": "Olivia Lindqvist",
+      "email": "olivia.lindqvist@maplewoodlegal.example",
+      "account_id": "acc_054"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0133_p1",
+        "author": {
+          "type": "user",
+          "name": "Olivia Lindqvist"
+        },
+        "body": "<p>LinkedIn messages not sending since this morning, the step says 'pending' forever</p>",
+        "created_at": 1792050060
+      }
+    ],
+    "tags": [
+      "waiting-on-us"
+    ]
+  },
+  {
+    "id": "tk_0134",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1792063920,
+    "updated_at": 1792073580,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0079",
+      "name": "Grace Lindqvist",
+      "email": "grace.lindqvist@kestrelsystems.example",
+      "account_id": "acc_043"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0134_p1",
+        "author": {
+          "type": "user",
+          "name": "Grace Lindqvist"
+        },
+        "body": "<p>What are SPF and DKIM and why does your health check say mine are missing? I'm a sales rep, not an IT person.</p>",
+        "created_at": 1792063920
+      },
+      {
+        "id": "tk_0134_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>They're settings that prove you own your domain. I'll write the exact records for your IT team.</p>",
+        "created_at": 1792073580
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0135",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1792159440,
+    "updated_at": 1792171620,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0016",
+      "name": "Daniel Brooks",
+      "email": "daniel.brooks@harborsoftware.example",
+      "account_id": "acc_011"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0135_p1",
+        "author": {
+          "type": "user",
+          "name": "Daniel Brooks"
+        },
+        "body": "<p>Please add a filter for 'recently hired' or 'new in role'. That's when people buy.</p>",
+        "created_at": 1792159440
+      },
+      {
+        "id": "tk_0135_p2",
+        "author": {
+          "type": "admin",
+          "name": "Marta"
+        },
+        "body": "<p>Good idea, I've added it to our requests.</p>",
+        "created_at": 1792171620
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0136",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1792221180,
+    "updated_at": 1792227480,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0057",
+      "name": "Ethan Brooks",
+      "email": "ethan.brooks@birchlegal.example",
+      "account_id": "acc_033"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0136_p1",
+        "author": {
+          "type": "user",
+          "name": "Ethan Brooks"
+        },
+        "body": "<p>Same contact appears in my list twice, once with a Gmail address and once with work email.</p>",
+        "created_at": 1792221180
+      },
+      {
+        "id": "tk_0136_p2",
+        "author": {
+          "type": "admin",
+          "name": "Leila"
+        },
+        "body": "<p>We match on email only, so both stay. I've logged your request to match on name and company.</p>",
+        "created_at": 1792227480
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0137",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1792409940,
+    "updated_at": 1792422120,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0068",
+      "name": "Hannah Carter",
+      "email": "hannah.carter@foxgloverecruiting.example",
+      "account_id": "acc_038"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0137_p1",
+        "author": {
+          "type": "user",
+          "name": "Hannah Carter"
+        },
+        "body": "<p>Can I add a personalized video to an email step? Prospects respond well to video.</p>",
+        "created_at": 1792409940
+      },
+      {
+        "id": "tk_0137_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>Not natively. You can paste a link to a video tool.</p>",
+        "created_at": 1792422120
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0138",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1792498680,
+    "updated_at": 1792510020,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0024",
+      "name": "Samuel Reyes",
+      "email": "samuel.reyes@cobaltlogistics.example",
+      "account_id": "acc_015"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0138_p1",
+        "author": {
+          "type": "user",
+          "name": "Samuel Reyes"
+        },
+        "body": "<p>What counts as a 'reply' in your stats? My numbers don't match my inbox.</p>",
+        "created_at": 1792498680
+      },
+      {
+        "id": "tk_0138_p2",
+        "author": {
+          "type": "admin",
+          "name": "Leila"
+        },
+        "body": "<p>Replies include auto-replies today. We'll make that clearer.</p>",
+        "created_at": 1792510020
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0139",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1792584600,
+    "updated_at": 1792591200,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0015",
+      "name": "Ryan Doyle",
+      "email": "ryan.doyle@ivoryconsulting.example",
+      "account_id": "acc_010"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0139_p1",
+        "author": {
+          "type": "user",
+          "name": "Ryan Doyle"
+        },
+        "body": "<p>Price went up 20% at renewal and nobody told us beforehand.</p>",
+        "created_at": 1792584600
+      },
+      {
+        "id": "tk_0139_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>Price changes are announced by email 60 days before. I'll check where it went.</p>",
+        "created_at": 1792591200
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0140",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1792659720,
+    "updated_at": 1792663560,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0023",
+      "name": "Daniel Brooks",
+      "email": "daniel.brooks@duskwoodsoftware.example",
+      "account_id": "acc_014"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0140_p1",
+        "author": {
+          "type": "user",
+          "name": "Daniel Brooks"
+        },
+        "body": "<p>The browser extension logged me out of LinkedIn twice today. Is that normal?</p>",
+        "created_at": 1792659720
+      },
+      {
+        "id": "tk_0140_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>No. Please update to the latest version, it fixes a session issue.</p>",
+        "created_at": 1792663560
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0141",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1792661700,
+    "updated_at": 1792666620,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0090",
+      "name": "Noah Hartley",
+      "email": "noah.hartley@birchsecurity.example",
+      "account_id": "acc_049"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0141_p1",
+        "author": {
+          "type": "user",
+          "name": "Noah Hartley"
+        },
+        "body": "<p>The AI wrote that the prospect 'recently raised a Series B'. They didn't. I almost sent it. This could really hurt us.</p>",
+        "created_at": 1792661700
+      },
+      {
+        "id": "tk_0141_p2",
+        "author": {
+          "type": "admin",
+          "name": "Marta"
+        },
+        "body": "<p>That's serious, thank you. Can you share the prospect so we can see where it came from?</p>",
+        "created_at": 1792666620
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0142",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1792768980,
+    "updated_at": 1792777740,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0015",
+      "name": "Ryan Doyle",
+      "email": "ryan.doyle@ivoryconsulting.example",
+      "account_id": "acc_010"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0142_p1",
+        "author": {
+          "type": "user",
+          "name": "Ryan Doyle"
+        },
+        "body": "<p>We bought the plan for the AI writer, but our reply rate dropped since we use it. Everything sounds like a robot. Thinking about cancelling.</p>",
+        "created_at": 1792768980
+      },
+      {
+        "id": "tk_0142_p2",
+        "author": {
+          "type": "admin",
+          "name": "Leila"
+        },
+        "body": "<p>Can I set up a call with our onboarding team to tune it with you first?</p>",
+        "created_at": 1792776240
+      },
+      {
+        "id": "tk_0142_p3",
+        "author": {
+          "type": "user",
+          "name": "Ryan Doyle"
+        },
+        "body": "<p>OK, one call. If it doesn't help we stop.</p>",
+        "created_at": 1792777740
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0143",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1792836060,
+    "updated_at": 1792844940,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0060",
+      "name": "Amara Adeyemi",
+      "email": "amara.adeyemi@brightfoldlabs.example",
+      "account_id": "acc_034"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0143_p1",
+        "author": {
+          "type": "user",
+          "name": "Amara Adeyemi"
+        },
+        "body": "<p>Hello?</p>",
+        "created_at": 1792836060
+      },
+      {
+        "id": "tk_0143_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>Hi! How can I help?</p>",
+        "created_at": 1792844940
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0144",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1792912740,
+    "updated_at": 1792925520,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0011",
+      "name": "Hannah Reyes",
+      "email": "hannah.reyes@amberrecruiting.example",
+      "account_id": "acc_007"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0144_p1",
+        "author": {
+          "type": "user",
+          "name": "Hannah Reyes"
+        },
+        "body": "<p>Would be great if the sequence paused on out-of-office and restarted on the return date in the message.</p>",
+        "created_at": 1792912740
+      },
+      {
+        "id": "tk_0144_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>Nice idea, adding it to our requests board.</p>",
+        "created_at": 1792925520
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0145",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1792937880,
+    "updated_at": 1792944960,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0142",
+      "name": "Wouter Maes",
+      "email": "wouter.maes@elmstonemanufacturing.example",
+      "account_id": "acc_074"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0145_p1",
+        "author": {
+          "type": "user",
+          "name": "Wouter Maes"
+        },
+        "body": "<p>Ik krijg een factuur voor een gebruiker die al weg is.</p>",
+        "created_at": 1792937880
+      },
+      {
+        "id": "tk_0145_p2",
+        "author": {
+          "type": "admin",
+          "name": "Tom"
+        },
+        "body": "<p>Excuses, ik heb de plek verwijderd en het bedrag teruggestort.</p>",
+        "created_at": 1792944960
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0146",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1793088060,
+    "updated_at": 1793091840,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0053",
+      "name": "Amara Patel",
+      "email": "amara.patel@copperlinesystems.example",
+      "account_id": "acc_031"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0146_p1",
+        "author": {
+          "type": "user",
+          "name": "Amara Patel"
+        },
+        "body": "<p>AI drafts are way too formal for our market. We're a Dutch startup, nobody writes 'I hope this message finds you well'.</p>",
+        "created_at": 1793088060
+      },
+      {
+        "id": "tk_0146_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>You can set a tone in the writer settings. Casual should help.</p>",
+        "created_at": 1793090160
+      },
+      {
+        "id": "tk_0146_p3",
+        "author": {
+          "type": "user",
+          "name": "Amara Patel"
+        },
+        "body": "<p>Tried casual, now it uses emojis. There's no middle.</p>",
+        "created_at": 1793091840
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0147",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1793095920,
+    "updated_at": 1793109300,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0012",
+      "name": "Ethan Walsh",
+      "email": "ethan.walsh@keystonemanufacturing.example",
+      "account_id": "acc_008"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0147_p1",
+        "author": {
+          "type": "user",
+          "name": "Ethan Walsh"
+        },
+        "body": "<p>Deliverability has been bad for two months. We're not renewing unless it's fixed.</p>",
+        "created_at": 1793095920
+      },
+      {
+        "id": "tk_0147_p2",
+        "author": {
+          "type": "admin",
+          "name": "Leila"
+        },
+        "body": "<p>I understand. I'm escalating to our deliverability specialist today.</p>",
+        "created_at": 1793109300
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0148",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1793118720,
+    "updated_at": 1793139120,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0002",
+      "name": "Noah Hughes",
+      "email": "noah.hughes@velvetlogistics.example",
+      "account_id": "acc_002"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0148_p1",
+        "author": {
+          "type": "user",
+          "name": "Noah Hughes"
+        },
+        "body": "<p>Our emails have been in spam for six weeks. We pay for a sending tool that doesn't deliver. I want to cancel at the end of the month.</p>",
+        "created_at": 1793118720
+      },
+      {
+        "id": "tk_0148_p2",
+        "author": {
+          "type": "admin",
+          "name": "Leila"
+        },
+        "body": "<p>I understand. Before you go, can our deliverability specialist look at your setup? No charge.</p>",
+        "created_at": 1793126280
+      },
+      {
+        "id": "tk_0148_p3",
+        "author": {
+          "type": "user",
+          "name": "Noah Hughes"
+        },
+        "body": "<p>Fine, but I'm not promising anything.</p>",
+        "created_at": 1793139120
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0149",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1793189340,
+    "updated_at": 1793196060,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0036",
+      "name": "Ryan Lindqvist",
+      "email": "ryan.lindqvist@elmstoneenergy.example",
+      "account_id": "acc_023"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0149_p1",
+        "author": {
+          "type": "user",
+          "name": "Ryan Lindqvist"
+        },
+        "body": "<p>Since last week almost all my emails land in spam at Gmail addresses. Nothing changed on my side.</p>",
+        "created_at": 1793189340
+      },
+      {
+        "id": "tk_0149_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>Gmail tightened its rules for bulk senders. Let's check your domain setup together, I'll send a guide.</p>",
+        "created_at": 1793196060
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0150",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1793191800,
+    "updated_at": 1793204940,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0081",
+      "name": "Ryan Walsh",
+      "email": "ryan.walsh@yarrowlogistics.example",
+      "account_id": "acc_044"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0150_p1",
+        "author": {
+          "type": "user",
+          "name": "Ryan Walsh"
+        },
+        "body": "<p>We went from 30% replies to almost nothing in 3 weeks. Spam? What do we do?</p>",
+        "created_at": 1793191800
+      },
+      {
+        "id": "tk_0150_p2",
+        "author": {
+          "type": "admin",
+          "name": "Tom"
+        },
+        "body": "<p>Most likely spam placement. Let's run the placement test together.</p>",
+        "created_at": 1793204940
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0151",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1793355540,
+    "updated_at": 1793367840,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0034",
+      "name": "James Hartley",
+      "email": "james.hartley@northgatesoftware.example",
+      "account_id": "acc_022"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0151_p1",
+        "author": {
+          "type": "user",
+          "name": "James Hartley"
+        },
+        "body": "<p>if an email bounces do i get the credit back?? I paid for data that doesnt work</p>",
+        "created_at": 1793355540
+      },
+      {
+        "id": "tk_0151_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>Not automatically today, but I've added 40 credits to your account as a goodwill gesture.</p>",
+        "created_at": 1793364900
+      },
+      {
+        "id": "tk_0151_p3",
+        "author": {
+          "type": "user",
+          "name": "James Hartley"
+        },
+        "body": "<p>ok thanks. it should be automatic tbh</p>",
+        "created_at": 1793367840
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0152",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1793448300,
+    "updated_at": 1793454180,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0052",
+      "name": "Grace Brooks",
+      "email": "grace.brooks@bluefinlearning.example",
+      "account_id": "acc_030"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0152_p1",
+        "author": {
+          "type": "user",
+          "name": "Grace Brooks"
+        },
+        "body": "<p>Our IT requires single sign-on for all tools. Do you support it?</p>",
+        "created_at": 1793448300
+      },
+      {
+        "id": "tk_0152_p2",
+        "author": {
+          "type": "admin",
+          "name": "Tom"
+        },
+        "body": "<p>SSO is available on Scale.</p>",
+        "created_at": 1793454180
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0153",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1793543820,
+    "updated_at": 1793554920,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0110",
+      "name": "Antoine Chevalier",
+      "email": "antoine.chevalier@quarrysystems.example",
+      "account_id": "acc_059"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0153_p1",
+        "author": {
+          "type": "user",
+          "name": "Antoine Chevalier"
+        },
+        "body": "<p>Bonjour, la recherche ne trouve presque aucun contact dans les PME en Belgique francophone. C'est notre marché principal.</p>",
+        "created_at": 1793543820
+      },
+      {
+        "id": "tk_0153_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>Bonjour, merci pour le retour. Je transmets à l'équipe data.</p>",
+        "created_at": 1793554920
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0154",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1793633340,
+    "updated_at": 1793646240,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0001",
+      "name": "Noah Carter",
+      "email": "noah.carter@tidewaterconsulting.example",
+      "account_id": "acc_001"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0154_p1",
+        "author": {
+          "type": "user",
+          "name": "Noah Carter"
+        },
+        "body": "<p>Every sync creates new contacts in our CRM instead of updating existing ones. We now have 1200 duplicates to clean.</p>",
+        "created_at": 1793633340
+      },
+      {
+        "id": "tk_0154_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>That's due to the matching field. We match on email by default; your CRM uses a work email field. I've changed the mapping.</p>",
+        "created_at": 1793646240
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0155",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1793780520,
+    "updated_at": 1793790840,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0153",
+      "name": "Felix Schulz",
+      "email": "felix.schulz@juniperrobotics.example",
+      "account_id": "acc_081"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0155_p1",
+        "author": {
+          "type": "user",
+          "name": "Felix Schulz"
+        },
+        "body": "<p>Ich habe gekündigt, aber keine Bestätigung bekommen. Ist das Konto wirklich gekündigt?</p>",
+        "created_at": 1793780520
+      },
+      {
+        "id": "tk_0155_p2",
+        "author": {
+          "type": "admin",
+          "name": "Leila"
+        },
+        "body": "<p>Ja, die Kündigung ist aktiv. Ich schicke Ihnen die Bestätigung.</p>",
+        "created_at": 1793790840
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0156",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1793875920,
+    "updated_at": 1793886900,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0015",
+      "name": "Ryan Doyle",
+      "email": "ryan.doyle@ivoryconsulting.example",
+      "account_id": "acc_010"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0156_p1",
+        "author": {
+          "type": "user",
+          "name": "Ryan Doyle"
+        },
+        "body": "<p>The new conditional step (if opened, then LinkedIn) is exactly what we needed. Reply rate on our main sequence is clearly up.</p>",
+        "created_at": 1793875920
+      },
+      {
+        "id": "tk_0156_p2",
+        "author": {
+          "type": "admin",
+          "name": "Leila"
+        },
+        "body": "<p>Thanks so much, I'll share this with the team.</p>",
+        "created_at": 1793886900
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0157",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1793881920,
+    "updated_at": 1793886660,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0027",
+      "name": "Olivia Hartley",
+      "email": "olivia.hartley@foxgloveanalytics.example",
+      "account_id": "acc_017"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0157_p1",
+        "author": {
+          "type": "user",
+          "name": "Olivia Hartley"
+        },
+        "body": "<p>Emails to my US prospects go out at 3am their time. Can the sending window follow the prospect's timezone?</p>",
+        "created_at": 1793881920
+      },
+      {
+        "id": "tk_0157_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>Yes, enable 'prospect timezone' in the sequence settings. It's off by default.</p>",
+        "created_at": 1793882880
+      },
+      {
+        "id": "tk_0157_p3",
+        "author": {
+          "type": "user",
+          "name": "Olivia Hartley"
+        },
+        "body": "<p>Found it, thanks. Should be on by default imo.</p>",
+        "created_at": 1793886660
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0158",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1793950320,
+    "updated_at": 1793955720,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0032",
+      "name": "James Brooks",
+      "email": "james.brooks@lanternflyrobotics.example",
+      "account_id": "acc_020"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0158_p1",
+        "author": {
+          "type": "user",
+          "name": "James Brooks"
+        },
+        "body": "<p>FYI the disconnects stopped since your update. First full month without reconnecting. Thanks!</p>",
+        "created_at": 1793950320
+      },
+      {
+        "id": "tk_0158_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>Great news, thanks for letting us know.</p>",
+        "created_at": 1793955720
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0159",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1793963160,
+    "updated_at": 1793969460,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0026",
+      "name": "Maya Reyes",
+      "email": "maya.reyes@bluefinrecruiting.example",
+      "account_id": "acc_016"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0159_p1",
+        "author": {
+          "type": "user",
+          "name": "Maya Reyes"
+        },
+        "body": "<p>Thank you Jonas, you went above and beyond to fix our CRM mapping. Best support of any tool we use.</p>",
+        "created_at": 1793963160
+      },
+      {
+        "id": "tk_0159_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>That's very kind, thank you!</p>",
+        "created_at": 1793969460
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0160",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1794211440,
+    "updated_at": 1794224220,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0030",
+      "name": "Leo Nakamura",
+      "email": "leo.nakamura@zephyrlogistics.example",
+      "account_id": "acc_019"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0160_p1",
+        "author": {
+          "type": "user",
+          "name": "Leo Nakamura"
+        },
+        "body": "<p>Lots of job titles are outdated. I emailed a 'Head of Sales' who has been a CEO somewhere else for a year. Embarrassing.</p>",
+        "created_at": 1794211440
+      },
+      {
+        "id": "tk_0160_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>Thanks for flagging it. Our data refreshes monthly, but some profiles lag. I've reported this one.</p>",
+        "created_at": 1794224220
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0161",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1794216780,
+    "updated_at": 1794228960,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0144",
+      "name": "Sanne Bakker",
+      "email": "sanne.bakker@goldcrestconsulting.example",
+      "account_id": "acc_076"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0161_p1",
+        "author": {
+          "type": "user",
+          "name": "Sanne Bakker"
+        },
+        "body": "<p>Mijn credits waren na een week al op. Hoe kan dat?</p>",
+        "created_at": 1794216780
+      },
+      {
+        "id": "tk_0161_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>Bij het verrijken van een lijst worden credits per contact gebruikt. Ik stuur je een overzicht.</p>",
+        "created_at": 1794228960
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0162",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1794296820,
+    "updated_at": 1794308220,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0060",
+      "name": "Amara Adeyemi",
+      "email": "amara.adeyemi@brightfoldlabs.example",
+      "account_id": "acc_034"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0162_p1",
+        "author": {
+          "type": "user",
+          "name": "Amara Adeyemi"
+        },
+        "body": "<p>Love the 'shorten' button in the AI writer. Small thing, big time saver.</p>",
+        "created_at": 1794296820
+      },
+      {
+        "id": "tk_0162_p2",
+        "author": {
+          "type": "admin",
+          "name": "Marta"
+        },
+        "body": "<p>Thanks for the kind words!</p>",
+        "created_at": 1794308220
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0163",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1794324420,
+    "updated_at": 1794338160,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0067",
+      "name": "Priya Okafor",
+      "email": "priya.okafor@ironbarkanalytics.example",
+      "account_id": "acc_037"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0163_p1",
+        "author": {
+          "type": "user",
+          "name": "Priya Okafor"
+        },
+        "body": "<p>I hit the AI writing limit on day 10 of the month. Is that per user or per account?</p>",
+        "created_at": 1794324420
+      },
+      {
+        "id": "tk_0163_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>Per user. Growth has 300 drafts a month, Scale has unlimited.</p>",
+        "created_at": 1794333120
+      },
+      {
+        "id": "tk_0163_p3",
+        "author": {
+          "type": "user",
+          "name": "Priya Okafor"
+        },
+        "body": "<p>300 is nothing when you run 5 sequences</p>",
+        "created_at": 1794338160
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0164",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1794556500,
+    "updated_at": 1794572520,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0038",
+      "name": "Olivia Reyes",
+      "email": "olivia.reyes@ironbarksoftware.example",
+      "account_id": "acc_024"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0164_p1",
+        "author": {
+          "type": "user",
+          "name": "Olivia Reyes"
+        },
+        "body": "<p>The AI writer gives me the same opener every time: 'I noticed your company is growing'. Prospects can smell it from a mile away.</p>",
+        "created_at": 1794556500
+      },
+      {
+        "id": "tk_0164_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>Thanks. Adding more context in the prompt field helps, like a recent post or news item.</p>",
+        "created_at": 1794565560
+      },
+      {
+        "id": "tk_0164_p3",
+        "author": {
+          "type": "user",
+          "name": "Olivia Reyes"
+        },
+        "body": "<p>If I have to research each prospect anyway, what's the point?</p>",
+        "created_at": 1794572520
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0165",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1794557940,
+    "updated_at": 1794557940,
+    "channel": "email",
+    "contact": {
+      "id": "ct_ext_auto-newsletter",
+      "name": "Grace Hughes",
+      "email": "grace@auto-newsletter.example",
+      "account_id": null
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0165_p1",
+        "author": {
+          "type": "user",
+          "name": "Grace Hughes"
+        },
+        "body": "<p>This week in sales: 5 tips for better cold calls. Unsubscribe | View in browser</p>",
+        "created_at": 1794557940
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0166",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1794571440,
+    "updated_at": 1794584100,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0033",
+      "name": "Ethan Hughes",
+      "email": "ethan.hughes@keystonelabs.example",
+      "account_id": "acc_021"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0166_p1",
+        "author": {
+          "type": "user",
+          "name": "Ethan Hughes"
+        },
+        "body": "<p>Someone told me the open-tracking pixel hurts deliverability. Can I turn it off per sequence?</p>",
+        "created_at": 1794571440
+      },
+      {
+        "id": "tk_0166_p2",
+        "author": {
+          "type": "admin",
+          "name": "Tom"
+        },
+        "body": "<p>Yes, in each sequence's settings under Tracking.</p>",
+        "created_at": 1794584100
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0167",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1794587160,
+    "updated_at": 1794587160,
+    "channel": "email",
+    "contact": {
+      "id": "ct_ext_auto-bounce",
+      "name": "Samuel Doyle",
+      "email": "samuel@auto-bounce.example",
+      "account_id": null
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0167_p1",
+        "author": {
+          "type": "user",
+          "name": "Samuel Doyle"
+        },
+        "body": "<p>Delivery Status Notification (Failure). The email account that you tried to reach does not exist.</p>",
+        "created_at": 1794587160
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0168",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1794660660,
+    "updated_at": 1794661200,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0073",
+      "name": "Samuel Hughes",
+      "email": "samuel.hughes@maplewoodpartners.example",
+      "account_id": "acc_040"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0168_p1",
+        "author": {
+          "type": "user",
+          "name": "Samuel Hughes"
+        },
+        "body": "<p>I edited a template and all my sequences using it changed too. I didn't want that. Is there an undo?</p>",
+        "created_at": 1794660660
+      },
+      {
+        "id": "tk_0168_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>Templates are linked. There's no undo, but I restored yesterday's version for you.</p>",
+        "created_at": 1794661200
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0169",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1794836280,
+    "updated_at": 1794843720,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0147",
+      "name": "Tobias Hofmann",
+      "email": "tobias.hofmann@lanternflyfoods.example",
+      "account_id": "acc_078"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0169_p1",
+        "author": {
+          "type": "user",
+          "name": "Tobias Hofmann"
+        },
+        "body": "<p>Gibt es eine Integration mit unserem Ticketsystem? Wir wollen Antworten automatisch weiterleiten.</p>",
+        "created_at": 1794836280
+      },
+      {
+        "id": "tk_0169_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>Über Webhooks ist das möglich. Ich schicke Ihnen die Doku.</p>",
+        "created_at": 1794843720
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0170",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1794840780,
+    "updated_at": 1794847980,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0035",
+      "name": "Leo Adeyemi",
+      "email": "leo.adeyemi@northgatesoftware.example",
+      "account_id": "acc_022"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0170_p1",
+        "author": {
+          "type": "user",
+          "name": "Leo Adeyemi"
+        },
+        "body": "<p>LinkedIn gave me a warning for 'automated activity'. I only send 20 invites a day through your tool. Is my account at risk?</p>",
+        "created_at": 1794840780
+      },
+      {
+        "id": "tk_0170_p2",
+        "author": {
+          "type": "admin",
+          "name": "Marta"
+        },
+        "body": "<p>20 a day is within safe limits. LinkedIn sometimes flags new accounts. Lower to 10 for two weeks.</p>",
+        "created_at": 1794847980
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0171",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1794917580,
+    "updated_at": 1794926940,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0061",
+      "name": "Chloe Reyes",
+      "email": "chloe.reyes@driftwoodanalytics.example",
+      "account_id": "acc_035"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0171_p1",
+        "author": {
+          "type": "user",
+          "name": "Chloe Reyes"
+        },
+        "body": "<p>The chatbot keeps sending me help articles. I want a human.</p>",
+        "created_at": 1794917580
+      },
+      {
+        "id": "tk_0171_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>Hi, I'm here now. What can I help with?</p>",
+        "created_at": 1794926940
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0172",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1795093800,
+    "updated_at": 1795094820,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0060",
+      "name": "Amara Adeyemi",
+      "email": "amara.adeyemi@brightfoldlabs.example",
+      "account_id": "acc_034"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0172_p1",
+        "author": {
+          "type": "user",
+          "name": "Amara Adeyemi"
+        },
+        "body": "<p>Unused credits disappear at the end of the month? I paid for them.</p>",
+        "created_at": 1795093800
+      },
+      {
+        "id": "tk_0172_p2",
+        "author": {
+          "type": "admin",
+          "name": "Marta"
+        },
+        "body": "<p>Monthly credits don't roll over. Top-up credits do, for 12 months.</p>",
+        "created_at": 1795094820
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0173",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1795104600,
+    "updated_at": 1795109640,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0125",
+      "name": "Lieke Peeters",
+      "email": "lieke.peeters@goldcrestmanufacturing.example",
+      "account_id": "acc_067"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0173_p1",
+        "author": {
+          "type": "user",
+          "name": "Lieke Peeters"
+        },
+        "body": "<p>De AI-tekst klinkt als een vertaling uit het Engels. Niemand in Nederland schrijft zo.</p>",
+        "created_at": 1795104600
+      },
+      {
+        "id": "tk_0173_p2",
+        "author": {
+          "type": "admin",
+          "name": "Marta"
+        },
+        "body": "<p>Dank je, we geven het door aan het team dat de AI-schrijver bouwt.</p>",
+        "created_at": 1795109640
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0174",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1795247460,
+    "updated_at": 1795249680,
+    "channel": "email",
+    "contact": {
+      "id": "ct_0089",
+      "name": "Priya Nakamura",
+      "email": "priya.nakamura@birchsecurity.example",
+      "account_id": "acc_049"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0174_p1",
+        "author": {
+          "type": "user",
+          "name": "Priya Nakamura"
+        },
+        "body": "<p>Honestly the AI writer saves me an hour a day. I edit maybe 20% of what it writes. Good job.</p>",
+        "created_at": 1795247460
+      },
+      {
+        "id": "tk_0174_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>That's great to hear, thank you!</p>",
+        "created_at": 1795249680
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0175",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1795261200,
+    "updated_at": 1795270680,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0074",
+      "name": "Noah Hartley",
+      "email": "noah.hartley@maplewoodpartners.example",
+      "account_id": "acc_040"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0175_p1",
+        "author": {
+          "type": "user",
+          "name": "Noah Hartley"
+        },
+        "body": "<p>Out of credits mid-campaign again. Can I get a warning at 20% left?</p>",
+        "created_at": 1795261200
+      },
+      {
+        "id": "tk_0175_p2",
+        "author": {
+          "type": "admin",
+          "name": "Tom"
+        },
+        "body": "<p>Low-credit alerts are a good idea. I've passed it on.</p>",
+        "created_at": 1795270680
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0176",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1795265520,
+    "updated_at": 1795272540,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0032",
+      "name": "James Brooks",
+      "email": "james.brooks@lanternflyrobotics.example",
+      "account_id": "acc_020"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0176_p1",
+        "author": {
+          "type": "user",
+          "name": "James Brooks"
+        },
+        "body": "<p>Why can I only export 500 contacts at a time? I need 3000 for a campaign and doing it 6 times is silly.</p>",
+        "created_at": 1795265520
+      },
+      {
+        "id": "tk_0176_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>The limit protects credit usage, but I understand. I'll pass it on.</p>",
+        "created_at": 1795272540
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0177",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1795269420,
+    "updated_at": 1795280040,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0015",
+      "name": "Ryan Doyle",
+      "email": "ryan.doyle@ivoryconsulting.example",
+      "account_id": "acc_010"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0177_p1",
+        "author": {
+          "type": "user",
+          "name": "Ryan Doyle"
+        },
+        "body": "<p>Someone asked to be removed, I removed them, and they got an email from my colleague's sequence the next day.</p>",
+        "created_at": 1795269420
+      },
+      {
+        "id": "tk_0177_p2",
+        "author": {
+          "type": "admin",
+          "name": "Leila"
+        },
+        "body": "<p>The opt-out was set on your contact, not the shared one. We're making it account-wide.</p>",
+        "created_at": 1795280040
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0178",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1795363860,
+    "updated_at": 1795371420,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0055",
+      "name": "Chloe Mensah",
+      "email": "chloe.mensah@driftwoodlearning.example",
+      "account_id": "acc_032"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0178_p1",
+        "author": {
+          "type": "user",
+          "name": "Chloe Mensah"
+        },
+        "body": "<p>Can you show the spam rate per mailbox? I have 6 and don't know which one is the problem.</p>",
+        "created_at": 1795363860
+      },
+      {
+        "id": "tk_0178_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>Not per mailbox yet. I've logged it as a request.</p>",
+        "created_at": 1795371420
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0179",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1795594500,
+    "updated_at": 1795603260,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0123",
+      "name": "Julien Fontaine",
+      "email": "julien.fontaine@maplewoodsecurity.example",
+      "account_id": "acc_066"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0179_p1",
+        "author": {
+          "type": "user",
+          "name": "Julien Fontaine"
+        },
+        "body": "<p>Les accents dans les prénoms s'affichent mal dans les mails : 'Ã©' au lieu de 'é'.</p>",
+        "created_at": 1795594500
+      },
+      {
+        "id": "tk_0179_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>Merci, c'est un problème d'encodage à l'import. On corrige.</p>",
+        "created_at": 1795603260
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0180",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1795618440,
+    "updated_at": 1795618440,
+    "channel": "email",
+    "contact": {
+      "id": "ct_ext_auto-calendar",
+      "name": "Chloe Adeyemi",
+      "email": "chloe@auto-calendar.example",
+      "account_id": null
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0180_p1",
+        "author": {
+          "type": "user",
+          "name": "Chloe Adeyemi"
+        },
+        "body": "<p>Invitation: Weekly sync @ Tue 10:00. Accept | Decline | Maybe</p>",
+        "created_at": 1795618440
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0181",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1795676640,
+    "updated_at": 1795686120,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0079",
+      "name": "Grace Lindqvist",
+      "email": "grace.lindqvist@kestrelsystems.example",
+      "account_id": "acc_043"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0181_p1",
+        "author": {
+          "type": "user",
+          "name": "Grace Lindqvist"
+        },
+        "body": "<p>Is it safe to run LinkedIn steps from two computers? I travel a lot.</p>",
+        "created_at": 1795676640
+      },
+      {
+        "id": "tk_0181_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>Better from one place. LinkedIn may flag logins from different locations.</p>",
+        "created_at": 1795686120
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0182",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1795682580,
+    "updated_at": 1795684440,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0043",
+      "name": "Olivia Carter",
+      "email": "olivia.carter@redwingsystems.example",
+      "account_id": "acc_027"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0182_p1",
+        "author": {
+          "type": "user",
+          "name": "Olivia Carter"
+        },
+        "body": "<p>How many emails per day can I safely send from a new mailbox?</p>",
+        "created_at": 1795682580
+      },
+      {
+        "id": "tk_0182_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>Start at 20 a day and add 5 a week. Our guide has a schedule.</p>",
+        "created_at": 1795684440
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0183",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1795686600,
+    "updated_at": 1795694520,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0012",
+      "name": "Ethan Walsh",
+      "email": "ethan.walsh@keystonemanufacturing.example",
+      "account_id": "acc_008"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0183_p1",
+        "author": {
+          "type": "user",
+          "name": "Ethan Walsh"
+        },
+        "body": "<p>New users can see everyone's contacts. Can I restrict that?</p>",
+        "created_at": 1795686600
+      },
+      {
+        "id": "tk_0183_p2",
+        "author": {
+          "type": "admin",
+          "name": "Leila"
+        },
+        "body": "<p>Not yet. Visibility rules are on the roadmap.</p>",
+        "created_at": 1795694520
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0184",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1795692780,
+    "updated_at": 1795696140,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0119",
+      "name": "Hugo Dubois",
+      "email": "hugo.dubois@heronstudio.example",
+      "account_id": "acc_063"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0184_p1",
+        "author": {
+          "type": "user",
+          "name": "Hugo Dubois"
+        },
+        "body": "<p>Tous nos mails partent en spam chez Outlook depuis septembre. Qu'est-ce qui a changé ?</p>",
+        "created_at": 1795692780
+      },
+      {
+        "id": "tk_0184_p2",
+        "author": {
+          "type": "admin",
+          "name": "Jonas"
+        },
+        "body": "<p>Microsoft a renforcé ses filtres. On vérifie votre configuration ensemble ?</p>",
+        "created_at": 1795696140
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0185",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1795859880,
+    "updated_at": 1795873080,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0074",
+      "name": "Noah Hartley",
+      "email": "noah.hartley@maplewoodpartners.example",
+      "account_id": "acc_040"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0185_p1",
+        "author": {
+          "type": "user",
+          "name": "Noah Hartley"
+        },
+        "body": "<p>CSV import fails with 'invalid format' but doesn't say which row. 2000 rows, I can't check them all.</p>",
+        "created_at": 1795859880
+      },
+      {
+        "id": "tk_0185_p2",
+        "author": {
+          "type": "admin",
+          "name": "Tom"
+        },
+        "body": "<p>Row 412 had a line break in a field. We'll show the row number in the error.</p>",
+        "created_at": 1795873080
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0186",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1795881060,
+    "updated_at": 1795882020,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0159",
+      "name": "Tobias Becker",
+      "email": "tobias.becker@harborfinance.example",
+      "account_id": "acc_084"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0186_p1",
+        "author": {
+          "type": "user",
+          "name": "Tobias Becker"
+        },
+        "body": "<p>Seit Oktober kommen kaum noch Mails im Posteingang an. Was können wir tun?</p>",
+        "created_at": 1795881060
+      },
+      {
+        "id": "tk_0186_p2",
+        "author": {
+          "type": "admin",
+          "name": "Tom"
+        },
+        "body": "<p>Wir prüfen Ihre Domain-Einstellungen. Ich schicke Ihnen eine Checkliste.</p>",
+        "created_at": 1795882020
+      }
+    ],
+    "tags": []
+  },
+  {
+    "id": "tk_0187",
+    "type": "conversation",
+    "state": "closed",
+    "created_at": 1795956180,
+    "updated_at": 1795961160,
+    "channel": "chat",
+    "contact": {
+      "id": "ct_0013",
+      "name": "Hannah Okafor",
+      "email": "hannah.okafor@umberconsulting.example",
+      "account_id": "acc_009"
+    },
+    "conversation_parts": [
+      {
+        "id": "tk_0187_p1",
+        "author": {
+          "type": "user",
+          "name": "Hannah Okafor"
+        },
+        "body": "<p>Our domain ended up on a blocklist. Can you help us get off it?</p>",
+        "created_at": 1795956180
+      },
+      {
+        "id": "tk_0187_p2",
+        "author": {
+          "type": "admin",
+          "name": "Ines"
+        },
+        "body": "<p>I'll send the delisting steps. Pausing sending for a week helps too.</p>",
+        "created_at": 1795961160
+      }
+    ],
+    "tags": []
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "name": "customer-voice-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Prototype rebuild of a customer-intelligence system: conversations in, structured insights out. Fictional data.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "npx serve out",
+    "normalize": "tsx pipeline/normalize.ts",
+    "extract": "tsx --env-file-if-exists=.env.local pipeline/extract.ts",
+    "agent-run": "tsx pipeline/agent-run.ts",
+    "quality": "tsx pipeline/quality.ts",
+    "pipeline": "npm run normalize && npm run extract && npm run quality",
+    "record-mcp": "tsx --env-file-if-exists=.env.local pipeline/record-mcp.ts",
+    "mcp": "tsx mcp/server.ts",
+    "mcp:call": "tsx mcp/call.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "npm run typecheck && npm run lint && npm run format:check && npm test"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^10.17.0",
+    "eslint-config-next": "^16.5.1",
+    "prettier": "^3.10.2",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.75.0",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  }
+}

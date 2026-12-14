@@ -1,0 +1,61 @@
+{
+  "prompt_version": "extract-insights.v2",
+  "model": "claude-opus-5-5",
+  "conversations": 25,
+  "expected_insights": 30,
+  "extracted_insights": 26,
+  "matched": 25,
+  "scores": {
+    "overall": 0.859,
+    "recall": 0.833,
+    "precision": 0.962,
+    "product_area": 1,
+    "primary_topic": 0.92,
+    "sentiment": 0.8,
+    "severity": 0.48,
+    "flags": 0.88,
+    "noise": 1
+  },
+  "misses": [
+    {
+      "conversation_id": "call_0010",
+      "kind": "missed",
+      "detail": "\"How do you keep LinkedIn accounts safe? I've read horror stories.\""
+    },
+    {
+      "conversation_id": "call_0015",
+      "kind": "missed",
+      "detail": "\"We have a spreadsheet of leads, we send from Gmail by hand, and follow-ups depend on who remembers.\""
+    },
+    {
+      "conversation_id": "slack_1788441660_274476",
+      "kind": "extra",
+      "detail": "\"sounds like every other AI email\""
+    },
+    {
+      "conversation_id": "slack_1788441660_274476",
+      "kind": "mismatch",
+      "detail": "\"People like the speed\": topic uncategorized (expected ai-drafts-generic)"
+    },
+    {
+      "conversation_id": "call_0022",
+      "kind": "missed",
+      "detail": "\"We had a prospect reply 'stop emailing me' and get two more. That's the reason we're looking.\""
+    },
+    {
+      "conversation_id": "tk_0128",
+      "kind": "missed",
+      "detail": "\"Can I send one sequence from 3 mailboxes, rotating? To spread volume.\""
+    },
+    {
+      "conversation_id": "tk_0156",
+      "kind": "mismatch",
+      "detail": "\"The new conditional step (if opened, then LinkedIn) is exactly what we needed.\": topic uncategorized (expected unclear-results)"
+    },
+    {
+      "conversation_id": "slack_1794835560_035201",
+      "kind": "missed",
+      "detail": "\"Customer wants dedup across users.\""
+    }
+  ]
+}

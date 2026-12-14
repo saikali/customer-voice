@@ -1,0 +1,63 @@
+{
+  "tk_0156": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "The new conditional step (if opened, then LinkedIn) is exactly what we needed.", "summary": "Customer praises the new conditional step and says it raised their reply rate.", "product_area": "sequences", "topics": ["uncategorized"], "sentiment": "positive", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "slack_1793880060_319349": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "customer wants to send physical gifts as a sequence step", "summary": "A customer asked for physical gifts as a sequence step.", "product_area": "sequences", "topics": ["uncategorized"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "slack_1793881560_145228": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Customer frustrated that LinkedIn steps need the browser open.", "summary": "Customer is frustrated that LinkedIn steps only run while their browser stays open.", "product_area": "outbound-channels", "topics": ["uncategorized"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0157": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Should be on by default imo.", "summary": "Customer wants prospect-timezone sending on by default after emails reached US prospects at 3am.", "product_area": "sequences", "topics": ["uncategorized"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0158": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "FYI the disconnects stopped since your update. First full month without reconnecting.", "summary": "Customer reports mailbox disconnects stopped after the update.", "product_area": "outbound-channels", "topics": ["mailbox-disconnects"], "sentiment": "positive", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0159": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "you went above and beyond to fix our CRM mapping. Best support of any tool we use.", "summary": "Customer praises support for fixing their CRM mapping.", "product_area": "integrations", "topics": ["support-experience"], "sentiment": "positive", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0160": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Lots of job titles are outdated.", "summary": "Customer finds many job titles in the database out of date, leading to embarrassing emails.", "product_area": "prospect-database", "topics": ["bouncing-emails"], "sentiment": "negative", "severity": "medium", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0161": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Mijn credits waren na een week al op. Hoe kan dat?", "summary": "Customer's credits ran out after one week and they don't understand why.", "product_area": "billing-account", "topics": ["credits-run-out"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0162": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Love the 'shorten' button in the AI writer.", "summary": "Customer praises the AI writer's shorten button as a time saver.", "product_area": "messaging", "topics": ["uncategorized"], "sentiment": "positive", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "slack_1794302520_942718": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "LinkedIn voice notes as a step. Two customers asked this week", "summary": "Customers ask for LinkedIn voice notes as a sequence step.", "product_area": "outbound-channels", "topics": ["uncategorized"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0163": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "I hit the AI writing limit on day 10 of the month.", "summary": "Customer finds the 300 monthly AI drafts limit runs out far too quickly.", "product_area": "billing-account", "topics": ["credits-run-out"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "slack_1794391080_916895": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Seeing a wave of spam complaints since the Gmail sender rules changed. 9 tickets this week, all small teams sending from their main domain.", "summary": "Many small-team customers report emails landing in spam since Gmail's sender rules changed.", "product_area": "outbound-channels", "topics": ["emails-in-spam"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "call_0028": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Un concurrent, mais nos boîtes mail se déconnectent tout le temps. On perd des journées d'envoi.", "summary": "Prospect says mailboxes keep disconnecting with their current tool, costing them sending days.", "product_area": "outbound-channels", "topics": ["mailbox-disconnects"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": false}},
+    {"quote": "Et la base de données, elle couvre bien la France ? Les PME surtout.", "summary": "Prospect asks whether the database covers French SMEs well.", "product_area": "prospect-database", "topics": ["missing-contacts"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0164": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "The AI writer gives me the same opener every time: 'I noticed your company is growing'.", "summary": "Customer says the AI writer produces the same generic opener every time.", "product_area": "messaging", "topics": ["ai-drafts-generic"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0166": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Someone told me the open-tracking pixel hurts deliverability. Can I turn it off per sequence?", "summary": "Customer asks whether open tracking can be turned off per sequence to protect deliverability.", "product_area": "sequences", "topics": ["emails-in-spam"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0168": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "I edited a template and all my sequences using it changed too. I didn't want that. Is there an undo?", "summary": "Customer did not expect template edits to change every linked sequence and wants an undo.", "product_area": "messaging", "topics": ["uncategorized"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "slack_1794835560_035201": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Customer contacted the same CFO twice from two reps. CFO replied to both: 'please get your act together'. Customer wants dedup across users.", "summary": "A customer's two reps contacted the same prospect and the customer wants deduplication across users.", "product_area": "sequences", "topics": ["duplicate-contacts"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0169": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Gibt es eine Integration mit unserem Ticketsystem? Wir wollen Antworten automatisch weiterleiten.", "summary": "Customer asks for an integration with their ticketing system to forward replies automatically.", "product_area": "integrations", "topics": ["uncategorized"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0170": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "LinkedIn gave me a warning for 'automated activity'. I only send 20 invites a day through your tool. Is my account at risk?", "summary": "Customer got a LinkedIn automation warning at 20 invites a day and worries about their account.", "product_area": "outbound-channels", "topics": ["linkedin-restricted"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0171": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "The chatbot keeps sending me help articles. I want a human.", "summary": "Customer is frustrated that the support chatbot sends articles instead of a human.", "product_area": "billing-account", "topics": ["support-experience"], "sentiment": "negative", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]}
+}

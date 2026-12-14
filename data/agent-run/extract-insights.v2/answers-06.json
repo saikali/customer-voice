@@ -1,0 +1,64 @@
+{
+  "tk_0080": {"is_noise": true, "noise_reason": "Message meant for another company (project management app).", "insights": []},
+  "tk_0081": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Todos nuestros correos van a spam desde hace un mes.", "summary": "All of the customer's emails have been going to spam for a month.", "product_area": "outbound-channels", "topics": ["emails-in-spam"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "call_0018": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "It wrote a nice email, but in a voice nobody on our team has. Very American and very excited.", "summary": "The AI writer's tone is too American and excited for their Belgian accountant prospects.", "product_area": "messaging", "topics": ["ai-drafts-generic"], "sentiment": "negative", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0082": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "The contact says 'verified' but the email bounced the next day.", "summary": "A contact email marked as verified bounced the next day.", "product_area": "prospect-database", "topics": ["bouncing-emails"], "sentiment": "negative", "severity": "medium", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0083": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "I'm a solo founder. €99 a month is a lot when I'm only sending to 300 prospects. Is there a smaller plan?", "summary": "Solo founder finds the €99 plan too expensive for their volume and asks for a smaller plan.", "product_area": "billing-account", "topics": ["price-small-teams"], "sentiment": "negative", "severity": "low", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0084": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Open rate fell from 45% to 12% in a month. Pretty sure we're in spam.", "summary": "A sharp drop in open rate suggests the customer's emails are landing in spam.", "product_area": "outbound-channels", "topics": ["emails-in-spam"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "slack_1788333060_724841": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "we spend the first 10 minutes of every day reconnecting mailboxes", "summary": "A customer team spends time every day reconnecting disconnected mailboxes.", "product_area": "outbound-channels", "topics": ["mailbox-disconnects"], "sentiment": "negative", "severity": "medium", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0085": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Out of office replies stop my sequences. Half of August my prospects were on holiday so most sequences just died.", "summary": "Out-of-office auto-replies are treated as replies and stop sequences.", "product_area": "sequences", "topics": ["replies-not-detected"], "sentiment": "negative", "severity": "high", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0086": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "I can't search my inbox by company name, only by person.", "summary": "Customer wants to search the inbox by company name.", "product_area": "messaging", "topics": ["uncategorized"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0087": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "We sell to logistics companies in Sweden and Norway. Search gives me 14 results for a market where there should be hundreds.", "summary": "Search returns far too few logistics contacts in Sweden and Norway, the customer's main market.", "product_area": "prospect-database", "topics": ["missing-contacts"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "slack_1788441660_274476": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "sounds like every other AI email", "summary": "Customers on several calls say AI writer emails sound generic.", "product_area": "messaging", "topics": ["ai-drafts-generic"], "sentiment": "negative", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}},
+    {"quote": "People like the speed", "summary": "Customers like how fast the AI writer produces drafts.", "product_area": "messaging", "topics": ["uncategorized"], "sentiment": "positive", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0089": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Why did our invoice go up? We didn't add anyone.", "summary": "Customer was charged for a seat added automatically when a colleague accepted an invite.", "product_area": "billing-account", "topics": ["unexpected-invoice"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": false, "churn_signal": false}},
+    {"quote": "Adding a seat should ask the admin first.", "summary": "Customer wants admin approval before a new seat is added.", "product_area": "billing-account", "topics": ["team-sharing"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0090": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Does adding a link in the first email send it to spam?", "summary": "Customer asks whether a link in the first email hurts inbox placement.", "product_area": "outbound-channels", "topics": ["emails-in-spam"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0091": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "My sequence paused itself and nobody told me. I lost a full week of sending before I noticed.", "summary": "A mailbox disconnect silently paused the sequence, losing a week of sending without any notification.", "product_area": "outbound-channels", "topics": ["mailbox-disconnects"], "sentiment": "negative", "severity": "high", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "slack_1788857400_916179": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "AI writer invented a partnership between the prospect and a competitor. Customer caught it after sending.", "summary": "The AI writer made up a false fact about the prospect that was sent before the customer noticed.", "product_area": "messaging", "topics": ["ai-drafts-generic"], "sentiment": "negative", "severity": "medium", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "call_0019": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "where is the data stored", "summary": "Prospect asks where their data is stored.", "product_area": "billing-account", "topics": ["uncategorized"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}},
+    {"quote": "can we get single sign-on?", "summary": "Prospect asks for single sign-on.", "product_area": "billing-account", "topics": ["team-sharing"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}},
+    {"quote": "Our SDRs shouldn't be able to export the whole database.", "summary": "Prospect needs role permissions that stop SDRs from exporting the whole database.", "product_area": "billing-account", "topics": ["team-sharing"], "sentiment": "neutral", "severity": "medium", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "slack_1788879420_456725": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "3 customers with LinkedIn restrictions this week. All were sending 30+ invites a day.", "summary": "Several customers got LinkedIn restrictions while sending 30+ invites a day, one blaming our defaults.", "product_area": "outbound-channels", "topics": ["linkedin-restricted"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "slack_1788886500_991861": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Founders keep saying Starter is too expensive for one person. Lost 4 trials to cheaper tools this month.", "summary": "Solo founders find Starter too expensive and trials are lost to cheaper tools.", "product_area": "billing-account", "topics": ["price-small-teams"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": true}}
+  ]},
+  "tk_0092": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "How do I copy a sequence to my colleague's account? We want the same one for both of us.", "summary": "Customer wants to share a sequence with a colleague but sharing requires a higher plan.", "product_area": "sequences", "topics": ["team-sharing"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "slack_1789123860_586366": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Several customers say the app is slow today, contacts page and inbox mostly.", "summary": "Several customers report the contacts page and inbox loading slowly.", "product_area": "prospect-database", "topics": ["slow-pages"], "sentiment": "negative", "severity": "medium", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]}
+}

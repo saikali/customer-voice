@@ -1,0 +1,508 @@
+[
+  {
+    "source": "sales_call",
+    "source_id": "call_0010",
+    "is_noise": false,
+    "expected_insights": [
+      {
+        "quote": "How do you keep LinkedIn accounts safe? I've read horror stories.",
+        "product_area": "outbound-channels",
+        "topics": [
+          "linkedin-restricted"
+        ],
+        "sentiment": "neutral",
+        "severity": "medium",
+        "flags": []
+      },
+      {
+        "quote": "Can I set my own caps? I want to be more careful than your defaults.",
+        "product_area": "outbound-channels",
+        "topics": [
+          "linkedin-restricted"
+        ],
+        "sentiment": "negative",
+        "severity": "low",
+        "flags": [
+          "feature_request"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "support_ticket",
+    "source_id": "tk_0049",
+    "is_noise": true,
+    "expected_insights": []
+  },
+  {
+    "source": "sales_call",
+    "source_id": "call_0015",
+    "is_noise": false,
+    "expected_insights": [
+      {
+        "quote": "We have a spreadsheet of leads, we send from Gmail by hand, and follow-ups depend on who remembers.",
+        "product_area": "sequences",
+        "topics": [
+          "slow-first-setup"
+        ],
+        "sentiment": "neutral",
+        "severity": "low",
+        "flags": []
+      },
+      {
+        "quote": "The thing I worry about most is spam. A friend's startup burned their main domain with another tool.",
+        "product_area": "outbound-channels",
+        "topics": [
+          "emails-in-spam"
+        ],
+        "sentiment": "negative",
+        "severity": "medium",
+        "flags": []
+      },
+      {
+        "quote": "we're 8 people. If it's more than a hundred per seat it's a hard sell to my co-founder.",
+        "product_area": "billing-account",
+        "topics": [
+          "price-small-teams"
+        ],
+        "sentiment": "negative",
+        "severity": "medium",
+        "flags": []
+      }
+    ]
+  },
+  {
+    "source": "support_ticket",
+    "source_id": "tk_0060",
+    "is_noise": false,
+    "expected_insights": [
+      {
+        "quote": "Mijn LinkedIn-stappen worden overgeslagen sinds de update van gisteren.",
+        "product_area": "outbound-channels",
+        "topics": [
+          "linkedin-steps-skipped"
+        ],
+        "sentiment": "negative",
+        "severity": "medium",
+        "flags": [
+          "bug"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "internal_discussion",
+    "source_id": "1787040000.372317",
+    "is_noise": false,
+    "expected_insights": [
+      {
+        "quote": "Outlook disconnects again. 6 customers this morning. Same error as last week.",
+        "product_area": "outbound-channels",
+        "topics": [
+          "mailbox-disconnects"
+        ],
+        "sentiment": "negative",
+        "severity": "high",
+        "flags": [
+          "bug"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "internal_discussion",
+    "source_id": "1787150820.093206",
+    "is_noise": false,
+    "expected_insights": [
+      {
+        "quote": "'in jullie database vind ik geen enkele tandartspraktijk in Vlaanderen'",
+        "product_area": "prospect-database",
+        "topics": [
+          "missing-contacts"
+        ],
+        "sentiment": "negative",
+        "severity": "low",
+        "flags": []
+      }
+    ]
+  },
+  {
+    "source": "internal_discussion",
+    "source_id": "1788441660.274476",
+    "is_noise": false,
+    "expected_insights": [
+      {
+        "quote": "'sounds like every other AI email'. People like the speed, not the voice.",
+        "product_area": "messaging",
+        "topics": [
+          "ai-drafts-generic"
+        ],
+        "sentiment": "mixed",
+        "severity": "medium",
+        "flags": []
+      }
+    ]
+  },
+  {
+    "source": "support_ticket",
+    "source_id": "tk_0097",
+    "is_noise": false,
+    "expected_insights": [
+      {
+        "quote": "Le rédacteur IA écrit en anglais même quand le contact est français. Il faut tout traduire à la main.",
+        "product_area": "messaging",
+        "topics": [
+          "ai-drafts-generic"
+        ],
+        "sentiment": "negative",
+        "severity": "medium",
+        "flags": [
+          "feature_request"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "support_ticket",
+    "source_id": "tk_0101",
+    "is_noise": false,
+    "expected_insights": [
+      {
+        "quote": "Inbox is so slow today. Clicking a reply takes ages to open.",
+        "product_area": "messaging",
+        "topics": [
+          "slow-pages"
+        ],
+        "sentiment": "negative",
+        "severity": "medium",
+        "flags": [
+          "bug"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "sales_call",
+    "source_id": "call_0022",
+    "is_noise": false,
+    "expected_insights": [
+      {
+        "quote": "Our current tool keeps sending follow-ups after people reply from their phone. Different email alias, so it isn't detected.",
+        "product_area": "sequences",
+        "topics": [
+          "replies-not-detected"
+        ],
+        "sentiment": "neutral",
+        "severity": "medium",
+        "flags": []
+      },
+      {
+        "quote": "We had a prospect reply 'stop emailing me' and get two more. That's the reason we're looking.",
+        "product_area": "sequences",
+        "topics": [
+          "replies-not-detected",
+          "opt-out-handling"
+        ],
+        "sentiment": "neutral",
+        "severity": "high",
+        "flags": []
+      }
+    ]
+  },
+  {
+    "source": "support_ticket",
+    "source_id": "tk_0115",
+    "is_noise": true,
+    "expected_insights": []
+  },
+  {
+    "source": "support_ticket",
+    "source_id": "tk_0116",
+    "is_noise": true,
+    "expected_insights": []
+  },
+  {
+    "source": "support_ticket",
+    "source_id": "tk_0128",
+    "is_noise": false,
+    "expected_insights": [
+      {
+        "quote": "Can I send one sequence from 3 mailboxes, rotating? To spread volume.",
+        "product_area": "outbound-channels",
+        "topics": [
+          "emails-in-spam",
+          "price-small-teams"
+        ],
+        "sentiment": "negative",
+        "severity": "medium",
+        "flags": [
+          "feature_request"
+        ]
+      },
+      {
+        "quote": "We're on Growth and can't justify Scale just for that.",
+        "product_area": "billing-account",
+        "topics": [
+          "price-small-teams"
+        ],
+        "sentiment": "negative",
+        "severity": "low",
+        "flags": []
+      }
+    ]
+  },
+  {
+    "source": "internal_discussion",
+    "source_id": "1791908760.639831",
+    "is_noise": false,
+    "expected_insights": [
+      {
+        "quote": "Warm-up request again, from 2 prospects today. Both chose a competitor that has it built in.",
+        "product_area": "outbound-channels",
+        "topics": [
+          "emails-in-spam"
+        ],
+        "sentiment": "negative",
+        "severity": "high",
+        "flags": [
+          "feature_request"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "sales_call",
+    "source_id": "call_0024",
+    "is_noise": false,
+    "expected_insights": [
+      {
+        "quote": "Deliverability is our number one problem now. More than data, more than anything.",
+        "product_area": "outbound-channels",
+        "topics": [
+          "emails-in-spam"
+        ],
+        "sentiment": "negative",
+        "severity": "high",
+        "flags": []
+      },
+      {
+        "quote": "We'd pay extra for a proper inbox placement report per mailbox, every week.",
+        "product_area": "outbound-channels",
+        "topics": [
+          "emails-in-spam"
+        ],
+        "sentiment": "negative",
+        "severity": "medium",
+        "flags": [
+          "feature_request"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "support_ticket",
+    "source_id": "tk_0144",
+    "is_noise": false,
+    "expected_insights": [
+      {
+        "quote": "Would be great if the sequence paused on out-of-office and restarted on the return date in the message.",
+        "product_area": "sequences",
+        "topics": [
+          "replies-not-detected"
+        ],
+        "sentiment": "neutral",
+        "severity": "low",
+        "flags": [
+          "feature_request"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "support_ticket",
+    "source_id": "tk_0152",
+    "is_noise": false,
+    "expected_insights": [
+      {
+        "quote": "Our IT requires single sign-on for all tools. Do you support it?",
+        "product_area": "billing-account",
+        "topics": [
+          "team-sharing"
+        ],
+        "sentiment": "neutral",
+        "severity": "low",
+        "flags": [
+          "feature_request"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "internal_discussion",
+    "source_id": "1793629920.163435",
+    "is_noise": false,
+    "expected_insights": [
+      {
+        "quote": "'Die LinkedIn-Schritte werden ständig übersprungen, das macht die ganze Sequenz kaputt.'",
+        "product_area": "outbound-channels",
+        "topics": [
+          "linkedin-steps-skipped"
+        ],
+        "sentiment": "negative",
+        "severity": "medium",
+        "flags": [
+          "bug"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "support_ticket",
+    "source_id": "tk_0156",
+    "is_noise": false,
+    "expected_insights": [
+      {
+        "quote": "The new conditional step (if opened, then LinkedIn) is exactly what we needed.",
+        "product_area": "sequences",
+        "topics": [
+          "unclear-results"
+        ],
+        "sentiment": "positive",
+        "severity": "low",
+        "flags": []
+      }
+    ]
+  },
+  {
+    "source": "support_ticket",
+    "source_id": "tk_0160",
+    "is_noise": false,
+    "expected_insights": [
+      {
+        "quote": "Lots of job titles are outdated. I emailed a 'Head of Sales' who has been a CEO somewhere else for a year. Embarrassing.",
+        "product_area": "prospect-database",
+        "topics": [
+          "bouncing-emails"
+        ],
+        "sentiment": "negative",
+        "severity": "medium",
+        "flags": []
+      }
+    ]
+  },
+  {
+    "source": "sales_call",
+    "source_id": "call_0028",
+    "is_noise": false,
+    "expected_insights": [
+      {
+        "quote": "nos boîtes mail se déconnectent tout le temps. On perd des journées d'envoi.",
+        "product_area": "outbound-channels",
+        "topics": [
+          "mailbox-disconnects"
+        ],
+        "sentiment": "neutral",
+        "severity": "medium",
+        "flags": []
+      },
+      {
+        "quote": "Et la base de données, elle couvre bien la France ? Les PME surtout.",
+        "product_area": "prospect-database",
+        "topics": [
+          "missing-contacts"
+        ],
+        "sentiment": "neutral",
+        "severity": "low",
+        "flags": []
+      }
+    ]
+  },
+  {
+    "source": "internal_discussion",
+    "source_id": "1794835560.035201",
+    "is_noise": false,
+    "expected_insights": [
+      {
+        "quote": "Customer contacted the same CFO twice from two reps.",
+        "product_area": "sequences",
+        "topics": [
+          "duplicate-contacts",
+          "team-sharing"
+        ],
+        "sentiment": "negative",
+        "severity": "high",
+        "flags": []
+      },
+      {
+        "quote": "Customer wants dedup across users.",
+        "product_area": "sequences",
+        "topics": [
+          "duplicate-contacts"
+        ],
+        "sentiment": "negative",
+        "severity": "medium",
+        "flags": [
+          "feature_request"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "sales_call",
+    "source_id": "call_0029",
+    "is_noise": false,
+    "expected_insights": [
+      {
+        "quote": "varias personas recibieron un seguimiento después de responder. Nos da mala imagen.",
+        "product_area": "sequences",
+        "topics": [
+          "replies-not-detected"
+        ],
+        "sentiment": "negative",
+        "severity": "high",
+        "flags": [
+          "bug"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "support_ticket",
+    "source_id": "tk_0177",
+    "is_noise": false,
+    "expected_insights": [
+      {
+        "quote": "Someone asked to be removed, I removed them, and they got an email from my colleague's sequence the next day.",
+        "product_area": "sequences",
+        "topics": [
+          "opt-out-handling",
+          "team-sharing"
+        ],
+        "sentiment": "negative",
+        "severity": "high",
+        "flags": [
+          "bug"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "support_ticket",
+    "source_id": "tk_0179",
+    "is_noise": false,
+    "expected_insights": [
+      {
+        "quote": "Les accents dans les prénoms s'affichent mal dans les mails : 'Ã©' au lieu de 'é'.",
+        "product_area": "messaging",
+        "topics": [
+          "variables-break"
+        ],
+        "sentiment": "negative",
+        "severity": "medium",
+        "flags": [
+          "bug"
+        ]
+      }
+    ]
+  }
+]

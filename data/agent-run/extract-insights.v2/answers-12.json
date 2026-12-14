@@ -1,0 +1,60 @@
+{
+  "tk_0172": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Unused credits disappear at the end of the month? I paid for them.", "summary": "Customer is unhappy that paid monthly credits expire unused at month end.", "product_area": "billing-account", "topics": ["credits-run-out"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "call_0029": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "varias personas recibieron un seguimiento después de responder. Nos da mala imagen.", "summary": "Customer says several prospects got a follow-up after already replying.", "product_area": "sequences", "topics": ["replies-not-detected"], "sentiment": "negative", "severity": "medium", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0173": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "De AI-tekst klinkt als een vertaling uit het Engels.", "summary": "Customer says Dutch AI-written text sounds like a translation from English.", "product_area": "messaging", "topics": ["ai-drafts-generic"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0174": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Honestly the AI writer saves me an hour a day.", "summary": "Customer praises the AI writer for saving an hour a day with little editing.", "product_area": "messaging", "topics": ["ai-drafts-generic"], "sentiment": "positive", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0175": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Out of credits mid-campaign again. Can I get a warning at 20% left?", "summary": "Customer keeps running out of credits mid-campaign and wants a low-credit warning.", "product_area": "billing-account", "topics": ["credits-run-out"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0176": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Why can I only export 500 contacts at a time?", "summary": "Customer finds the 500-contact export limit forces repeated exports for larger campaigns.", "product_area": "prospect-database", "topics": ["uncategorized"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0177": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Someone asked to be removed, I removed them, and they got an email from my colleague's sequence the next day.", "summary": "Customer's opt-out was not applied account-wide, so a removed person was emailed by a colleague's sequence.", "product_area": "sequences", "topics": ["opt-out-handling"], "sentiment": "negative", "severity": "high", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0178": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Can you show the spam rate per mailbox?", "summary": "Customer wants spam rate shown per mailbox to find the problem mailbox.", "product_area": "outbound-channels", "topics": ["emails-in-spam"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0179": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Les accents dans les prénoms s'affichent mal dans les mails : 'Ã©' au lieu de 'é'.", "summary": "Customer says accented first names appear garbled in sent emails.", "product_area": "messaging", "topics": ["variables-break"], "sentiment": "negative", "severity": "medium", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "call_0030": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "We krijgen bijna geen antwoorden. Volgens mij komen onze mails in de spam.", "summary": "Prospect gets almost no replies and suspects emails land in spam with their current tool.", "product_area": "outbound-channels", "topics": ["emails-in-spam"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": false, "churn_signal": false}},
+    {"quote": "En we willen LinkedIn en e-mail in één flow, nu doen we dat in twee tools.", "summary": "Prospect wants LinkedIn and email in one flow instead of two tools.", "product_area": "sequences", "topics": ["uncategorized"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0181": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Is it safe to run LinkedIn steps from two computers?", "summary": "Customer asks whether running LinkedIn steps from two computers risks their account.", "product_area": "outbound-channels", "topics": ["linkedin-restricted"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0182": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "How many emails per day can I safely send from a new mailbox?", "summary": "Customer asks how many emails a new mailbox can safely send per day.", "product_area": "outbound-channels", "topics": ["emails-in-spam"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0183": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "New users can see everyone's contacts. Can I restrict that?", "summary": "Customer wants to restrict which contacts new users can see.", "product_area": "billing-account", "topics": ["team-sharing"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0184": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Tous nos mails partent en spam chez Outlook depuis septembre.", "summary": "Customer says all their emails go to spam at Outlook since September.", "product_area": "outbound-channels", "topics": ["emails-in-spam"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "slack_1795696980_434642": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Another 'Hi {first_name}' incident. Raw variable went out to 200 contacts. Customer asked for a preview step before launch.", "summary": "An unfilled first-name variable was sent to 200 contacts and the customer wants a preview before launch.", "product_area": "messaging", "topics": ["variables-break"], "sentiment": "negative", "severity": "medium", "flags": {"bug": true, "feature_request": true, "churn_signal": false}}
+  ]},
+  "slack_1795766160_786056": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "I don't care about features anymore, I just need my emails delivered", "summary": "Spam and deliverability problems are now the top support escalation, and customers just want emails delivered.", "product_area": "outbound-channels", "topics": ["emails-in-spam"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0185": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "CSV import fails with 'invalid format' but doesn't say which row.", "summary": "Customer's CSV import fails with an error that doesn't say which row is wrong.", "product_area": "prospect-database", "topics": ["uncategorized"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0186": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Seit Oktober kommen kaum noch Mails im Posteingang an.", "summary": "Customer says hardly any emails reach the inbox since October.", "product_area": "outbound-channels", "topics": ["emails-in-spam"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0187": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Our domain ended up on a blocklist. Can you help us get off it?", "summary": "Customer's sending domain is on a blocklist and they need help getting delisted.", "product_area": "outbound-channels", "topics": ["emails-in-spam"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]}
+}

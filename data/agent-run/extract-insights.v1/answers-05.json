@@ -1,0 +1,64 @@
+{
+  "tk_0063": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "google workspace keeps saying 'reconnect your mailbox'. annoying.", "summary": "The Google Workspace mailbox keeps asking to be reconnected.", "product_area": "outbound-channels", "topics": ["mailbox-disconnects"], "sentiment": "negative", "severity": "medium", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0064": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "My Outlook mailbox disconnects every 2 or 3 days.", "summary": "The Outlook mailbox disconnects every few days and sequences pause until it is reconnected.", "product_area": "outbound-channels", "topics": ["mailbox-disconnects"], "sentiment": "negative", "severity": "medium", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0065": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Is there any bulk edit? Doing it one by one takes hours.", "summary": "The customer wants bulk editing of steps across sequences because editing one by one takes hours.", "product_area": "sequences", "topics": ["uncategorized"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0066": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Emails sent from sequences don't show up in our CRM timeline.", "summary": "Sequence emails were not appearing in the CRM timeline because activity sync is off by default.", "product_area": "integrations", "topics": ["crm-sync-gaps"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "call_0017": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Two of us got LinkedIn restrictions in the same month. That's our main channel. We can't take that risk again.", "summary": "The customer left after two team members had their LinkedIn accounts restricted in one month.", "product_area": "outbound-channels", "topics": ["linkedin-restricted"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": true}},
+    {"quote": "The tool should have slowed down by itself when LinkedIn started warning us.", "summary": "The customer wants the tool to automatically slow LinkedIn activity when LinkedIn shows warnings.", "product_area": "outbound-channels", "topics": ["linkedin-restricted"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0067": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "We send 400 emails a day from one mailbox and everything goes to spam now.", "summary": "All emails from a high-volume mailbox now land in spam.", "product_area": "outbound-channels", "topics": ["emails-in-spam"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": false}},
+    {"quote": "The tool never warned us.", "summary": "The customer expected the tool to warn about risky sending volumes.", "product_area": "outbound-channels", "topics": ["emails-in-spam"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0068": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Would be nice if it was on by default for EU contacts.", "summary": "The customer wants the unsubscribe footer enabled by default for EU contacts.", "product_area": "sequences", "topics": ["opt-out-handling"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0069": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "The sync overwrote phone numbers in our CRM with empty values.", "summary": "The CRM sync erased phone numbers by overwriting them with empty values.", "product_area": "integrations", "topics": ["crm-sync-gaps"], "sentiment": "negative", "severity": "high", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0070": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "AI writer keeps making emails longer than I asked. I said 80 words, got 200.", "summary": "The AI writer ignores the requested email length.", "product_area": "messaging", "topics": ["ai-drafts-generic"], "sentiment": "negative", "severity": "medium", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "slack_1786964460_352280": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "AI emails hurt our reply rate, went back to writing by hand, don't need the plan anymore", "summary": "A customer churned because AI-written emails lowered their reply rate.", "product_area": "messaging", "topics": ["ai-drafts-generic"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": true}}
+  ]},
+  "slack_1787040000_372317": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Outlook disconnects again. 6 customers this morning.", "summary": "Several customers' Outlook mailboxes disconnected again with a recurring error.", "product_area": "outbound-channels", "topics": ["mailbox-disconnects"], "sentiment": "negative", "severity": "medium", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0071": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Building from zero is hard the first time.", "summary": "The customer finds building a first sequence from scratch hard and looks for a template.", "product_area": "sequences", "topics": ["slow-first-setup"], "sentiment": "negative", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "slack_1787150820_093206": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "in jullie database vind ik geen enkele tandartspraktijk in Vlaanderen", "summary": "A customer cannot find any dental practices in Flanders in the database.", "product_area": "prospect-database", "topics": ["missing-contacts"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0073": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Login link in the email expired before I clicked it. Third time today.", "summary": "The email login link keeps expiring before the customer can use it.", "product_area": "billing-account", "topics": ["uncategorized"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0074": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Setup call with Marta was super helpful, we launched our first sequence in 30 min.", "summary": "The setup call was very helpful and got the first sequence live in 30 minutes.", "product_area": "sequences", "topics": ["support-experience"], "sentiment": "positive", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0075": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "A contact replied on LinkedIn but the email sequence kept going.", "summary": "A LinkedIn reply does not stop the email steps of the sequence.", "product_area": "sequences", "topics": ["replies-not-detected"], "sentiment": "negative", "severity": "medium", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0076": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "What does the grey dot next to an email mean? Verified or not? I can't find it anywhere.", "summary": "The meaning of the grey email verification dot is not explained anywhere.", "product_area": "prospect-database", "topics": ["uncategorized"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0077": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Where is the cancel button? I've looked everywhere.", "summary": "The customer wants to cancel but cannot find the hidden cancel option.", "product_area": "billing-account", "topics": ["hard-to-cancel"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": true}}
+  ]},
+  "tk_0078": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Iemand heeft zich afgemeld maar kreeg toch nog een mail.", "summary": "A contact who unsubscribed still received an email.", "product_area": "sequences", "topics": ["opt-out-handling"], "sentiment": "negative", "severity": "high", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0079": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "About 1 in 8 emails from my last export bounced.", "summary": "About 12% of emails from an exported contact list bounced.", "product_area": "prospect-database", "topics": ["bouncing-emails"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]}
+}

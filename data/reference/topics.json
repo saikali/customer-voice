@@ -1,0 +1,112 @@
+[
+  {
+    "id": "slow-first-setup",
+    "name": "First setup takes too long",
+    "description": "New users struggle to connect a mailbox, import contacts or launch a first sequence."
+  },
+  {
+    "id": "emails-in-spam",
+    "name": "Emails landing in spam",
+    "description": "Sent emails go to spam or promotions instead of the inbox."
+  },
+  {
+    "id": "mailbox-disconnects",
+    "name": "Mailbox keeps disconnecting",
+    "description": "A connected mailbox stops sending until someone reconnects it."
+  },
+  {
+    "id": "linkedin-restricted",
+    "name": "LinkedIn account restricted",
+    "description": "LinkedIn warns or limits the user's account after automated steps."
+  },
+  {
+    "id": "linkedin-steps-skipped",
+    "name": "LinkedIn steps skipped",
+    "description": "Connection requests or messages in a sequence fail or are silently skipped."
+  },
+  {
+    "id": "bouncing-emails",
+    "name": "Bouncing or outdated emails",
+    "description": "Contact emails bounce, or job titles and companies are out of date."
+  },
+  {
+    "id": "missing-contacts",
+    "name": "Missing contacts in a niche",
+    "description": "Search returns too few contacts for a country, industry or company size."
+  },
+  {
+    "id": "duplicate-contacts",
+    "name": "Duplicate contacts",
+    "description": "The same person appears twice, or gets contacted twice."
+  },
+  {
+    "id": "replies-not-detected",
+    "name": "Replies not detected",
+    "description": "A sequence keeps sending after a reply, or an out-of-office counts as a reply."
+  },
+  {
+    "id": "ai-drafts-generic",
+    "name": "AI drafts sound generic",
+    "description": "Emails from the AI writer feel templated, off-tone or wrong for the prospect."
+  },
+  {
+    "id": "variables-break",
+    "name": "Personalization variables break",
+    "description": "Empty or wrong first names, company names or custom fields in sent messages."
+  },
+  {
+    "id": "opt-out-handling",
+    "name": "Opt-out and unsubscribe handling",
+    "description": "Unsubscribes, do-not-contact lists and privacy rules not applied as expected."
+  },
+  {
+    "id": "unclear-results",
+    "name": "Hard to see what works",
+    "description": "Users can't tell which sequence, step or message books meetings."
+  },
+  {
+    "id": "crm-sync-gaps",
+    "name": "CRM sync gaps",
+    "description": "Activity missing in the CRM, wrong field mapping, or sync errors."
+  },
+  {
+    "id": "credits-run-out",
+    "name": "Credits run out too fast",
+    "description": "Data credits are used up faster than expected, or the count is unclear."
+  },
+  {
+    "id": "unexpected-invoice",
+    "name": "Unexpected invoice",
+    "description": "A charge the customer did not expect: renewal, extra seats, top-up."
+  },
+  {
+    "id": "hard-to-cancel",
+    "name": "Hard to cancel or downgrade",
+    "description": "Customers can't find how to cancel, pause or move to a smaller plan."
+  },
+  {
+    "id": "price-small-teams",
+    "name": "Too expensive for small teams",
+    "description": "The price feels high for a founder or a team of one or two."
+  },
+  {
+    "id": "team-sharing",
+    "name": "Can't share with teammates",
+    "description": "Seats, roles, or sharing sequences and contacts across a team."
+  },
+  {
+    "id": "slow-pages",
+    "name": "Slow pages and timeouts",
+    "description": "Pages load slowly, actions time out, or fail without a message. Touches every area."
+  },
+  {
+    "id": "support-experience",
+    "name": "Support quality",
+    "description": "How fast and how well the support team helps, from long waits to praise."
+  },
+  {
+    "id": "uncategorized",
+    "name": "Uncategorized",
+    "description": "Feedback that fits no topic above. In the original system these became proposals for a human to review."
+  }
+]

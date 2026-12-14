@@ -1,0 +1,32 @@
+[
+  {
+    "id": "prospect-database",
+    "name": "Prospect database",
+    "description": "Finding companies and contacts to reach, with emails, job titles and company details."
+  },
+  {
+    "id": "sequences",
+    "name": "Sequences",
+    "description": "Building and running multi-step outreach: steps, delays, conditions and follow-ups."
+  },
+  {
+    "id": "messaging",
+    "name": "Messaging",
+    "description": "Writing messages, templates, the AI writer, and handling replies in the inbox."
+  },
+  {
+    "id": "outbound-channels",
+    "name": "Outbound channels",
+    "description": "Connecting and sending from email and LinkedIn accounts."
+  },
+  {
+    "id": "integrations",
+    "name": "Integrations",
+    "description": "Syncing contacts and activity with the CRM and other tools."
+  },
+  {
+    "id": "billing-account",
+    "name": "Billing and account",
+    "description": "Plans, credits, invoices, seats, sign-in and team access."
+  }
+]

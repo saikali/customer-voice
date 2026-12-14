@@ -1,0 +1,20 @@
+[
+  {
+    "prompt_version": "test-fixture",
+    "model": "none",
+    "scores": {
+      "overall": 1,
+      "recall": 1,
+      "precision": 1,
+      "product_area": 1,
+      "primary_topic": 1,
+      "sentiment": 1,
+      "severity": 1,
+      "flags": 1,
+      "noise": 1
+    },
+    "matched": 30,
+    "expected_insights": 30,
+    "scored_on": "2026-12-13"
+  }
+]

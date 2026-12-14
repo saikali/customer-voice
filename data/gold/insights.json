@@ -1,0 +1,5795 @@
+[
+  {
+    "id": "call_0001#1",
+    "conversation_id": "call_0001",
+    "source": "sales_call",
+    "account_id": "acc_038",
+    "occurred_at": "2026-06-02T12:43:00.000Z",
+    "quote": "The jump from Growth to Scale is huge. We'd use maybe one of those features.",
+    "summary": "Customer finds the upgrade to Scale too expensive when they would only use one of its features.",
+    "product_area": "billing-account",
+    "topics": [
+      "price-small-teams"
+    ],
+    "sentiment": "negative",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0001#2",
+    "conversation_id": "call_0001",
+    "source": "sales_call",
+    "account_id": "acc_038",
+    "occurred_at": "2026-06-02T12:43:00.000Z",
+    "quote": "If we could buy mailbox rotation as an add-on, we'd do it tomorrow.",
+    "summary": "Customer wants to buy mailbox rotation as a standalone add-on instead of upgrading the plan.",
+    "product_area": "billing-account",
+    "topics": [
+      "price-small-teams"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0002#1",
+    "conversation_id": "call_0002",
+    "source": "sales_call",
+    "account_id": "acc_001",
+    "occurred_at": "2026-06-02T16:10:00.000Z",
+    "quote": "Too many emails in spam",
+    "summary": "Customer is cancelling partly because too many of their emails land in spam.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "emails-in-spam"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": true
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0002#2",
+    "conversation_id": "call_0002",
+    "source": "sales_call",
+    "account_id": "acc_001",
+    "occurred_at": "2026-06-02T16:10:00.000Z",
+    "quote": "Budget. We're a small team and we cut every tool that isn't core.",
+    "summary": "Small team is cancelling because the price, raised at renewal, is too high for them and a cheaper tool is enough.",
+    "product_area": "billing-account",
+    "topics": [
+      "price-small-teams"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": true
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0003#1",
+    "conversation_id": "call_0003",
+    "source": "sales_call",
+    "account_id": "acc_025",
+    "occurred_at": "2026-06-02T16:22:00.000Z",
+    "quote": "Last week, 40 replies didn't log to the CRM so the reps didn't follow up.",
+    "summary": "CRM sync regularly misses activity, such as 40 replies that never reached the CRM and were not followed up.",
+    "product_area": "integrations",
+    "topics": [
+      "crm-sync-gaps"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0003#2",
+    "conversation_id": "call_0003",
+    "source": "sales_call",
+    "account_id": "acc_025",
+    "occurred_at": "2026-06-02T16:22:00.000Z",
+    "quote": "And when something fails, I only see a red icon. No reason, no list of what failed.",
+    "summary": "Customer wants sync failures to show the reason and a list of what failed instead of just a red icon.",
+    "product_area": "integrations",
+    "topics": [
+      "crm-sync-gaps"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0001#1",
+    "conversation_id": "tk_0001",
+    "source": "support_ticket",
+    "account_id": "acc_086",
+    "occurred_at": "2026-06-05T11:06:00.000Z",
+    "quote": "Hola, no entiendo por qué mis secuencias se detienen solas. Ya me pasó dos veces esta semana.",
+    "summary": "Customer's sequences keep stopping on their own because the mailbox disconnects, twice this week.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "mailbox-disconnects"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0002#1",
+    "conversation_id": "tk_0002",
+    "source": "support_ticket",
+    "account_id": "acc_023",
+    "occurred_at": "2026-06-06T08:10:00.000Z",
+    "quote": "I can't downgrade to Starter because I have 3 seats. I removed 2 users but it still says 3 seats.",
+    "summary": "Customer cannot downgrade because removed users still count as seats.",
+    "product_area": "billing-account",
+    "topics": [
+      "hard-to-cancel"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0003#1",
+    "conversation_id": "tk_0003",
+    "source": "support_ticket",
+    "account_id": "acc_042",
+    "occurred_at": "2026-06-06T08:40:00.000Z",
+    "quote": "My custom field 'last_event' doesn't show up in the variable list.",
+    "summary": "A newly created custom field does not appear in the list of message variables.",
+    "product_area": "messaging",
+    "topics": [
+      "variables-break"
+    ],
+    "sentiment": "negative",
+    "severity": "low",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0004#1",
+    "conversation_id": "tk_0004",
+    "source": "support_ticket",
+    "account_id": "acc_024",
+    "occurred_at": "2026-06-07T12:18:00.000Z",
+    "quote": "Any plans for dark mode? I work late and the white screen is harsh.",
+    "summary": "Customer asks for a dark mode.",
+    "product_area": "messaging",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0005#1",
+    "conversation_id": "tk_0005",
+    "source": "support_ticket",
+    "account_id": "acc_032",
+    "occurred_at": "2026-06-07T15:33:00.000Z",
+    "quote": "Contacts synced to the CRM are all assigned to me, even the ones my colleague prospected. Ownership is wrong.",
+    "summary": "Contacts synced to the CRM get the wrong owner instead of the teammate who prospected them.",
+    "product_area": "integrations",
+    "topics": [
+      "crm-sync-gaps"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0004#1",
+    "conversation_id": "call_0004",
+    "source": "sales_call",
+    "account_id": "acc_025",
+    "occurred_at": "2026-06-08T15:30:00.000Z",
+    "quote": "Honestly, this quarter was our best. The team runs 12 sequences and the CRM is finally clean.",
+    "summary": "Customer praises their best quarter, with 12 sequences running and a clean CRM.",
+    "product_area": "integrations",
+    "topics": [
+      "crm-sync-gaps"
+    ],
+    "sentiment": "positive",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0004#2",
+    "conversation_id": "call_0004",
+    "source": "sales_call",
+    "account_id": "acc_025",
+    "occurred_at": "2026-06-08T15:30:00.000Z",
+    "quote": "Only wish: a way to pause a sequence for one contact when they're in an active deal.",
+    "summary": "Customer wants to pause a sequence for a single contact who is in an active deal.",
+    "product_area": "sequences",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0005#1",
+    "conversation_id": "call_0005",
+    "source": "sales_call",
+    "account_id": "acc_003",
+    "occurred_at": "2026-06-08T15:37:00.000Z",
+    "quote": "Same people come back every event. I need the tool to recognize them and not email twice.",
+    "summary": "Customer needs repeated contacts from event list imports to be recognized so they are not emailed twice.",
+    "product_area": "prospect-database",
+    "topics": [
+      "duplicate-contacts"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0006#1",
+    "conversation_id": "tk_0006",
+    "source": "support_ticket",
+    "account_id": "acc_053",
+    "occurred_at": "2026-06-10T16:12:00.000Z",
+    "quote": "Can replies be sorted automatically into interested / not now / not interested? We get 60 a day.",
+    "summary": "Customer wants replies automatically sorted by interest level.",
+    "product_area": "messaging",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0007#1",
+    "conversation_id": "tk_0007",
+    "source": "support_ticket",
+    "account_id": "acc_038",
+    "occurred_at": "2026-06-11T09:39:00.000Z",
+    "quote": "Is there a mobile app? I'd like to answer replies on the go.",
+    "summary": "Customer asks for a mobile app to answer replies on the go.",
+    "product_area": "messaging",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1781252640_818016#1",
+    "conversation_id": "slack_1781252640_818016",
+    "source": "internal_discussion",
+    "account_id": "acc_047",
+    "occurred_at": "2026-06-12T08:24:00.818Z",
+    "quote": "Response times over 48h this week. Two customers mentioned it on calls: 'support used to be your strength'",
+    "summary": "Customers complain that support response times have grown to over 48 hours.",
+    "product_area": "billing-account",
+    "topics": [
+      "support-experience"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0009#1",
+    "conversation_id": "tk_0009",
+    "source": "support_ticket",
+    "account_id": "acc_027",
+    "occurred_at": "2026-06-13T11:47:00.000Z",
+    "quote": "Can we pause the subscription instead of cancelling?",
+    "summary": "Customer wants to pause the subscription over the summer instead of cancelling.",
+    "product_area": "billing-account",
+    "topics": [
+      "hard-to-cancel"
+    ],
+    "sentiment": "neutral",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": true
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0010#1",
+    "conversation_id": "tk_0010",
+    "source": "support_ticket",
+    "account_id": "acc_048",
+    "occurred_at": "2026-06-15T09:19:00.000Z",
+    "quote": "Connection request notes get cut at 200 characters but your editor allows 300. Mine went out cut mid-sentence.",
+    "summary": "The editor allows 300 characters for connection notes but LinkedIn cuts them at 200, so notes go out truncated.",
+    "product_area": "messaging",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0011#1",
+    "conversation_id": "tk_0011",
+    "source": "support_ticket",
+    "account_id": "acc_014",
+    "occurred_at": "2026-06-17T08:43:00.000Z",
+    "quote": "Can the CRM sync run more often? Every 4 hours is too slow for our reps.",
+    "summary": "Customer wants the CRM sync to run more often than every 4 hours.",
+    "product_area": "integrations",
+    "topics": [
+      "crm-sync-gaps"
+    ],
+    "sentiment": "negative",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0012#1",
+    "conversation_id": "tk_0012",
+    "source": "support_ticket",
+    "account_id": "acc_001",
+    "occurred_at": "2026-06-17T13:06:00.000Z",
+    "quote": "Mailbox status keeps flipping between connected and error.",
+    "summary": "The mailbox connection keeps switching between connected and error.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "mailbox-disconnects"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1781706240_314017#1",
+    "conversation_id": "slack_1781706240_314017",
+    "source": "internal_discussion",
+    "account_id": "acc_045",
+    "occurred_at": "2026-06-17T14:24:00.314Z",
+    "quote": "lost the deal with the logistics prospect. they ran a placement test during trial, 60% spam.",
+    "summary": "A trial prospect was lost after a placement test put 60% of emails in spam, the third deal lost to spam this month.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "emails-in-spam"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": true
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0013#1",
+    "conversation_id": "tk_0013",
+    "source": "support_ticket",
+    "account_id": "acc_034",
+    "occurred_at": "2026-06-17T14:28:00.000Z",
+    "quote": "Charged twice this month. Please refund one.",
+    "summary": "Customer was charged twice in one month.",
+    "product_area": "billing-account",
+    "topics": [
+      "unexpected-invoice"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1781795880_768797#1",
+    "conversation_id": "slack_1781795880_768797",
+    "source": "internal_discussion",
+    "account_id": "acc_052",
+    "occurred_at": "2026-06-18T15:18:00.768Z",
+    "quote": "your support is the reason we renewed",
+    "summary": "A customer said support is the reason they renewed.",
+    "product_area": "billing-account",
+    "topics": [
+      "support-experience"
+    ],
+    "sentiment": "positive",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0015#1",
+    "conversation_id": "tk_0015",
+    "source": "support_ticket",
+    "account_id": "acc_081",
+    "occurred_at": "2026-06-19T08:07:00.000Z",
+    "quote": "Für die Schweiz finde ich kaum Kontakte.",
+    "summary": "Customer finds hardly any contacts in Switzerland.",
+    "product_area": "prospect-database",
+    "topics": [
+      "missing-contacts"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0006#1",
+    "conversation_id": "call_0006",
+    "source": "sales_call",
+    "account_id": "acc_025",
+    "occurred_at": "2026-06-19T13:05:00.000Z",
+    "quote": "Especially sequences with many contacts. Opening one with 5000 people takes forever.",
+    "summary": "The app has become slower, especially opening sequences with thousands of contacts.",
+    "product_area": "sequences",
+    "topics": [
+      "slow-pages"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1781887860_242722#1",
+    "conversation_id": "slack_1781887860_242722",
+    "source": "internal_discussion",
+    "account_id": "acc_034",
+    "occurred_at": "2026-06-19T16:51:00.242Z",
+    "quote": "prospect asked straight up if we have the disconnect problem their current tool has.",
+    "summary": "Prospect has mailbox disconnect problems with their current tool and worries we have the same issue.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "mailbox-disconnects"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0016#1",
+    "conversation_id": "tk_0016",
+    "source": "support_ticket",
+    "account_id": "acc_017",
+    "occurred_at": "2026-06-20T07:13:00.000Z",
+    "quote": "Reports page times out when I select 'last 6 months'.",
+    "summary": "The reports page times out for a 6-month date range.",
+    "product_area": "sequences",
+    "topics": [
+      "slow-pages"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0018#1",
+    "conversation_id": "tk_0018",
+    "source": "support_ticket",
+    "account_id": "acc_022",
+    "occurred_at": "2026-06-21T08:30:00.000Z",
+    "quote": "Your API docs don't say which fields are required to create a contact. I keep getting a 400 with no detail.",
+    "summary": "API docs do not list required contact fields and the API returns a 400 error with no detail.",
+    "product_area": "integrations",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0007#1",
+    "conversation_id": "call_0007",
+    "source": "sales_call",
+    "account_id": "acc_048",
+    "occurred_at": "2026-06-22T14:07:00.000Z",
+    "quote": "Our last tool only pushed, never pulled, and the data drifted apart.",
+    "summary": "Prospect's CRM data drifted apart with their current tool because sync was one-way only.",
+    "product_area": "integrations",
+    "topics": [
+      "crm-sync-gaps"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0007#2",
+    "conversation_id": "call_0007",
+    "source": "sales_call",
+    "account_id": "acc_048",
+    "occurred_at": "2026-06-22T14:07:00.000Z",
+    "quote": "Custom fields too? We track 'campaign source' on every contact.",
+    "summary": "Prospect needs custom fields in the CRM sync and calls their absence a blocker.",
+    "product_area": "integrations",
+    "topics": [
+      "crm-sync-gaps"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1782220440_782484#1",
+    "conversation_id": "slack_1782220440_782484",
+    "source": "internal_discussion",
+    "account_id": "acc_037",
+    "occurred_at": "2026-06-23T13:14:00.782Z",
+    "quote": "invited users count as seats the moment they accept. Customers see a higher invoice and open a ticket.",
+    "summary": "Customers are surprised by higher invoices because invited users count as seats as soon as they accept.",
+    "product_area": "billing-account",
+    "topics": [
+      "unexpected-invoice"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0019#1",
+    "conversation_id": "tk_0019",
+    "source": "support_ticket",
+    "account_id": "acc_010",
+    "occurred_at": "2026-06-25T13:39:00.000Z",
+    "quote": "A competitor offers unlimited mailboxes for half your price. Why should we stay?",
+    "summary": "Customer questions staying because a competitor offers unlimited mailboxes for half the price.",
+    "product_area": "billing-account",
+    "topics": [
+      "price-small-teams"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": true
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0020#1",
+    "conversation_id": "tk_0020",
+    "source": "support_ticket",
+    "account_id": "acc_025",
+    "occurred_at": "2026-06-26T08:50:00.000Z",
+    "quote": "Profile visits step says 'done' but LinkedIn shows no visits from me.",
+    "summary": "The LinkedIn profile visit step is marked done but no visits actually happen.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "linkedin-steps-skipped"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0008#1",
+    "conversation_id": "call_0008",
+    "source": "sales_call",
+    "account_id": "acc_027",
+    "occurred_at": "2026-06-26T12:48:00.000Z",
+    "quote": "The LinkedIn steps changed how we prospect, we book more meetings from LinkedIn than email now.",
+    "summary": "Customer praises LinkedIn steps, which now book more meetings than email.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "positive",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0008#2",
+    "conversation_id": "call_0008",
+    "source": "sales_call",
+    "account_id": "acc_027",
+    "occurred_at": "2026-06-26T12:48:00.000Z",
+    "quote": "I need to show my CEO which sequence brings pipeline. Right now I export to a spreadsheet every Friday.",
+    "summary": "Customer needs reporting on which sequence brings pipeline and exports to a spreadsheet every week instead.",
+    "product_area": "sequences",
+    "topics": [
+      "unclear-results"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0008#3",
+    "conversation_id": "call_0008",
+    "source": "sales_call",
+    "account_id": "acc_027",
+    "occurred_at": "2026-06-26T12:48:00.000Z",
+    "quote": "And a manager view. I'm admin just so I can see my team's stats, which isn't ideal.",
+    "summary": "Customer wants a manager role to see team stats without being admin.",
+    "product_area": "billing-account",
+    "topics": [
+      "team-sharing"
+    ],
+    "sentiment": "negative",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1782489120_197432#1",
+    "conversation_id": "slack_1782489120_197432",
+    "source": "internal_discussion",
+    "account_id": "acc_041",
+    "occurred_at": "2026-06-26T15:52:00.197Z",
+    "quote": "Lost a Spanish prospect, our coverage in Spain is too thin for their niche (hotels).",
+    "summary": "A Spanish prospect left after finding too few hotel contacts in Spain.",
+    "product_area": "prospect-database",
+    "topics": [
+      "missing-contacts"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": true
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0022#1",
+    "conversation_id": "tk_0022",
+    "source": "support_ticket",
+    "account_id": "acc_021",
+    "occurred_at": "2026-07-02T07:24:00.000Z",
+    "quote": "CRM sync has been running for 6 hours. Is it stuck?",
+    "summary": "A CRM sync has been stuck running for 6 hours.",
+    "product_area": "integrations",
+    "topics": [
+      "crm-sync-gaps"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0023#1",
+    "conversation_id": "tk_0023",
+    "source": "support_ticket",
+    "account_id": "acc_072",
+    "occurred_at": "2026-07-02T07:42:00.000Z",
+    "quote": "ik zoek marketingbureaus in Nederland met 10 tot 50 medewerkers maar krijg vooral freelancers.",
+    "summary": "Search for Dutch marketing agencies with 10 to 50 employees returns mostly freelancers.",
+    "product_area": "prospect-database",
+    "topics": [
+      "missing-contacts"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0024#1",
+    "conversation_id": "tk_0024",
+    "source": "support_ticket",
+    "account_id": "acc_051",
+    "occurred_at": "2026-07-03T15:29:00.000Z",
+    "quote": "Same company shows up 3 times with slightly different names (Acmeo, Acmeo BV, ACMEO). Can you merge companies?",
+    "summary": "The same company appears several times under slightly different names and customer asks for a merge option.",
+    "product_area": "prospect-database",
+    "topics": [
+      "duplicate-contacts"
+    ],
+    "sentiment": "negative",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0025#1",
+    "conversation_id": "tk_0025",
+    "source": "support_ticket",
+    "account_id": "acc_009",
+    "occurred_at": "2026-07-04T07:22:00.000Z",
+    "quote": "How do I upload our do-not-contact list? We have 3000 domains to exclude.",
+    "summary": "Customer asks how to upload a do-not-contact list of domains.",
+    "product_area": "prospect-database",
+    "topics": [
+      "opt-out-handling"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0026#1",
+    "conversation_id": "tk_0026",
+    "source": "support_ticket",
+    "account_id": "acc_011",
+    "occurred_at": "2026-07-04T11:14:00.000Z",
+    "quote": "Mailbox disconnected on Friday, I found out on Wednesday. Why no email or alert?",
+    "summary": "Mailbox disconnected and sending stopped for days without any alert to the user.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "mailbox-disconnects"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0027#1",
+    "conversation_id": "tk_0027",
+    "source": "support_ticket",
+    "account_id": "acc_018",
+    "occurred_at": "2026-07-04T11:18:00.000Z",
+    "quote": "Why is there a charge for 'additional mailbox'? I thought mailboxes were included.",
+    "summary": "Customer was surprised by a charge for an additional mailbox.",
+    "product_area": "billing-account",
+    "topics": [
+      "unexpected-invoice"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0028#1",
+    "conversation_id": "tk_0028",
+    "source": "support_ticket",
+    "account_id": "acc_040",
+    "occurred_at": "2026-07-04T11:55:00.000Z",
+    "quote": "The {company} variable shows 'Inc.' and 'GmbH' in emails.",
+    "summary": "The company name variable includes legal suffixes like Inc. and GmbH in sent emails.",
+    "product_area": "messaging",
+    "topics": [
+      "variables-break"
+    ],
+    "sentiment": "negative",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0029#1",
+    "conversation_id": "tk_0029",
+    "source": "support_ticket",
+    "account_id": "acc_047",
+    "occurred_at": "2026-07-05T08:23:00.000Z",
+    "quote": "The new two-way sync works really well. Our CRM finally matches what's in the tool.",
+    "summary": "Customer praises the new two-way CRM sync.",
+    "product_area": "integrations",
+    "topics": [
+      "crm-sync-gaps"
+    ],
+    "sentiment": "positive",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0030#1",
+    "conversation_id": "tk_0030",
+    "source": "support_ticket",
+    "account_id": "acc_008",
+    "occurred_at": "2026-07-05T10:04:00.000Z",
+    "quote": "Honestly we're a 3 person team, we can't spend days on DNS and warm-up. If it keeps going to spam we'll go back to sending by hand.",
+    "summary": "Small team's emails keep landing in spam and they lack time for DNS and warm-up setup, so they may go back to sending by hand.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "emails-in-spam",
+      "slow-first-setup"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": true
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0009#1",
+    "conversation_id": "call_0009",
+    "source": "sales_call",
+    "account_id": "acc_015",
+    "occurred_at": "2026-07-06T07:16:00.000Z",
+    "quote": "We tested two databases already. Both had maybe 60% valid emails. If yours is the same, we don't need it.",
+    "summary": "Prospect says only about 60% of emails were valid with the databases they tested, and needs better data to buy.",
+    "product_area": "prospect-database",
+    "topics": [
+      "bouncing-emails"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0031#1",
+    "conversation_id": "tk_0031",
+    "source": "support_ticket",
+    "account_id": "acc_041",
+    "occurred_at": "2026-07-06T16:52:00.000Z",
+    "quote": "Do you have a warm-up feature? My new domain goes straight to spam and I don't know where to start.",
+    "summary": "Customer's new domain goes straight to spam and they want a built-in warm-up feature.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "emails-in-spam"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0032#1",
+    "conversation_id": "tk_0032",
+    "source": "support_ticket",
+    "account_id": "acc_027",
+    "occurred_at": "2026-07-07T07:30:00.000Z",
+    "quote": "Notes I add here don't go to the CRM, only emails do.",
+    "summary": "Notes added in the product do not sync to the CRM, only emails do.",
+    "product_area": "integrations",
+    "topics": [
+      "crm-sync-gaps"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0033#1",
+    "conversation_id": "tk_0033",
+    "source": "support_ticket",
+    "account_id": "acc_036",
+    "occurred_at": "2026-07-07T11:58:00.000Z",
+    "quote": "There's an auto top-up of credits I never activated. 3 charges this month.",
+    "summary": "Customer was charged three times this month by a credit auto top-up they never activated.",
+    "product_area": "billing-account",
+    "topics": [
+      "unexpected-invoice"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0034#1",
+    "conversation_id": "tk_0034",
+    "source": "support_ticket",
+    "account_id": "acc_043",
+    "occurred_at": "2026-07-09T15:10:00.000Z",
+    "quote": "Do you have an integration with our calling tool? We want calls logged next to emails.",
+    "summary": "Customer wants an integration with their calling tool so calls are logged next to emails.",
+    "product_area": "integrations",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0035#1",
+    "conversation_id": "tk_0035",
+    "source": "support_ticket",
+    "account_id": "acc_011",
+    "occurred_at": "2026-07-10T09:52:00.000Z",
+    "quote": "I imported a CSV and now half my contacts are there twice. One person got the same email two times from two different sequences.",
+    "summary": "A CSV import created duplicate contacts and one prospect got the same email twice; customer wants the import to detect duplicates.",
+    "product_area": "prospect-database",
+    "topics": [
+      "duplicate-contacts"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0010#1",
+    "conversation_id": "call_0010",
+    "source": "sales_call",
+    "account_id": "acc_034",
+    "occurred_at": "2026-07-10T09:53:00.000Z",
+    "quote": "Can I set my own caps? I want to be more careful than your defaults.",
+    "summary": "Customer worried about LinkedIn account safety wants to set their own daily action caps.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "linkedin-restricted"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0011#1",
+    "conversation_id": "call_0011",
+    "source": "sales_call",
+    "account_id": "acc_012",
+    "occurred_at": "2026-07-13T09:00:00.000Z",
+    "quote": "If someone unsubscribes here, it doesn't reach our CRM or newsletter tool.",
+    "summary": "Unsubscribes do not sync to the CRM or newsletter tool, and the customer needs one do-not-contact list synced everywhere.",
+    "product_area": "integrations",
+    "topics": [
+      "opt-out-handling",
+      "crm-sync-gaps"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0037#1",
+    "conversation_id": "tk_0037",
+    "source": "support_ticket",
+    "account_id": "acc_033",
+    "occurred_at": "2026-07-13T14:56:00.000Z",
+    "quote": "company names come out in ALL CAPS from the import.",
+    "summary": "Imported company names stay in all caps and make personalized emails look like spam.",
+    "product_area": "prospect-database",
+    "topics": [
+      "variables-break"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0038#1",
+    "conversation_id": "tk_0038",
+    "source": "support_ticket",
+    "account_id": "acc_013",
+    "occurred_at": "2026-07-13T16:47:00.000Z",
+    "quote": "Someone on our do-not-contact list got an email from a new sequence. How is that possible? This is a GDPR problem for us.",
+    "summary": "A contact on the do-not-contact list was emailed by a new sequence, creating a GDPR problem.",
+    "product_area": "sequences",
+    "topics": [
+      "opt-out-handling"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0039#1",
+    "conversation_id": "tk_0039",
+    "source": "support_ticket",
+    "account_id": "acc_086",
+    "occurred_at": "2026-07-15T11:22:00.000Z",
+    "quote": "Mi buzón se desconecta cada día.",
+    "summary": "Customer's mailbox disconnects every day.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "mailbox-disconnects"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0040#1",
+    "conversation_id": "tk_0040",
+    "source": "support_ticket",
+    "account_id": "acc_054",
+    "occurred_at": "2026-07-17T12:05:00.000Z",
+    "quote": "Can I find duplicates in my contacts? I have 15k and I'm sure there are many.",
+    "summary": "Customer wants a way to find duplicates among their 15k contacts.",
+    "product_area": "prospect-database",
+    "topics": [
+      "duplicate-contacts"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0041#1",
+    "conversation_id": "tk_0041",
+    "source": "support_ticket",
+    "account_id": "acc_051",
+    "occurred_at": "2026-07-17T13:08:00.000Z",
+    "quote": "Mailbox disconnected again after I changed my password. Expected?",
+    "summary": "Customer asks whether the mailbox disconnecting after a password change is expected.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "mailbox-disconnects"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0042#1",
+    "conversation_id": "tk_0042",
+    "source": "support_ticket",
+    "account_id": "acc_033",
+    "occurred_at": "2026-07-17T14:05:00.000Z",
+    "quote": "Auto-replies like 'thanks for your message' are counted as real replies in my stats.",
+    "summary": "Auto-replies are counted as real replies in the customer's stats.",
+    "product_area": "sequences",
+    "topics": [
+      "replies-not-detected"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0012#1",
+    "conversation_id": "call_0012",
+    "source": "sales_call",
+    "account_id": "acc_084",
+    "occurred_at": "2026-07-20T07:28:00.000Z",
+    "quote": "die Rechnungen sind ein Chaos. Jeden Monat ein anderer Betrag, und niemand versteht warum.",
+    "summary": "Invoices show a different amount every month and nobody understands why.",
+    "product_area": "billing-account",
+    "topics": [
+      "unexpected-invoice"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0012#2",
+    "conversation_id": "call_0012",
+    "source": "sales_call",
+    "account_id": "acc_084",
+    "occurred_at": "2026-07-20T07:28:00.000Z",
+    "quote": "Unsere Buchhaltung will eine Rechnung pro Monat, nicht drei für Nachkäufe.",
+    "summary": "Customer's accounting wants a single monthly invoice instead of separate invoices for top-ups.",
+    "product_area": "billing-account",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0043#1",
+    "conversation_id": "tk_0043",
+    "source": "support_ticket",
+    "account_id": "acc_042",
+    "occurred_at": "2026-07-20T09:47:00.000Z",
+    "quote": "Webhook for 'reply received' stopped firing yesterday.",
+    "summary": "The 'reply received' webhook stopped firing.",
+    "product_area": "integrations",
+    "topics": [
+      "crm-sync-gaps"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1784550660_258823#1",
+    "conversation_id": "slack_1784550660_258823",
+    "source": "internal_discussion",
+    "account_id": "acc_054",
+    "occurred_at": "2026-07-20T12:31:00.258Z",
+    "quote": "Bug: replies from shared inboxes (sales@...) aren't matched, sequences keep going. 4 customers affected.",
+    "summary": "Replies from shared inboxes are not matched, so sequences keep sending; four customers are affected.",
+    "product_area": "sequences",
+    "topics": [
+      "replies-not-detected"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0044#1",
+    "conversation_id": "tk_0044",
+    "source": "support_ticket",
+    "account_id": "acc_049",
+    "occurred_at": "2026-07-20T14:28:00.000Z",
+    "quote": "Lost my phone, can't log in because of 2FA. Urgent, I have a sequence to launch today.",
+    "summary": "Customer is locked out by 2FA after losing their phone and cannot launch a sequence.",
+    "product_area": "billing-account",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0044#2",
+    "conversation_id": "tk_0044",
+    "source": "support_ticket",
+    "account_id": "acc_049",
+    "occurred_at": "2026-07-20T14:28:00.000Z",
+    "quote": "Thanks for the quick help!",
+    "summary": "Customer praises support for quickly restoring access.",
+    "product_area": "billing-account",
+    "topics": [
+      "support-experience"
+    ],
+    "sentiment": "positive",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0045#1",
+    "conversation_id": "tk_0045",
+    "source": "support_ticket",
+    "account_id": "acc_010",
+    "occurred_at": "2026-07-20T15:13:00.000Z",
+    "quote": "Third month in a row with a bounce rate above 10% on your data. We're switching to another provider at renewal.",
+    "summary": "Bounce rate on the contact data has been above 10% for three months, so the customer will switch provider at renewal.",
+    "product_area": "prospect-database",
+    "topics": [
+      "bouncing-emails"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": true
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0013#1",
+    "conversation_id": "call_0013",
+    "source": "sales_call",
+    "account_id": "acc_004",
+    "occurred_at": "2026-07-21T15:27:00.000Z",
+    "quote": "The sequences are good.",
+    "summary": "Trial user praises the sequences.",
+    "product_area": "sequences",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "positive",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0013#2",
+    "conversation_id": "call_0013",
+    "source": "sales_call",
+    "account_id": "acc_004",
+    "occurred_at": "2026-07-21T15:27:00.000Z",
+    "quote": "But I used all trial credits in two days just testing searches. I couldn't really try the data.",
+    "summary": "Trial credits ran out in two days of test searches, so the user could not really evaluate the data.",
+    "product_area": "billing-account",
+    "topics": [
+      "credits-run-out"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0013#3",
+    "conversation_id": "call_0013",
+    "source": "sales_call",
+    "account_id": "acc_004",
+    "occurred_at": "2026-07-21T15:27:00.000Z",
+    "quote": "And the paid plan's credits seem low for us. 1000 a month is maybe two campaigns.",
+    "summary": "The paid plan's 1000 monthly credits seem too low, covering only about two campaigns.",
+    "product_area": "billing-account",
+    "topics": [
+      "credits-run-out"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0014#1",
+    "conversation_id": "call_0014",
+    "source": "sales_call",
+    "account_id": "acc_031",
+    "occurred_at": "2026-07-22T08:04:00.000Z",
+    "quote": "I need replies and meetings per step, not opens.",
+    "summary": "Customer finds open rates useless and wants replies and meetings reported per step.",
+    "product_area": "sequences",
+    "topics": [
+      "unclear-results"
+    ],
+    "sentiment": "negative",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0014#2",
+    "conversation_id": "call_0014",
+    "source": "sales_call",
+    "account_id": "acc_031",
+    "occurred_at": "2026-07-22T08:04:00.000Z",
+    "quote": "And export to our BI tool. A CSV per week isn't a strategy.",
+    "summary": "Customer wants a direct export to their BI tool instead of a weekly CSV.",
+    "product_area": "integrations",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0046#1",
+    "conversation_id": "tk_0046",
+    "source": "support_ticket",
+    "account_id": "acc_054",
+    "occurred_at": "2026-07-22T10:42:00.000Z",
+    "quote": "How do I transfer sequences from a rep who left to another rep?",
+    "summary": "Customer asks how to transfer a departed rep's sequences to another rep.",
+    "product_area": "billing-account",
+    "topics": [
+      "team-sharing"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0047#1",
+    "conversation_id": "tk_0047",
+    "source": "support_ticket",
+    "account_id": "acc_003",
+    "occurred_at": "2026-07-25T11:32:00.000Z",
+    "quote": "There are so many settings. Where do I even start?",
+    "summary": "New trial user is overwhelmed by settings and does not know where to start.",
+    "product_area": "sequences",
+    "topics": [
+      "slow-first-setup"
+    ],
+    "sentiment": "negative",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0048#1",
+    "conversation_id": "tk_0048",
+    "source": "support_ticket",
+    "account_id": "acc_041",
+    "occurred_at": "2026-07-25T16:04:00.000Z",
+    "quote": "I can't map our custom 'lead source' field. The dropdown only shows standard fields.",
+    "summary": "Customer cannot map a custom CRM field because only standard fields are offered.",
+    "product_area": "integrations",
+    "topics": [
+      "crm-sync-gaps"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0050#1",
+    "conversation_id": "tk_0050",
+    "source": "support_ticket",
+    "account_id": "acc_009",
+    "occurred_at": "2026-07-28T13:58:00.000Z",
+    "quote": "How are credits counted? I revealed 50 emails and 120 credits are gone.",
+    "summary": "Customer lost far more credits than expected when revealing emails because the credit cost was unclear.",
+    "product_area": "billing-account",
+    "topics": [
+      "credits-run-out"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0051#1",
+    "conversation_id": "tk_0051",
+    "source": "support_ticket",
+    "account_id": "acc_007",
+    "occurred_at": "2026-07-29T12:39:00.000Z",
+    "quote": "Is there A/B testing on subject lines? I want to know which one gets more replies.",
+    "summary": "Customer wants A/B testing of subject lines to see which gets more replies, as the manual workaround is a lot of work.",
+    "product_area": "sequences",
+    "topics": [
+      "unclear-results"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0053#1",
+    "conversation_id": "tk_0053",
+    "source": "support_ticket",
+    "account_id": "acc_085",
+    "occurred_at": "2026-07-31T07:36:00.000Z",
+    "quote": "die Sequenz schickt die zweite Mail auch an Leute, die schon geantwortet haben.",
+    "summary": "The sequence keeps sending the second email to people who already replied, which has happened three times.",
+    "product_area": "sequences",
+    "topics": [
+      "replies-not-detected"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0054#1",
+    "conversation_id": "tk_0054",
+    "source": "support_ticket",
+    "account_id": "acc_090",
+    "occurred_at": "2026-07-31T12:12:00.000Z",
+    "quote": "Tengo contactos duplicados después de importar dos listas. ¿Cómo los junto?",
+    "summary": "Customer has duplicate contacts after importing two lists and asks how to merge them.",
+    "product_area": "prospect-database",
+    "topics": [
+      "duplicate-contacts"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0015#1",
+    "conversation_id": "call_0015",
+    "source": "sales_call",
+    "account_id": "acc_041",
+    "occurred_at": "2026-07-31T14:23:00.000Z",
+    "quote": "The thing I worry about most is spam. A friend's startup burned their main domain with another tool.",
+    "summary": "Prospect's main worry is emails going to spam and burning their domain.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "emails-in-spam"
+    ],
+    "sentiment": "negative",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0015#2",
+    "conversation_id": "call_0015",
+    "source": "sales_call",
+    "account_id": "acc_041",
+    "occurred_at": "2026-07-31T14:23:00.000Z",
+    "quote": "If it's more than a hundred per seat it's a hard sell to my co-founder.",
+    "summary": "Prospect with an 8-person team says more than a hundred per seat would be too expensive.",
+    "product_area": "billing-account",
+    "topics": [
+      "price-small-teams"
+    ],
+    "sentiment": "negative",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0055#1",
+    "conversation_id": "tk_0055",
+    "source": "support_ticket",
+    "account_id": "acc_008",
+    "occurred_at": "2026-08-02T16:11:00.000Z",
+    "quote": "Cancel my subscription please. Reply rate is zero because nothing reaches the inbox.",
+    "summary": "Customer cancels because none of their emails reach the inbox, giving a zero reply rate.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "emails-in-spam"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": true
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0057#1",
+    "conversation_id": "tk_0057",
+    "source": "support_ticket",
+    "account_id": "acc_007",
+    "occurred_at": "2026-08-03T07:18:00.000Z",
+    "quote": "I want to cancel but the button says 'contact us'. Why can't I just cancel?",
+    "summary": "Customer wants to cancel but cannot do it themselves because the button only says 'contact us'.",
+    "product_area": "billing-account",
+    "topics": [
+      "hard-to-cancel"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": true
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0058#1",
+    "conversation_id": "tk_0058",
+    "source": "support_ticket",
+    "account_id": "acc_010",
+    "occurred_at": "2026-08-04T09:01:00.000Z",
+    "quote": "I was charged €1,188 for an annual renewal. I thought I was on monthly! Nobody reminded me.",
+    "summary": "Customer was unexpectedly charged for an annual renewal without a reminder and wants reminders sent to all admins.",
+    "product_area": "billing-account",
+    "topics": [
+      "unexpected-invoice"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0059#1",
+    "conversation_id": "tk_0059",
+    "source": "support_ticket",
+    "account_id": "acc_042",
+    "occurred_at": "2026-08-04T12:30:00.000Z",
+    "quote": "Can't find any contacts at companies under 10 people.",
+    "summary": "Search returns no contacts at companies with fewer than 10 people.",
+    "product_area": "prospect-database",
+    "topics": [
+      "missing-contacts"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0060#1",
+    "conversation_id": "tk_0060",
+    "source": "support_ticket",
+    "account_id": "acc_076",
+    "occurred_at": "2026-08-04T14:42:00.000Z",
+    "quote": "Mijn LinkedIn-stappen worden overgeslagen sinds de update van gisteren.",
+    "summary": "LinkedIn steps have been skipped since yesterday's update.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "linkedin-steps-skipped"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0016#1",
+    "conversation_id": "call_0016",
+    "source": "sales_call",
+    "account_id": "acc_004",
+    "occurred_at": "2026-08-04T15:43:00.000Z",
+    "quote": "I tried yesterday, it asked for admin approval and I'm not admin. I gave up.",
+    "summary": "User gave up connecting their mailbox because it required IT admin approval.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "slow-first-setup"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0016#2",
+    "conversation_id": "call_0016",
+    "source": "sales_call",
+    "account_id": "acc_004",
+    "occurred_at": "2026-08-04T15:43:00.000Z",
+    "quote": "Would be nice if the import split it for me.",
+    "summary": "User wants the CSV import to split a combined full-name column into first and last name so first-name variables work.",
+    "product_area": "prospect-database",
+    "topics": [
+      "variables-break"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0061#1",
+    "conversation_id": "tk_0061",
+    "source": "support_ticket",
+    "account_id": "acc_002",
+    "occurred_at": "2026-08-05T08:22:00.000Z",
+    "quote": "The constant disconnects are killing us. Two sales reps, both reconnecting every morning. We'll look at other tools if this isn't fixed soon.",
+    "summary": "Mailboxes disconnect constantly so both reps reconnect every morning, and the customer will look at other tools if not fixed.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "mailbox-disconnects"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": true
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0062#1",
+    "conversation_id": "tk_0062",
+    "source": "support_ticket",
+    "account_id": "acc_023",
+    "occurred_at": "2026-08-05T11:38:00.000Z",
+    "quote": "Your help center articles are out of date. Screenshots show the old menu.",
+    "summary": "Help center articles are outdated and show the old menu.",
+    "product_area": "billing-account",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "negative",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1785929940_654441#1",
+    "conversation_id": "slack_1785929940_654441",
+    "source": "internal_discussion",
+    "account_id": "acc_054",
+    "occurred_at": "2026-08-05T11:39:00.654Z",
+    "quote": "Customer thought 'enrich list' was free because 'search' is. Burned 800 credits on day one.",
+    "summary": "A customer burned 800 credits on day one because they thought list enrichment was free like search.",
+    "product_area": "billing-account",
+    "topics": [
+      "credits-run-out"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0063#1",
+    "conversation_id": "tk_0063",
+    "source": "support_ticket",
+    "account_id": "acc_023",
+    "occurred_at": "2026-08-05T15:40:00.000Z",
+    "quote": "google workspace keeps saying 'reconnect your mailbox'.",
+    "summary": "The Google Workspace mailbox keeps asking to be reconnected.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "mailbox-disconnects"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0064#1",
+    "conversation_id": "tk_0064",
+    "source": "support_ticket",
+    "account_id": "acc_009",
+    "occurred_at": "2026-08-08T07:57:00.000Z",
+    "quote": "My Outlook mailbox disconnects every 2 or 3 days. I have to reconnect it each time and my sequences pause in between.",
+    "summary": "The Outlook mailbox disconnects every few days, pausing sequences until it is reconnected.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "mailbox-disconnects"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0065#1",
+    "conversation_id": "tk_0065",
+    "source": "support_ticket",
+    "account_id": "acc_053",
+    "occurred_at": "2026-08-09T07:46:00.000Z",
+    "quote": "Is there any bulk edit? Doing it one by one takes hours.",
+    "summary": "Customer wants to bulk edit steps across sequences because changing them one by one takes hours.",
+    "product_area": "sequences",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0066#1",
+    "conversation_id": "tk_0066",
+    "source": "support_ticket",
+    "account_id": "acc_028",
+    "occurred_at": "2026-08-10T14:14:00.000Z",
+    "quote": "Emails sent from sequences don't show up in our CRM timeline.",
+    "summary": "Sequence emails were missing from the CRM timeline because activity sync is off by default.",
+    "product_area": "integrations",
+    "topics": [
+      "crm-sync-gaps"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0017#1",
+    "conversation_id": "call_0017",
+    "source": "sales_call",
+    "account_id": "acc_002",
+    "occurred_at": "2026-08-12T16:34:00.000Z",
+    "quote": "Two of us got LinkedIn restrictions in the same month. That's our main channel. We can't take that risk again.",
+    "summary": "Customer left after two team members got LinkedIn restrictions on their main channel.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "linkedin-restricted"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": true
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0017#2",
+    "conversation_id": "call_0017",
+    "source": "sales_call",
+    "account_id": "acc_002",
+    "occurred_at": "2026-08-12T16:34:00.000Z",
+    "quote": "The tool should have slowed down by itself when LinkedIn started warning us.",
+    "summary": "Customer wants LinkedIn sending to slow down automatically when LinkedIn shows warnings.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "linkedin-restricted"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0067#1",
+    "conversation_id": "tk_0067",
+    "source": "support_ticket",
+    "account_id": "acc_051",
+    "occurred_at": "2026-08-14T14:19:00.000Z",
+    "quote": "We send 400 emails a day from one mailbox and everything goes to spam now.",
+    "summary": "All emails from a high-volume mailbox now land in spam.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "emails-in-spam"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0067#2",
+    "conversation_id": "tk_0067",
+    "source": "support_ticket",
+    "account_id": "acc_051",
+    "occurred_at": "2026-08-14T14:19:00.000Z",
+    "quote": "The tool never warned us.",
+    "summary": "Customer expected the tool to warn them when daily sending volume is too high for deliverability.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "emails-in-spam"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0068#1",
+    "conversation_id": "tk_0068",
+    "source": "support_ticket",
+    "account_id": "acc_012",
+    "occurred_at": "2026-08-15T12:51:00.000Z",
+    "quote": "Would be nice if it was on by default for EU contacts.",
+    "summary": "Customer wants the unsubscribe footer turned on by default for EU contacts.",
+    "product_area": "sequences",
+    "topics": [
+      "opt-out-handling"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0069#1",
+    "conversation_id": "tk_0069",
+    "source": "support_ticket",
+    "account_id": "acc_006",
+    "occurred_at": "2026-08-16T09:37:00.000Z",
+    "quote": "The sync overwrote phone numbers in our CRM with empty values.",
+    "summary": "The CRM sync overwrote existing phone numbers with empty values, losing data.",
+    "product_area": "integrations",
+    "topics": [
+      "crm-sync-gaps"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0070#1",
+    "conversation_id": "tk_0070",
+    "source": "support_ticket",
+    "account_id": "acc_003",
+    "occurred_at": "2026-08-17T08:03:00.000Z",
+    "quote": "AI writer keeps making emails longer than I asked. I said 80 words, got 200.",
+    "summary": "The AI writer ignores the requested email length and writes much longer emails.",
+    "product_area": "messaging",
+    "topics": [
+      "ai-drafts-generic"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1786964460_352280#1",
+    "conversation_id": "slack_1786964460_352280",
+    "source": "internal_discussion",
+    "account_id": "acc_002",
+    "occurred_at": "2026-08-17T11:01:00.352Z",
+    "quote": "AI emails hurt our reply rate, went back to writing by hand, don't need the plan anymore",
+    "summary": "Customer cancelled because AI-written emails lowered their reply rate.",
+    "product_area": "messaging",
+    "topics": [
+      "ai-drafts-generic"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": true
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1787040000_372317#1",
+    "conversation_id": "slack_1787040000_372317",
+    "source": "internal_discussion",
+    "account_id": "acc_007",
+    "occurred_at": "2026-08-18T08:00:00.372Z",
+    "quote": "Outlook disconnects again. 6 customers this morning. Same error as last week.",
+    "summary": "Several customers' Outlook mailboxes disconnected again with the same recurring error.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "mailbox-disconnects"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0071#1",
+    "conversation_id": "tk_0071",
+    "source": "support_ticket",
+    "account_id": "acc_021",
+    "occurred_at": "2026-08-18T08:20:00.000Z",
+    "quote": "Is there a template sequence to start from? Building from zero is hard the first time.",
+    "summary": "New user finds building a first sequence from scratch hard and asks for a template.",
+    "product_area": "sequences",
+    "topics": [
+      "slow-first-setup"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1787150820_093206#1",
+    "conversation_id": "slack_1787150820_093206",
+    "source": "internal_discussion",
+    "account_id": "acc_077",
+    "occurred_at": "2026-08-19T14:47:00.093Z",
+    "quote": "in jullie database vind ik geen enkele tandartspraktijk in Vlaanderen",
+    "summary": "Customer finds no dental practices in Flanders in the database.",
+    "product_area": "prospect-database",
+    "topics": [
+      "missing-contacts"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0073#1",
+    "conversation_id": "tk_0073",
+    "source": "support_ticket",
+    "account_id": "acc_029",
+    "occurred_at": "2026-08-20T07:04:00.000Z",
+    "quote": "Login link in the email expired before I clicked it. Third time today.",
+    "summary": "The email login link keeps expiring before the customer can use it.",
+    "product_area": "billing-account",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0074#1",
+    "conversation_id": "tk_0074",
+    "source": "support_ticket",
+    "account_id": "acc_036",
+    "occurred_at": "2026-08-21T08:26:00.000Z",
+    "quote": "Setup call with Marta was super helpful, we launched our first sequence in 30 min.",
+    "summary": "Customer praises the setup call that got their first sequence live in 30 minutes.",
+    "product_area": "sequences",
+    "topics": [
+      "support-experience"
+    ],
+    "sentiment": "positive",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0075#1",
+    "conversation_id": "tk_0075",
+    "source": "support_ticket",
+    "account_id": "acc_018",
+    "occurred_at": "2026-08-21T09:11:00.000Z",
+    "quote": "A contact replied on LinkedIn but the email sequence kept going.",
+    "summary": "A LinkedIn reply did not stop the email steps of the sequence.",
+    "product_area": "sequences",
+    "topics": [
+      "replies-not-detected"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0076#1",
+    "conversation_id": "tk_0076",
+    "source": "support_ticket",
+    "account_id": "acc_007",
+    "occurred_at": "2026-08-21T16:42:00.000Z",
+    "quote": "What does the grey dot next to an email mean? Verified or not? I can't find it anywhere.",
+    "summary": "The grey verification dot next to contact emails is not explained anywhere.",
+    "product_area": "prospect-database",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0077#1",
+    "conversation_id": "tk_0077",
+    "source": "support_ticket",
+    "account_id": "acc_007",
+    "occurred_at": "2026-08-22T08:55:00.000Z",
+    "quote": "Where is the cancel button? I've looked everywhere.",
+    "summary": "Customer wants to cancel but cannot find the hidden cancel option.",
+    "product_area": "billing-account",
+    "topics": [
+      "hard-to-cancel"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": true
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0078#1",
+    "conversation_id": "tk_0078",
+    "source": "support_ticket",
+    "account_id": "acc_074",
+    "occurred_at": "2026-08-23T08:23:00.000Z",
+    "quote": "Iemand heeft zich afgemeld maar kreeg toch nog een mail.",
+    "summary": "A contact who unsubscribed still received an email from a sequence.",
+    "product_area": "sequences",
+    "topics": [
+      "opt-out-handling"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0079#1",
+    "conversation_id": "tk_0079",
+    "source": "support_ticket",
+    "account_id": "acc_050",
+    "occurred_at": "2026-08-23T10:29:00.000Z",
+    "quote": "About 1 in 8 emails from my last export bounced.",
+    "summary": "About one in eight exported contact emails bounced.",
+    "product_area": "prospect-database",
+    "topics": [
+      "bouncing-emails"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0081#1",
+    "conversation_id": "tk_0081",
+    "source": "support_ticket",
+    "account_id": "acc_088",
+    "occurred_at": "2026-08-24T14:35:00.000Z",
+    "quote": "Todos nuestros correos van a spam desde hace un mes.",
+    "summary": "All of the customer's emails have been going to spam for a month.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "emails-in-spam"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0018#1",
+    "conversation_id": "call_0018",
+    "source": "sales_call",
+    "account_id": "acc_006",
+    "occurred_at": "2026-08-27T07:44:00.000Z",
+    "quote": "It wrote a nice email, but in a voice nobody on our team has. Very American and very excited.",
+    "summary": "The AI writer's tone is too American and excited for their Belgian accountant prospects.",
+    "product_area": "messaging",
+    "topics": [
+      "ai-drafts-generic"
+    ],
+    "sentiment": "negative",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0082#1",
+    "conversation_id": "tk_0082",
+    "source": "support_ticket",
+    "account_id": "acc_012",
+    "occurred_at": "2026-08-29T09:55:00.000Z",
+    "quote": "The contact says 'verified' but the email bounced the next day.",
+    "summary": "A contact email marked as verified bounced the next day.",
+    "product_area": "prospect-database",
+    "topics": [
+      "bouncing-emails"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0083#1",
+    "conversation_id": "tk_0083",
+    "source": "support_ticket",
+    "account_id": "acc_007",
+    "occurred_at": "2026-09-01T10:59:00.000Z",
+    "quote": "I'm a solo founder. €99 a month is a lot when I'm only sending to 300 prospects. Is there a smaller plan?",
+    "summary": "Solo founder finds the €99 plan too expensive for their volume and asks for a smaller plan.",
+    "product_area": "billing-account",
+    "topics": [
+      "price-small-teams"
+    ],
+    "sentiment": "negative",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0084#1",
+    "conversation_id": "tk_0084",
+    "source": "support_ticket",
+    "account_id": "acc_012",
+    "occurred_at": "2026-09-01T13:55:00.000Z",
+    "quote": "Open rate fell from 45% to 12% in a month. Pretty sure we're in spam.",
+    "summary": "A sharp drop in open rate suggests the customer's emails are landing in spam.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "emails-in-spam"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1788333060_724841#1",
+    "conversation_id": "slack_1788333060_724841",
+    "source": "internal_discussion",
+    "account_id": "acc_032",
+    "occurred_at": "2026-09-02T07:11:00.724Z",
+    "quote": "we spend the first 10 minutes of every day reconnecting mailboxes",
+    "summary": "A customer team spends time every day reconnecting disconnected mailboxes.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "mailbox-disconnects"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0085#1",
+    "conversation_id": "tk_0085",
+    "source": "support_ticket",
+    "account_id": "acc_003",
+    "occurred_at": "2026-09-02T08:37:00.000Z",
+    "quote": "Out of office replies stop my sequences. Half of August my prospects were on holiday so most sequences just died.",
+    "summary": "Out-of-office auto-replies are treated as replies and stop sequences.",
+    "product_area": "sequences",
+    "topics": [
+      "replies-not-detected"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0086#1",
+    "conversation_id": "tk_0086",
+    "source": "support_ticket",
+    "account_id": "acc_004",
+    "occurred_at": "2026-09-02T09:01:00.000Z",
+    "quote": "I can't search my inbox by company name, only by person.",
+    "summary": "Customer wants to search the inbox by company name.",
+    "product_area": "messaging",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0087#1",
+    "conversation_id": "tk_0087",
+    "source": "support_ticket",
+    "account_id": "acc_048",
+    "occurred_at": "2026-09-03T08:17:00.000Z",
+    "quote": "We sell to logistics companies in Sweden and Norway. Search gives me 14 results for a market where there should be hundreds.",
+    "summary": "Search returns far too few logistics contacts in Sweden and Norway, the customer's main market.",
+    "product_area": "prospect-database",
+    "topics": [
+      "missing-contacts"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1788441660_274476#1",
+    "conversation_id": "slack_1788441660_274476",
+    "source": "internal_discussion",
+    "account_id": "acc_046",
+    "occurred_at": "2026-09-03T13:21:00.274Z",
+    "quote": "sounds like every other AI email",
+    "summary": "Customers on several calls say AI writer emails sound generic.",
+    "product_area": "messaging",
+    "topics": [
+      "ai-drafts-generic"
+    ],
+    "sentiment": "negative",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1788441660_274476#2",
+    "conversation_id": "slack_1788441660_274476",
+    "source": "internal_discussion",
+    "account_id": "acc_046",
+    "occurred_at": "2026-09-03T13:21:00.274Z",
+    "quote": "People like the speed",
+    "summary": "Customers like how fast the AI writer produces drafts.",
+    "product_area": "messaging",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "positive",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0089#1",
+    "conversation_id": "tk_0089",
+    "source": "support_ticket",
+    "account_id": "acc_025",
+    "occurred_at": "2026-09-04T15:19:00.000Z",
+    "quote": "Why did our invoice go up? We didn't add anyone.",
+    "summary": "Customer was charged for a seat added automatically when a colleague accepted an invite.",
+    "product_area": "billing-account",
+    "topics": [
+      "unexpected-invoice"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0089#2",
+    "conversation_id": "tk_0089",
+    "source": "support_ticket",
+    "account_id": "acc_025",
+    "occurred_at": "2026-09-04T15:19:00.000Z",
+    "quote": "Adding a seat should ask the admin first.",
+    "summary": "Customer wants admin approval before a new seat is added.",
+    "product_area": "billing-account",
+    "topics": [
+      "team-sharing"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0090#1",
+    "conversation_id": "tk_0090",
+    "source": "support_ticket",
+    "account_id": "acc_011",
+    "occurred_at": "2026-09-05T10:44:00.000Z",
+    "quote": "Does adding a link in the first email send it to spam?",
+    "summary": "Customer asks whether a link in the first email hurts inbox placement.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "emails-in-spam"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0091#1",
+    "conversation_id": "tk_0091",
+    "source": "support_ticket",
+    "account_id": "acc_029",
+    "occurred_at": "2026-09-07T10:11:00.000Z",
+    "quote": "My sequence paused itself and nobody told me. I lost a full week of sending before I noticed.",
+    "summary": "A mailbox disconnect silently paused the sequence, losing a week of sending without any notification.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "mailbox-disconnects"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1788857400_916179#1",
+    "conversation_id": "slack_1788857400_916179",
+    "source": "internal_discussion",
+    "account_id": "acc_028",
+    "occurred_at": "2026-09-08T08:50:00.916Z",
+    "quote": "AI writer invented a partnership between the prospect and a competitor. Customer caught it after sending.",
+    "summary": "The AI writer made up a false fact about the prospect that was sent before the customer noticed.",
+    "product_area": "messaging",
+    "topics": [
+      "ai-drafts-generic"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0019#1",
+    "conversation_id": "call_0019",
+    "source": "sales_call",
+    "account_id": "acc_041",
+    "occurred_at": "2026-09-08T12:37:00.000Z",
+    "quote": "where is the data stored",
+    "summary": "Prospect asks where their data is stored.",
+    "product_area": "billing-account",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0019#2",
+    "conversation_id": "call_0019",
+    "source": "sales_call",
+    "account_id": "acc_041",
+    "occurred_at": "2026-09-08T12:37:00.000Z",
+    "quote": "can we get single sign-on?",
+    "summary": "Prospect asks for single sign-on.",
+    "product_area": "billing-account",
+    "topics": [
+      "team-sharing"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0019#3",
+    "conversation_id": "call_0019",
+    "source": "sales_call",
+    "account_id": "acc_041",
+    "occurred_at": "2026-09-08T12:37:00.000Z",
+    "quote": "Our SDRs shouldn't be able to export the whole database.",
+    "summary": "Prospect needs role permissions that stop SDRs from exporting the whole database.",
+    "product_area": "billing-account",
+    "topics": [
+      "team-sharing"
+    ],
+    "sentiment": "neutral",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1788879420_456725#1",
+    "conversation_id": "slack_1788879420_456725",
+    "source": "internal_discussion",
+    "account_id": "acc_034",
+    "occurred_at": "2026-09-08T14:57:00.456Z",
+    "quote": "3 customers with LinkedIn restrictions this week. All were sending 30+ invites a day.",
+    "summary": "Several customers got LinkedIn restrictions while sending 30+ invites a day, one blaming our defaults.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "linkedin-restricted"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1788886500_991861#1",
+    "conversation_id": "slack_1788886500_991861",
+    "source": "internal_discussion",
+    "account_id": "acc_018",
+    "occurred_at": "2026-09-08T16:55:00.991Z",
+    "quote": "Founders keep saying Starter is too expensive for one person. Lost 4 trials to cheaper tools this month.",
+    "summary": "Solo founders find Starter too expensive and trials are lost to cheaper tools.",
+    "product_area": "billing-account",
+    "topics": [
+      "price-small-teams"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": true
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0092#1",
+    "conversation_id": "tk_0092",
+    "source": "support_ticket",
+    "account_id": "acc_049",
+    "occurred_at": "2026-09-10T14:47:00.000Z",
+    "quote": "How do I copy a sequence to my colleague's account? We want the same one for both of us.",
+    "summary": "Customer wants to share a sequence with a colleague but sharing requires a higher plan.",
+    "product_area": "sequences",
+    "topics": [
+      "team-sharing"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1789123860_586366#1",
+    "conversation_id": "slack_1789123860_586366",
+    "source": "internal_discussion",
+    "account_id": "acc_027",
+    "occurred_at": "2026-09-11T10:51:00.586Z",
+    "quote": "Several customers say the app is slow today, contacts page and inbox mostly.",
+    "summary": "Several customers report the contacts page and inbox loading slowly.",
+    "product_area": "prospect-database",
+    "topics": [
+      "slow-pages"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0094#1",
+    "conversation_id": "tk_0094",
+    "source": "support_ticket",
+    "account_id": "acc_071",
+    "occurred_at": "2026-09-12T13:09:00.000Z",
+    "quote": "Al onze mails komen in de spam terecht.",
+    "summary": "All of the customer's emails land in spam and they want to know why.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "emails-in-spam"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0095#1",
+    "conversation_id": "tk_0095",
+    "source": "support_ticket",
+    "account_id": "acc_008",
+    "occurred_at": "2026-09-12T13:12:00.000Z",
+    "quote": "My credits reset date isn't shown anywhere.",
+    "summary": "Customer cannot see when their data credits reset.",
+    "product_area": "billing-account",
+    "topics": [
+      "credits-run-out"
+    ],
+    "sentiment": "negative",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0096#1",
+    "conversation_id": "tk_0096",
+    "source": "support_ticket",
+    "account_id": "acc_049",
+    "occurred_at": "2026-09-14T10:10:00.000Z",
+    "quote": "I'd love one inbox for email and LinkedIn replies. Now I switch between tabs all day and miss messages.",
+    "summary": "Customer wants a single inbox for email and LinkedIn replies because switching tabs makes them miss messages.",
+    "product_area": "messaging",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0097#1",
+    "conversation_id": "tk_0097",
+    "source": "support_ticket",
+    "account_id": "acc_062",
+    "occurred_at": "2026-09-14T10:18:00.000Z",
+    "quote": "Le rédacteur IA écrit en anglais même quand le contact est français. Il faut tout traduire à la main.",
+    "summary": "The AI writer drafts in English for French contacts, so the customer translates everything by hand.",
+    "product_area": "messaging",
+    "topics": [
+      "ai-drafts-generic"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0098#1",
+    "conversation_id": "tk_0098",
+    "source": "support_ticket",
+    "account_id": "acc_014",
+    "occurred_at": "2026-09-14T11:50:00.000Z",
+    "quote": "Email went out as 'Hi ,' with no first name. To 80 people.",
+    "summary": "An email went to 80 people with an empty first-name variable and the customer wants sending blocked when a variable is empty.",
+    "product_area": "messaging",
+    "topics": [
+      "variables-break"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1789459320_916747#1",
+    "conversation_id": "slack_1789459320_916747",
+    "source": "internal_discussion",
+    "account_id": "acc_017",
+    "occurred_at": "2026-09-15T08:02:00.916Z",
+    "quote": "Top request in my calls this month: custom field mapping for the CRM.",
+    "summary": "Customers repeatedly ask for custom field mapping in the CRM sync.",
+    "product_area": "integrations",
+    "topics": [
+      "crm-sync-gaps"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0020#1",
+    "conversation_id": "call_0020",
+    "source": "sales_call",
+    "account_id": "acc_002",
+    "occurred_at": "2026-09-15T15:39:00.000Z",
+    "quote": "70% spam at Gmail. We followed your guide, set up the DNS, lowered volumes. Still bad.",
+    "summary": "Most of the customer's emails land in spam despite following the guide, and they say they will not renew.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "emails-in-spam"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": true
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0099#1",
+    "conversation_id": "tk_0099",
+    "source": "support_ticket",
+    "account_id": "acc_041",
+    "occurred_at": "2026-09-16T08:16:00.000Z",
+    "quote": "Two of my reps contacted the same prospect the same day.",
+    "summary": "Two reps contacted the same prospect on the same day and the customer wants a warning when a contact is already in a teammate's sequence.",
+    "product_area": "sequences",
+    "topics": [
+      "duplicate-contacts"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0100#1",
+    "conversation_id": "tk_0100",
+    "source": "support_ticket",
+    "account_id": "acc_036",
+    "occurred_at": "2026-09-16T12:09:00.000Z",
+    "quote": "Adding 500 contacts to a sequence takes several minutes and the page freezes.",
+    "summary": "Adding many contacts to a sequence is slow and freezes the page.",
+    "product_area": "sequences",
+    "topics": [
+      "slow-pages"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0101#1",
+    "conversation_id": "tk_0101",
+    "source": "support_ticket",
+    "account_id": "acc_018",
+    "occurred_at": "2026-09-16T13:30:00.000Z",
+    "quote": "Inbox is so slow today. Clicking a reply takes ages to open.",
+    "summary": "The inbox was very slow to open replies.",
+    "product_area": "messaging",
+    "topics": [
+      "slow-pages"
+    ],
+    "sentiment": "negative",
+    "severity": "low",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0102#1",
+    "conversation_id": "tk_0102",
+    "source": "support_ticket",
+    "account_id": "acc_051",
+    "occurred_at": "2026-09-17T11:22:00.000Z",
+    "quote": "Just wanted to say the new phone number field is great. Hit rate on our call blocks went up noticeably.",
+    "summary": "Customer praises the new phone number field for improving their call hit rate.",
+    "product_area": "prospect-database",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "positive",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0103#1",
+    "conversation_id": "tk_0103",
+    "source": "support_ticket",
+    "account_id": "acc_035",
+    "occurred_at": "2026-09-20T07:50:00.000Z",
+    "quote": "Your health check says my domain is fine but everything lands in spam anyway.",
+    "summary": "All of the customer's emails land in spam even though the domain health check passes.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "emails-in-spam"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0104#1",
+    "conversation_id": "tk_0104",
+    "source": "support_ticket",
+    "account_id": "acc_059",
+    "occurred_at": "2026-09-20T15:03:00.000Z",
+    "quote": "La synchronisation avec notre CRM s'arrête toutes les nuits sans message d'erreur.",
+    "summary": "The CRM sync stops every night without any error message.",
+    "product_area": "integrations",
+    "topics": [
+      "crm-sync-gaps"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0106#1",
+    "conversation_id": "tk_0106",
+    "source": "support_ticket",
+    "account_id": "acc_053",
+    "occurred_at": "2026-09-22T14:18:00.000Z",
+    "quote": "A prospect replied 'not interested' and still got two follow-ups.",
+    "summary": "A prospect's reply was not detected so the sequence kept sending follow-ups, angering the prospect publicly.",
+    "product_area": "sequences",
+    "topics": [
+      "replies-not-detected"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0107#1",
+    "conversation_id": "tk_0107",
+    "source": "support_ticket",
+    "account_id": "acc_037",
+    "occurred_at": "2026-09-22T16:53:00.000Z",
+    "quote": "The contacts page takes 15 seconds to load with 20k contacts. Every filter change is another 15 seconds.",
+    "summary": "The contacts page is very slow with large lists, on every load and filter change.",
+    "product_area": "prospect-database",
+    "topics": [
+      "slow-pages"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0108#1",
+    "conversation_id": "tk_0108",
+    "source": "support_ticket",
+    "account_id": "acc_023",
+    "occurred_at": "2026-09-24T09:11:00.000Z",
+    "quote": "Search filter for 'healthcare' returns pharma giants only. I need small clinics and dental groups.",
+    "summary": "Customer cannot find small healthcare companies and wants a sub-industry filter combined with company size.",
+    "product_area": "prospect-database",
+    "topics": [
+      "missing-contacts"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0109#1",
+    "conversation_id": "tk_0109",
+    "source": "support_ticket",
+    "account_id": "acc_042",
+    "occurred_at": "2026-09-24T12:02:00.000Z",
+    "quote": "Half the LinkedIn steps show 'skipped' with no reason.",
+    "summary": "Half of the customer's LinkedIn steps are skipped with no reason shown.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "linkedin-steps-skipped"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0110#1",
+    "conversation_id": "tk_0110",
+    "source": "support_ticket",
+    "account_id": "acc_040",
+    "occurred_at": "2026-09-24T13:44:00.000Z",
+    "quote": "Sync status says 'error 429' since yesterday. What does that mean and what do I do?",
+    "summary": "Customer gets a CRM sync error code that does not explain what it means or what to do.",
+    "product_area": "integrations",
+    "topics": [
+      "crm-sync-gaps"
+    ],
+    "sentiment": "negative",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0111#1",
+    "conversation_id": "tk_0111",
+    "source": "support_ticket",
+    "account_id": "acc_024",
+    "occurred_at": "2026-09-25T07:11:00.000Z",
+    "quote": "I exported 200 contacts from the database last week and 31 of them bounced.",
+    "summary": "Many exported contacts bounced because they left their company, putting the customer's domain at risk.",
+    "product_area": "prospect-database",
+    "topics": [
+      "bouncing-emails"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0112#1",
+    "conversation_id": "tk_0112",
+    "source": "support_ticket",
+    "account_id": "acc_023",
+    "occurred_at": "2026-09-25T08:24:00.000Z",
+    "quote": "Saved a sequence, got a spinner, then it said 'something went wrong'. Lost 20 minutes of edits.",
+    "summary": "Saving a sequence failed with a generic error and the customer lost their edits.",
+    "product_area": "sequences",
+    "topics": [
+      "slow-pages"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0113#1",
+    "conversation_id": "tk_0113",
+    "source": "support_ticket",
+    "account_id": "acc_042",
+    "occurred_at": "2026-09-25T12:50:00.000Z",
+    "quote": "Can the AI writer use the prospect's latest LinkedIn post? That would make it less generic.",
+    "summary": "Customer wants the AI writer to use the prospect's latest LinkedIn post to make drafts less generic.",
+    "product_area": "messaging",
+    "topics": [
+      "ai-drafts-generic"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1790349180_803924#1",
+    "conversation_id": "slack_1790349180_803924",
+    "source": "internal_discussion",
+    "account_id": "acc_009",
+    "occurred_at": "2026-09-25T15:13:00.803Z",
+    "quote": "Managers keep asking for a team dashboard: meetings booked per rep per week.",
+    "summary": "Managers want a team dashboard of meetings booked per rep per week instead of exporting to spreadsheets.",
+    "product_area": "sequences",
+    "topics": [
+      "unclear-results"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0021#1",
+    "conversation_id": "call_0021",
+    "source": "sales_call",
+    "account_id": "acc_031",
+    "occurred_at": "2026-09-28T14:07:00.000Z",
+    "quote": "For follow-ups it repeats the first email in different words, which prospects notice.",
+    "summary": "AI-written follow-ups just reword the first email, which prospects notice.",
+    "product_area": "messaging",
+    "topics": [
+      "ai-drafts-generic"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0021#2",
+    "conversation_id": "call_0021",
+    "source": "sales_call",
+    "account_id": "acc_031",
+    "occurred_at": "2026-09-28T14:07:00.000Z",
+    "quote": "Also it doesn't know our product. It writes about 'streamlining workflows' and we sell forklifts.",
+    "summary": "The AI writer writes generic copy that does not match the customer's product.",
+    "product_area": "messaging",
+    "topics": [
+      "ai-drafts-generic"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0021#3",
+    "conversation_id": "call_0021",
+    "source": "sales_call",
+    "account_id": "acc_031",
+    "occurred_at": "2026-09-28T14:07:00.000Z",
+    "quote": "That should be part of setup, not hidden.",
+    "summary": "Customer wants the AI writer's product description setting to be part of setup instead of hidden.",
+    "product_area": "messaging",
+    "topics": [
+      "slow-first-setup"
+    ],
+    "sentiment": "negative",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0022#1",
+    "conversation_id": "call_0022",
+    "source": "sales_call",
+    "account_id": "acc_003",
+    "occurred_at": "2026-09-28T15:50:00.000Z",
+    "quote": "Our current tool keeps sending follow-ups after people reply from their phone. Different email alias, so it isn't detected.",
+    "summary": "Prospect says their current tool keeps sending follow-ups when replies come from a different alias, which is why they are looking.",
+    "product_area": "sequences",
+    "topics": [
+      "replies-not-detected"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1790764380_313014#1",
+    "conversation_id": "slack_1790764380_313014",
+    "source": "internal_discussion",
+    "account_id": "acc_035",
+    "occurred_at": "2026-09-30T10:33:00.313Z",
+    "quote": "Customer sent a list of 50 contacts where 12 had left their company.",
+    "summary": "A customer found many contacts had left their company and asked for credits back and up-to-date data.",
+    "product_area": "prospect-database",
+    "topics": [
+      "bouncing-emails"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0023#1",
+    "conversation_id": "call_0023",
+    "source": "sales_call",
+    "account_id": "acc_022",
+    "occurred_at": "2026-09-30T15:22:00.000Z",
+    "quote": "The juniors love it. They used to stare at a blank page. Now they edit a draft and send.",
+    "summary": "Junior reps love the AI writer because it gives them a draft to start from.",
+    "product_area": "messaging",
+    "topics": [
+      "ai-drafts-generic"
+    ],
+    "sentiment": "positive",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0023#2",
+    "conversation_id": "call_0023",
+    "source": "sales_call",
+    "account_id": "acc_022",
+    "occurred_at": "2026-09-30T15:22:00.000Z",
+    "quote": "My only ask: let me save our own examples so it learns our style.",
+    "summary": "Customer wants to save their own examples so the AI writer learns their style.",
+    "product_area": "messaging",
+    "topics": [
+      "ai-drafts-generic"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0117#1",
+    "conversation_id": "tk_0117",
+    "source": "support_ticket",
+    "account_id": "acc_042",
+    "occurred_at": "2026-09-30T15:44:00.000Z",
+    "quote": "I opened a ticket 4 days ago and got no answer. For a paid tool that's not ok.",
+    "summary": "Customer waited four days for a support answer.",
+    "product_area": "billing-account",
+    "topics": [
+      "support-experience"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0118#1",
+    "conversation_id": "tk_0118",
+    "source": "support_ticket",
+    "account_id": "acc_045",
+    "occurred_at": "2026-10-01T08:50:00.000Z",
+    "quote": "I have 6 sequences running and no idea which one actually books meetings.",
+    "summary": "Customer cannot see which sequence books meetings because stats show only opens and replies.",
+    "product_area": "sequences",
+    "topics": [
+      "unclear-results"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1790853660_416783#1",
+    "conversation_id": "slack_1790853660_416783",
+    "source": "internal_discussion",
+    "account_id": "acc_064",
+    "occurred_at": "2026-10-01T11:21:00.416Z",
+    "quote": "la moitié de nos mails arrivent en spam, on hésite à continuer",
+    "summary": "A French customer says half their emails land in spam and they are hesitating to continue.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "emails-in-spam"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": true
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0119#1",
+    "conversation_id": "tk_0119",
+    "source": "support_ticket",
+    "account_id": "acc_031",
+    "occurred_at": "2026-10-01T12:14:00.000Z",
+    "quote": "Can I downgrade mid-year on an annual plan?",
+    "summary": "Customer asks whether they can downgrade their annual plan mid-year.",
+    "product_area": "billing-account",
+    "topics": [
+      "hard-to-cancel"
+    ],
+    "sentiment": "neutral",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": true
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0120#1",
+    "conversation_id": "tk_0120",
+    "source": "support_ticket",
+    "account_id": "acc_062",
+    "occurred_at": "2026-10-01T15:05:00.000Z",
+    "quote": "Beaucoup de contacts ont changé d'entreprise et la base ne le sait pas.",
+    "summary": "Many contacts have changed company but the database is not updated.",
+    "product_area": "prospect-database",
+    "topics": [
+      "bouncing-emails"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0121#1",
+    "conversation_id": "tk_0121",
+    "source": "support_ticket",
+    "account_id": "acc_020",
+    "occurred_at": "2026-10-02T09:07:00.000Z",
+    "quote": "I want my team lead to see all reps' sequences without being admin. Is there a manager role?",
+    "summary": "Customer wants a manager role that can see all reps' sequences without admin rights.",
+    "product_area": "billing-account",
+    "topics": [
+      "team-sharing"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0122#1",
+    "conversation_id": "tk_0122",
+    "source": "support_ticket",
+    "account_id": "acc_046",
+    "occurred_at": "2026-10-02T11:08:00.000Z",
+    "quote": "We're a two person team. Do you have a startup discount?",
+    "summary": "A two-person team asks for a startup discount.",
+    "product_area": "billing-account",
+    "topics": [
+      "price-small-teams"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0123#1",
+    "conversation_id": "tk_0123",
+    "source": "support_ticket",
+    "account_id": "acc_011",
+    "occurred_at": "2026-10-03T16:52:00.000Z",
+    "quote": "When a prospect replies, can you create a deal in the CRM automatically? Right now my reps do it by hand and forget half.",
+    "summary": "Customer wants replies to create CRM deals automatically because reps create them by hand and forget.",
+    "product_area": "integrations",
+    "topics": [
+      "crm-sync-gaps"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0124#1",
+    "conversation_id": "tk_0124",
+    "source": "support_ticket",
+    "account_id": "acc_023",
+    "occurred_at": "2026-10-04T12:30:00.000Z",
+    "quote": "Search keeps spinning when I add more than 3 filters. After a minute it just shows nothing.",
+    "summary": "Search hangs and returns nothing when more than three filters are used.",
+    "product_area": "prospect-database",
+    "topics": [
+      "slow-pages"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0125#1",
+    "conversation_id": "tk_0125",
+    "source": "support_ticket",
+    "account_id": "acc_012",
+    "occurred_at": "2026-10-04T16:47:00.000Z",
+    "quote": "Our invoice is missing our VAT number so our accountant can't book it.",
+    "summary": "The customer's invoice lacked their VAT number so their accountant could not book it.",
+    "product_area": "billing-account",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "negative",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1791186780_955324#1",
+    "conversation_id": "slack_1791186780_955324",
+    "source": "internal_discussion",
+    "account_id": "acc_001",
+    "occurred_at": "2026-10-05T07:53:00.955Z",
+    "quote": "Customer call: 'we're paying for a tool that sends our emails to spam'. Renewal in 3 weeks, at risk.",
+    "summary": "A customer says their emails go to spam and their renewal is at risk.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "emails-in-spam"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": true
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1791195420_951854#1",
+    "conversation_id": "slack_1791195420_951854",
+    "source": "internal_discussion",
+    "account_id": "acc_022",
+    "occurred_at": "2026-10-05T10:17:00.951Z",
+    "quote": "closed a 6 seat deal, the AI writer demo did it. CEO said 'my team will actually send follow-ups now'",
+    "summary": "The AI writer demo won a deal because the prospect's CEO saw it would get the team sending follow-ups.",
+    "product_area": "messaging",
+    "topics": [
+      "ai-drafts-generic"
+    ],
+    "sentiment": "positive",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0126#1",
+    "conversation_id": "tk_0126",
+    "source": "support_ticket",
+    "account_id": "acc_065",
+    "occurred_at": "2026-10-05T10:59:00.000Z",
+    "quote": "j'ai reçu une facture alors que j'avais annulé en août.",
+    "summary": "Customer was invoiced after cancelling in August because the cancellation was not confirmed.",
+    "product_area": "billing-account",
+    "topics": [
+      "unexpected-invoice",
+      "hard-to-cancel"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": true
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0127#1",
+    "conversation_id": "tk_0127",
+    "source": "support_ticket",
+    "account_id": "acc_033",
+    "occurred_at": "2026-10-05T15:12:00.000Z",
+    "quote": "Is there a calendar integration so meetings booked from emails are counted?",
+    "summary": "Customer wants a calendar integration so meetings booked from emails are counted automatically.",
+    "product_area": "integrations",
+    "topics": [
+      "unclear-results"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0128#1",
+    "conversation_id": "tk_0128",
+    "source": "support_ticket",
+    "account_id": "acc_045",
+    "occurred_at": "2026-10-07T12:33:00.000Z",
+    "quote": "We're on Growth and can't justify Scale just for that.",
+    "summary": "Customer wants mailbox rotation but finds upgrading to the Scale plan too expensive for that one feature.",
+    "product_area": "billing-account",
+    "topics": [
+      "price-small-teams"
+    ],
+    "sentiment": "negative",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1791456960_692017#1",
+    "conversation_id": "slack_1791456960_692017",
+    "source": "internal_discussion",
+    "account_id": "acc_026",
+    "occurred_at": "2026-10-08T10:56:00.692Z",
+    "quote": "Customer posted a review saying our cancel flow is a 'dark pattern'. They needed 3 emails to cancel.",
+    "summary": "A customer publicly called the cancel flow a dark pattern after needing three emails to cancel.",
+    "product_area": "billing-account",
+    "topics": [
+      "hard-to-cancel"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": true
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1791550020_556434#1",
+    "conversation_id": "slack_1791550020_556434",
+    "source": "internal_discussion",
+    "account_id": "acc_006",
+    "occurred_at": "2026-10-09T12:47:00.556Z",
+    "quote": "Mid-market prospect's legal team wants proof that unsubscribes are honored within 24h. We don't have a report for that.",
+    "summary": "A prospect's legal team needs a report proving unsubscribes are honored within 24 hours, which the product lacks.",
+    "product_area": "sequences",
+    "topics": [
+      "opt-out-handling"
+    ],
+    "sentiment": "neutral",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0129#1",
+    "conversation_id": "tk_0129",
+    "source": "support_ticket",
+    "account_id": "acc_011",
+    "occurred_at": "2026-10-10T12:15:00.000Z",
+    "quote": "My LinkedIn is restricted for a week. That's my main channel.",
+    "summary": "Customer's LinkedIn account was restricted for a week, blocking their main outreach channel.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "linkedin-restricted"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0130#1",
+    "conversation_id": "tk_0130",
+    "source": "support_ticket",
+    "account_id": "acc_008",
+    "occurred_at": "2026-10-10T14:08:00.000Z",
+    "quote": "Can I pause LinkedIn steps for all sequences at once? LinkedIn warned me again.",
+    "summary": "After repeated LinkedIn warnings, customer wants a global pause for LinkedIn steps across all sequences.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "linkedin-restricted"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0131#1",
+    "conversation_id": "tk_0131",
+    "source": "support_ticket",
+    "account_id": "acc_085",
+    "occurred_at": "2026-10-13T08:53:00.000Z",
+    "quote": "Unsere Mails landen bei fast allen Empfängern im Spam. Gibt es eine Möglichkeit, das Postfach aufzuwärmen?",
+    "summary": "Customer's emails land in spam for almost all recipients and they ask for a mailbox warm-up feature.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "emails-in-spam"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0132#1",
+    "conversation_id": "tk_0132",
+    "source": "support_ticket",
+    "account_id": "acc_019",
+    "occurred_at": "2026-10-13T11:31:00.000Z",
+    "quote": "I don't understand the difference between a delay and a wait condition. I set up a sequence and step 2 went out the same minute as step 1.",
+    "summary": "Customer was confused by delays versus wait conditions, causing step 2 to send immediately after step 1.",
+    "product_area": "sequences",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1791908760_639831#1",
+    "conversation_id": "slack_1791908760_639831",
+    "source": "internal_discussion",
+    "account_id": "acc_034",
+    "occurred_at": "2026-10-13T16:26:00.639Z",
+    "quote": "Warm-up request again, from 2 prospects today. Both chose a competitor that has it built in.",
+    "summary": "Prospects keep asking for built-in mailbox warm-up and are choosing competitors that offer it.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "emails-in-spam"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1791995220_257809#1",
+    "conversation_id": "slack_1791995220_257809",
+    "source": "internal_discussion",
+    "account_id": "acc_015",
+    "occurred_at": "2026-10-14T16:27:00.257Z",
+    "quote": "Demo froze twice in front of a prospect today. Sequence page with 3000 contacts.",
+    "summary": "The sequence page froze twice during a demo when loading 3000 contacts.",
+    "product_area": "sequences",
+    "topics": [
+      "slow-pages"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0134#1",
+    "conversation_id": "tk_0134",
+    "source": "support_ticket",
+    "account_id": "acc_043",
+    "occurred_at": "2026-10-15T11:32:00.000Z",
+    "quote": "What are SPF and DKIM and why does your health check say mine are missing? I'm a sales rep, not an IT person.",
+    "summary": "Non-technical customer does not understand the SPF and DKIM setup flagged by the health check.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "slow-first-setup"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0135#1",
+    "conversation_id": "tk_0135",
+    "source": "support_ticket",
+    "account_id": "acc_011",
+    "occurred_at": "2026-10-16T14:04:00.000Z",
+    "quote": "Please add a filter for 'recently hired' or 'new in role'.",
+    "summary": "Customer asks for a search filter for recently hired or new-in-role contacts.",
+    "product_area": "prospect-database",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0136#1",
+    "conversation_id": "tk_0136",
+    "source": "support_ticket",
+    "account_id": "acc_033",
+    "occurred_at": "2026-10-17T07:13:00.000Z",
+    "quote": "Same contact appears in my list twice, once with a Gmail address and once with work email.",
+    "summary": "The same contact appears twice in a list, once with a personal and once with a work email.",
+    "product_area": "prospect-database",
+    "topics": [
+      "duplicate-contacts"
+    ],
+    "sentiment": "negative",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0137#1",
+    "conversation_id": "tk_0137",
+    "source": "support_ticket",
+    "account_id": "acc_038",
+    "occurred_at": "2026-10-19T11:39:00.000Z",
+    "quote": "Can I add a personalized video to an email step?",
+    "summary": "Customer wants to add personalized videos to email steps.",
+    "product_area": "messaging",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0138#1",
+    "conversation_id": "tk_0138",
+    "source": "support_ticket",
+    "account_id": "acc_015",
+    "occurred_at": "2026-10-20T12:18:00.000Z",
+    "quote": "What counts as a 'reply' in your stats? My numbers don't match my inbox.",
+    "summary": "Customer's reply stats do not match their inbox and they don't know what counts as a reply.",
+    "product_area": "sequences",
+    "topics": [
+      "unclear-results"
+    ],
+    "sentiment": "negative",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0139#1",
+    "conversation_id": "tk_0139",
+    "source": "support_ticket",
+    "account_id": "acc_010",
+    "occurred_at": "2026-10-21T12:10:00.000Z",
+    "quote": "Price went up 20% at renewal and nobody told us beforehand.",
+    "summary": "Customer was charged 20% more at renewal without prior notice.",
+    "product_area": "billing-account",
+    "topics": [
+      "unexpected-invoice"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0140#1",
+    "conversation_id": "tk_0140",
+    "source": "support_ticket",
+    "account_id": "acc_014",
+    "occurred_at": "2026-10-22T09:02:00.000Z",
+    "quote": "The browser extension logged me out of LinkedIn twice today.",
+    "summary": "The browser extension repeatedly logs the customer out of LinkedIn.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0141#1",
+    "conversation_id": "tk_0141",
+    "source": "support_ticket",
+    "account_id": "acc_049",
+    "occurred_at": "2026-10-22T09:35:00.000Z",
+    "quote": "The AI wrote that the prospect 'recently raised a Series B'. They didn't.",
+    "summary": "The AI writer invented a false fact about the prospect that could damage the customer's reputation.",
+    "product_area": "messaging",
+    "topics": [
+      "ai-drafts-generic"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0024#1",
+    "conversation_id": "call_0024",
+    "source": "sales_call",
+    "account_id": "acc_006",
+    "occurred_at": "2026-10-22T10:32:00.000Z",
+    "quote": "Deliverability is our number one problem now.",
+    "summary": "Customer says email deliverability is their biggest problem.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "emails-in-spam"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0024#2",
+    "conversation_id": "call_0024",
+    "source": "sales_call",
+    "account_id": "acc_006",
+    "occurred_at": "2026-10-22T10:32:00.000Z",
+    "quote": "We'd pay extra for a proper inbox placement report per mailbox, every week.",
+    "summary": "Customer would pay extra for a weekly inbox placement report per mailbox.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "emails-in-spam"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1792668720_078954#1",
+    "conversation_id": "slack_1792668720_078954",
+    "source": "internal_discussion",
+    "account_id": "acc_015",
+    "occurred_at": "2026-10-22T11:32:00.078Z",
+    "quote": "AI writer should detect the prospect's language. German customers keep getting English drafts and switching manually.",
+    "summary": "Customers want the AI writer to detect the prospect's language instead of producing English drafts they must switch manually.",
+    "product_area": "messaging",
+    "topics": [
+      "ai-drafts-generic"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0142#1",
+    "conversation_id": "tk_0142",
+    "source": "support_ticket",
+    "account_id": "acc_010",
+    "occurred_at": "2026-10-23T15:23:00.000Z",
+    "quote": "our reply rate dropped since we use it. Everything sounds like a robot. Thinking about cancelling.",
+    "summary": "AI writer drafts sound robotic and lowered reply rates, so the customer is considering cancelling.",
+    "product_area": "messaging",
+    "topics": [
+      "ai-drafts-generic"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": true
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0144#1",
+    "conversation_id": "tk_0144",
+    "source": "support_ticket",
+    "account_id": "acc_007",
+    "occurred_at": "2026-10-25T07:19:00.000Z",
+    "quote": "Would be great if the sequence paused on out-of-office and restarted on the return date in the message.",
+    "summary": "Customer wants sequences to pause on out-of-office replies and resume on the stated return date.",
+    "product_area": "sequences",
+    "topics": [
+      "replies-not-detected"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0145#1",
+    "conversation_id": "tk_0145",
+    "source": "support_ticket",
+    "account_id": "acc_074",
+    "occurred_at": "2026-10-25T14:18:00.000Z",
+    "quote": "Ik krijg een factuur voor een gebruiker die al weg is.",
+    "summary": "Customer was invoiced for a user who has already left.",
+    "product_area": "billing-account",
+    "topics": [
+      "unexpected-invoice"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1793013060_385912#1",
+    "conversation_id": "slack_1793013060_385912",
+    "source": "internal_discussion",
+    "account_id": "acc_051",
+    "occurred_at": "2026-10-26T11:11:00.385Z",
+    "quote": "Ops lead at a customer: 'every Monday I clean up what your sync broke over the weekend'. Mostly duplicates and wrong owners.",
+    "summary": "A customer's ops lead spends every Monday fixing duplicates and wrong owners created by the CRM sync.",
+    "product_area": "integrations",
+    "topics": [
+      "crm-sync-gaps",
+      "duplicate-contacts"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0146#1",
+    "conversation_id": "tk_0146",
+    "source": "support_ticket",
+    "account_id": "acc_031",
+    "occurred_at": "2026-10-27T08:01:00.000Z",
+    "quote": "AI drafts are way too formal for our market.",
+    "summary": "AI drafts are too formal for the customer's market and the casual setting overshoots with emojis.",
+    "product_area": "messaging",
+    "topics": [
+      "ai-drafts-generic"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0147#1",
+    "conversation_id": "tk_0147",
+    "source": "support_ticket",
+    "account_id": "acc_008",
+    "occurred_at": "2026-10-27T10:12:00.000Z",
+    "quote": "Deliverability has been bad for two months. We're not renewing unless it's fixed.",
+    "summary": "Customer has had poor deliverability for two months and will not renew unless it is fixed.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "emails-in-spam"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": true
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0148#1",
+    "conversation_id": "tk_0148",
+    "source": "support_ticket",
+    "account_id": "acc_002",
+    "occurred_at": "2026-10-27T16:32:00.000Z",
+    "quote": "Our emails have been in spam for six weeks. We pay for a sending tool that doesn't deliver. I want to cancel at the end of the month.",
+    "summary": "Customer's emails have landed in spam for six weeks and they want to cancel.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "emails-in-spam"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": true
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0149#1",
+    "conversation_id": "tk_0149",
+    "source": "support_ticket",
+    "account_id": "acc_023",
+    "occurred_at": "2026-10-28T12:09:00.000Z",
+    "quote": "Since last week almost all my emails land in spam at Gmail addresses.",
+    "summary": "Since last week almost all of the customer's emails to Gmail addresses land in spam.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "emails-in-spam"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0150#1",
+    "conversation_id": "tk_0150",
+    "source": "support_ticket",
+    "account_id": "acc_044",
+    "occurred_at": "2026-10-28T12:50:00.000Z",
+    "quote": "We went from 30% replies to almost nothing in 3 weeks. Spam?",
+    "summary": "Customer's reply rate collapsed from 30% to almost nothing in three weeks, likely due to spam placement.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "emails-in-spam"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0025#1",
+    "conversation_id": "call_0025",
+    "source": "sales_call",
+    "account_id": "acc_002",
+    "occurred_at": "2026-10-29T07:24:00.000Z",
+    "quote": "We left because our mailboxes dropped every week.",
+    "summary": "Former customer left because their mailboxes disconnected every week.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "mailbox-disconnects"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": true
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0025#2",
+    "conversation_id": "call_0025",
+    "source": "sales_call",
+    "account_id": "acc_002",
+    "occurred_at": "2026-10-29T07:24:00.000Z",
+    "quote": "And if the price for small teams changed, we'd look again.",
+    "summary": "Former customer would consider returning if pricing for small teams were lower.",
+    "product_area": "billing-account",
+    "topics": [
+      "price-small-teams"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": true
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0151#1",
+    "conversation_id": "tk_0151",
+    "source": "support_ticket",
+    "account_id": "acc_022",
+    "occurred_at": "2026-10-30T10:19:00.000Z",
+    "quote": "if an email bounces do i get the credit back?? I paid for data that doesnt work",
+    "summary": "Customer wants credits automatically refunded for bounced emails they paid for.",
+    "product_area": "billing-account",
+    "topics": [
+      "credits-run-out",
+      "bouncing-emails"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0152#1",
+    "conversation_id": "tk_0152",
+    "source": "support_ticket",
+    "account_id": "acc_030",
+    "occurred_at": "2026-10-31T12:05:00.000Z",
+    "quote": "Our IT requires single sign-on for all tools. Do you support it?",
+    "summary": "Customer asks whether single sign-on is supported because their IT requires it.",
+    "product_area": "billing-account",
+    "topics": [
+      "team-sharing"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0153#1",
+    "conversation_id": "tk_0153",
+    "source": "support_ticket",
+    "account_id": "acc_059",
+    "occurred_at": "2026-11-01T14:37:00.000Z",
+    "quote": "la recherche ne trouve presque aucun contact dans les PME en Belgique francophone. C'est notre marché principal.",
+    "summary": "Search finds almost no SME contacts in French-speaking Belgium, the customer's main market.",
+    "product_area": "prospect-database",
+    "topics": [
+      "missing-contacts"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1793629920_163435#1",
+    "conversation_id": "slack_1793629920_163435",
+    "source": "internal_discussion",
+    "account_id": "acc_078",
+    "occurred_at": "2026-11-02T14:32:00.163Z",
+    "quote": "Die LinkedIn-Schritte werden ständig übersprungen, das macht die ganze Sequenz kaputt.",
+    "summary": "A customer reports LinkedIn steps are constantly skipped, breaking their whole sequence.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "linkedin-steps-skipped"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0154#1",
+    "conversation_id": "tk_0154",
+    "source": "support_ticket",
+    "account_id": "acc_001",
+    "occurred_at": "2026-11-02T15:29:00.000Z",
+    "quote": "Every sync creates new contacts in our CRM instead of updating existing ones. We now have 1200 duplicates to clean.",
+    "summary": "The CRM sync creates new contacts instead of updating existing ones, leaving 1200 duplicates to clean.",
+    "product_area": "integrations",
+    "topics": [
+      "crm-sync-gaps",
+      "duplicate-contacts"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1793695140_498682#1",
+    "conversation_id": "slack_1793695140_498682",
+    "source": "internal_discussion",
+    "account_id": "acc_010",
+    "occurred_at": "2026-11-03T08:39:00.498Z",
+    "quote": "Angry customer: annual renewal charged, they swear they cancelled. Cancel flow didn't send a confirmation email.",
+    "summary": "A customer who believed they cancelled was charged an annual renewal because the cancel flow sent no confirmation.",
+    "product_area": "billing-account",
+    "topics": [
+      "unexpected-invoice",
+      "hard-to-cancel"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": true
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0026#1",
+    "conversation_id": "call_0026",
+    "source": "sales_call",
+    "account_id": "acc_041",
+    "occurred_at": "2026-11-03T10:15:00.000Z",
+    "quote": "Main problem: two reps contacting the same account. It looks unprofessional.",
+    "summary": "Customer's reps end up contacting the same account, which looks unprofessional.",
+    "product_area": "sequences",
+    "topics": [
+      "duplicate-contacts"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0026#2",
+    "conversation_id": "call_0026",
+    "source": "sales_call",
+    "account_id": "acc_041",
+    "occurred_at": "2026-11-03T10:15:00.000Z",
+    "quote": "And we need territory rules. Belgium for this rep, Netherlands for that one.",
+    "summary": "Customer needs territory rules to assign regions to specific reps.",
+    "product_area": "billing-account",
+    "topics": [
+      "team-sharing"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0027#1",
+    "conversation_id": "call_0027",
+    "source": "sales_call",
+    "account_id": "acc_001",
+    "occurred_at": "2026-11-03T14:19:00.000Z",
+    "quote": "Since October, Outlook recipients basically never see our emails.",
+    "summary": "Since October emails rarely reach Outlook recipients and the customer may cut its budget next year if it continues.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "emails-in-spam"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": true
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0155#1",
+    "conversation_id": "tk_0155",
+    "source": "support_ticket",
+    "account_id": "acc_081",
+    "occurred_at": "2026-11-04T08:22:00.000Z",
+    "quote": "Ich habe gekündigt, aber keine Bestätigung bekommen.",
+    "summary": "Customer cancelled but received no cancellation confirmation.",
+    "product_area": "billing-account",
+    "topics": [
+      "hard-to-cancel"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": true
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1793798760_255093#1",
+    "conversation_id": "slack_1793798760_255093",
+    "source": "internal_discussion",
+    "account_id": "acc_041",
+    "occurred_at": "2026-11-04T13:26:00.255Z",
+    "quote": "Trial users who don't connect a mailbox on day one almost never convert. Most get stuck at the admin approval screen.",
+    "summary": "Trial users get stuck at the admin approval screen when connecting a mailbox and rarely convert.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "slow-first-setup"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0156#1",
+    "conversation_id": "tk_0156",
+    "source": "support_ticket",
+    "account_id": "acc_010",
+    "occurred_at": "2026-11-05T10:52:00.000Z",
+    "quote": "The new conditional step (if opened, then LinkedIn) is exactly what we needed.",
+    "summary": "Customer praises the new conditional step and says it raised their reply rate.",
+    "product_area": "sequences",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "positive",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1793880060_319349#1",
+    "conversation_id": "slack_1793880060_319349",
+    "source": "internal_discussion",
+    "account_id": "acc_010",
+    "occurred_at": "2026-11-05T12:01:00.319Z",
+    "quote": "customer wants to send physical gifts as a sequence step",
+    "summary": "A customer asked for physical gifts as a sequence step.",
+    "product_area": "sequences",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1793881560_145228#1",
+    "conversation_id": "slack_1793881560_145228",
+    "source": "internal_discussion",
+    "account_id": "acc_024",
+    "occurred_at": "2026-11-05T12:26:00.145Z",
+    "quote": "Customer frustrated that LinkedIn steps need the browser open.",
+    "summary": "Customer is frustrated that LinkedIn steps only run while their browser stays open.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0157#1",
+    "conversation_id": "tk_0157",
+    "source": "support_ticket",
+    "account_id": "acc_017",
+    "occurred_at": "2026-11-05T12:32:00.000Z",
+    "quote": "Should be on by default imo.",
+    "summary": "Customer wants prospect-timezone sending on by default after emails reached US prospects at 3am.",
+    "product_area": "sequences",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0158#1",
+    "conversation_id": "tk_0158",
+    "source": "support_ticket",
+    "account_id": "acc_020",
+    "occurred_at": "2026-11-06T07:32:00.000Z",
+    "quote": "FYI the disconnects stopped since your update. First full month without reconnecting.",
+    "summary": "Customer reports mailbox disconnects stopped after the update.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "mailbox-disconnects"
+    ],
+    "sentiment": "positive",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0159#1",
+    "conversation_id": "tk_0159",
+    "source": "support_ticket",
+    "account_id": "acc_016",
+    "occurred_at": "2026-11-06T11:06:00.000Z",
+    "quote": "you went above and beyond to fix our CRM mapping. Best support of any tool we use.",
+    "summary": "Customer praises support for fixing their CRM mapping.",
+    "product_area": "integrations",
+    "topics": [
+      "support-experience"
+    ],
+    "sentiment": "positive",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0160#1",
+    "conversation_id": "tk_0160",
+    "source": "support_ticket",
+    "account_id": "acc_019",
+    "occurred_at": "2026-11-09T08:04:00.000Z",
+    "quote": "Lots of job titles are outdated.",
+    "summary": "Customer finds many job titles in the database out of date, leading to embarrassing emails.",
+    "product_area": "prospect-database",
+    "topics": [
+      "bouncing-emails"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0161#1",
+    "conversation_id": "tk_0161",
+    "source": "support_ticket",
+    "account_id": "acc_076",
+    "occurred_at": "2026-11-09T09:33:00.000Z",
+    "quote": "Mijn credits waren na een week al op. Hoe kan dat?",
+    "summary": "Customer's credits ran out after one week and they don't understand why.",
+    "product_area": "billing-account",
+    "topics": [
+      "credits-run-out"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0162#1",
+    "conversation_id": "tk_0162",
+    "source": "support_ticket",
+    "account_id": "acc_034",
+    "occurred_at": "2026-11-10T07:47:00.000Z",
+    "quote": "Love the 'shorten' button in the AI writer.",
+    "summary": "Customer praises the AI writer's shorten button as a time saver.",
+    "product_area": "messaging",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "positive",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1794302520_942718#1",
+    "conversation_id": "slack_1794302520_942718",
+    "source": "internal_discussion",
+    "account_id": "acc_003",
+    "occurred_at": "2026-11-10T09:22:00.942Z",
+    "quote": "LinkedIn voice notes as a step. Two customers asked this week",
+    "summary": "Customers ask for LinkedIn voice notes as a sequence step.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0163#1",
+    "conversation_id": "tk_0163",
+    "source": "support_ticket",
+    "account_id": "acc_037",
+    "occurred_at": "2026-11-10T15:27:00.000Z",
+    "quote": "I hit the AI writing limit on day 10 of the month.",
+    "summary": "Customer finds the 300 monthly AI drafts limit runs out far too quickly.",
+    "product_area": "billing-account",
+    "topics": [
+      "credits-run-out"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1794391080_916895#1",
+    "conversation_id": "slack_1794391080_916895",
+    "source": "internal_discussion",
+    "account_id": "acc_001",
+    "occurred_at": "2026-11-11T09:58:00.916Z",
+    "quote": "Seeing a wave of spam complaints since the Gmail sender rules changed. 9 tickets this week, all small teams sending from their main domain.",
+    "summary": "Many small-team customers report emails landing in spam since Gmail's sender rules changed.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "emails-in-spam"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0028#1",
+    "conversation_id": "call_0028",
+    "source": "sales_call",
+    "account_id": "acc_058",
+    "occurred_at": "2026-11-12T08:05:00.000Z",
+    "quote": "Un concurrent, mais nos boîtes mail se déconnectent tout le temps. On perd des journées d'envoi.",
+    "summary": "Prospect says mailboxes keep disconnecting with their current tool, costing them sending days.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "mailbox-disconnects"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0028#2",
+    "conversation_id": "call_0028",
+    "source": "sales_call",
+    "account_id": "acc_058",
+    "occurred_at": "2026-11-12T08:05:00.000Z",
+    "quote": "Et la base de données, elle couvre bien la France ? Les PME surtout.",
+    "summary": "Prospect asks whether the database covers French SMEs well.",
+    "product_area": "prospect-database",
+    "topics": [
+      "missing-contacts"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0164#1",
+    "conversation_id": "tk_0164",
+    "source": "support_ticket",
+    "account_id": "acc_024",
+    "occurred_at": "2026-11-13T07:55:00.000Z",
+    "quote": "The AI writer gives me the same opener every time: 'I noticed your company is growing'.",
+    "summary": "Customer says the AI writer produces the same generic opener every time.",
+    "product_area": "messaging",
+    "topics": [
+      "ai-drafts-generic"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0166#1",
+    "conversation_id": "tk_0166",
+    "source": "support_ticket",
+    "account_id": "acc_021",
+    "occurred_at": "2026-11-13T12:04:00.000Z",
+    "quote": "Someone told me the open-tracking pixel hurts deliverability. Can I turn it off per sequence?",
+    "summary": "Customer asks whether open tracking can be turned off per sequence to protect deliverability.",
+    "product_area": "sequences",
+    "topics": [
+      "emails-in-spam"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0168#1",
+    "conversation_id": "tk_0168",
+    "source": "support_ticket",
+    "account_id": "acc_040",
+    "occurred_at": "2026-11-14T12:51:00.000Z",
+    "quote": "I edited a template and all my sequences using it changed too. I didn't want that. Is there an undo?",
+    "summary": "Customer did not expect template edits to change every linked sequence and wants an undo.",
+    "product_area": "messaging",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1794835560_035201#1",
+    "conversation_id": "slack_1794835560_035201",
+    "source": "internal_discussion",
+    "account_id": "acc_034",
+    "occurred_at": "2026-11-16T13:26:00.035Z",
+    "quote": "Customer contacted the same CFO twice from two reps. CFO replied to both: 'please get your act together'. Customer wants dedup across users.",
+    "summary": "A customer's two reps contacted the same prospect and the customer wants deduplication across users.",
+    "product_area": "sequences",
+    "topics": [
+      "duplicate-contacts"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0169#1",
+    "conversation_id": "tk_0169",
+    "source": "support_ticket",
+    "account_id": "acc_078",
+    "occurred_at": "2026-11-16T13:38:00.000Z",
+    "quote": "Gibt es eine Integration mit unserem Ticketsystem? Wir wollen Antworten automatisch weiterleiten.",
+    "summary": "Customer asks for an integration with their ticketing system to forward replies automatically.",
+    "product_area": "integrations",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0170#1",
+    "conversation_id": "tk_0170",
+    "source": "support_ticket",
+    "account_id": "acc_022",
+    "occurred_at": "2026-11-16T14:53:00.000Z",
+    "quote": "LinkedIn gave me a warning for 'automated activity'. I only send 20 invites a day through your tool. Is my account at risk?",
+    "summary": "Customer got a LinkedIn automation warning at 20 invites a day and worries about their account.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "linkedin-restricted"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0171#1",
+    "conversation_id": "tk_0171",
+    "source": "support_ticket",
+    "account_id": "acc_035",
+    "occurred_at": "2026-11-17T12:13:00.000Z",
+    "quote": "The chatbot keeps sending me help articles. I want a human.",
+    "summary": "Customer is frustrated that the support chatbot sends articles instead of a human.",
+    "product_area": "billing-account",
+    "topics": [
+      "support-experience"
+    ],
+    "sentiment": "negative",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0172#1",
+    "conversation_id": "tk_0172",
+    "source": "support_ticket",
+    "account_id": "acc_034",
+    "occurred_at": "2026-11-19T13:10:00.000Z",
+    "quote": "Unused credits disappear at the end of the month? I paid for them.",
+    "summary": "Customer is unhappy that paid monthly credits expire unused at month end.",
+    "product_area": "billing-account",
+    "topics": [
+      "credits-run-out"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0029#1",
+    "conversation_id": "call_0029",
+    "source": "sales_call",
+    "account_id": "acc_090",
+    "occurred_at": "2026-11-19T14:46:00.000Z",
+    "quote": "varias personas recibieron un seguimiento después de responder. Nos da mala imagen.",
+    "summary": "Customer says several prospects got a follow-up after already replying.",
+    "product_area": "sequences",
+    "topics": [
+      "replies-not-detected"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0173#1",
+    "conversation_id": "tk_0173",
+    "source": "support_ticket",
+    "account_id": "acc_067",
+    "occurred_at": "2026-11-19T16:10:00.000Z",
+    "quote": "De AI-tekst klinkt als een vertaling uit het Engels.",
+    "summary": "Customer says Dutch AI-written text sounds like a translation from English.",
+    "product_area": "messaging",
+    "topics": [
+      "ai-drafts-generic"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0174#1",
+    "conversation_id": "tk_0174",
+    "source": "support_ticket",
+    "account_id": "acc_049",
+    "occurred_at": "2026-11-21T07:51:00.000Z",
+    "quote": "Honestly the AI writer saves me an hour a day.",
+    "summary": "Customer praises the AI writer for saving an hour a day with little editing.",
+    "product_area": "messaging",
+    "topics": [
+      "ai-drafts-generic"
+    ],
+    "sentiment": "positive",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0175#1",
+    "conversation_id": "tk_0175",
+    "source": "support_ticket",
+    "account_id": "acc_040",
+    "occurred_at": "2026-11-21T11:40:00.000Z",
+    "quote": "Out of credits mid-campaign again. Can I get a warning at 20% left?",
+    "summary": "Customer keeps running out of credits mid-campaign and wants a low-credit warning.",
+    "product_area": "billing-account",
+    "topics": [
+      "credits-run-out"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0176#1",
+    "conversation_id": "tk_0176",
+    "source": "support_ticket",
+    "account_id": "acc_020",
+    "occurred_at": "2026-11-21T12:52:00.000Z",
+    "quote": "Why can I only export 500 contacts at a time?",
+    "summary": "Customer finds the 500-contact export limit forces repeated exports for larger campaigns.",
+    "product_area": "prospect-database",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0177#1",
+    "conversation_id": "tk_0177",
+    "source": "support_ticket",
+    "account_id": "acc_010",
+    "occurred_at": "2026-11-21T13:57:00.000Z",
+    "quote": "Someone asked to be removed, I removed them, and they got an email from my colleague's sequence the next day.",
+    "summary": "Customer's opt-out was not applied account-wide, so a removed person was emailed by a colleague's sequence.",
+    "product_area": "sequences",
+    "topics": [
+      "opt-out-handling"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0178#1",
+    "conversation_id": "tk_0178",
+    "source": "support_ticket",
+    "account_id": "acc_032",
+    "occurred_at": "2026-11-22T16:11:00.000Z",
+    "quote": "Can you show the spam rate per mailbox?",
+    "summary": "Customer wants spam rate shown per mailbox to find the problem mailbox.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "emails-in-spam"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0179#1",
+    "conversation_id": "tk_0179",
+    "source": "support_ticket",
+    "account_id": "acc_066",
+    "occurred_at": "2026-11-25T08:15:00.000Z",
+    "quote": "Les accents dans les prénoms s'affichent mal dans les mails : 'Ã©' au lieu de 'é'.",
+    "summary": "Customer says accented first names appear garbled in sent emails.",
+    "product_area": "messaging",
+    "topics": [
+      "variables-break"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0030#1",
+    "conversation_id": "call_0030",
+    "source": "sales_call",
+    "account_id": "acc_069",
+    "occurred_at": "2026-11-25T16:27:00.000Z",
+    "quote": "We krijgen bijna geen antwoorden. Volgens mij komen onze mails in de spam.",
+    "summary": "Prospect gets almost no replies and suspects emails land in spam with their current tool.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "emails-in-spam"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "call_0030#2",
+    "conversation_id": "call_0030",
+    "source": "sales_call",
+    "account_id": "acc_069",
+    "occurred_at": "2026-11-25T16:27:00.000Z",
+    "quote": "En we willen LinkedIn en e-mail in één flow, nu doen we dat in twee tools.",
+    "summary": "Prospect wants LinkedIn and email in one flow instead of two tools.",
+    "product_area": "sequences",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0181#1",
+    "conversation_id": "tk_0181",
+    "source": "support_ticket",
+    "account_id": "acc_043",
+    "occurred_at": "2026-11-26T07:04:00.000Z",
+    "quote": "Is it safe to run LinkedIn steps from two computers?",
+    "summary": "Customer asks whether running LinkedIn steps from two computers risks their account.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "linkedin-restricted"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0182#1",
+    "conversation_id": "tk_0182",
+    "source": "support_ticket",
+    "account_id": "acc_027",
+    "occurred_at": "2026-11-26T08:43:00.000Z",
+    "quote": "How many emails per day can I safely send from a new mailbox?",
+    "summary": "Customer asks how many emails a new mailbox can safely send per day.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "emails-in-spam"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0183#1",
+    "conversation_id": "tk_0183",
+    "source": "support_ticket",
+    "account_id": "acc_008",
+    "occurred_at": "2026-11-26T09:50:00.000Z",
+    "quote": "New users can see everyone's contacts. Can I restrict that?",
+    "summary": "Customer wants to restrict which contacts new users can see.",
+    "product_area": "billing-account",
+    "topics": [
+      "team-sharing"
+    ],
+    "sentiment": "neutral",
+    "severity": "low",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0184#1",
+    "conversation_id": "tk_0184",
+    "source": "support_ticket",
+    "account_id": "acc_063",
+    "occurred_at": "2026-11-26T11:33:00.000Z",
+    "quote": "Tous nos mails partent en spam chez Outlook depuis septembre.",
+    "summary": "Customer says all their emails go to spam at Outlook since September.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "emails-in-spam"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1795696980_434642#1",
+    "conversation_id": "slack_1795696980_434642",
+    "source": "internal_discussion",
+    "account_id": "acc_047",
+    "occurred_at": "2026-11-26T12:43:00.434Z",
+    "quote": "Another 'Hi {first_name}' incident. Raw variable went out to 200 contacts. Customer asked for a preview step before launch.",
+    "summary": "An unfilled first-name variable was sent to 200 contacts and the customer wants a preview before launch.",
+    "product_area": "messaging",
+    "topics": [
+      "variables-break"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": true,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "slack_1795766160_786056#1",
+    "conversation_id": "slack_1795766160_786056",
+    "source": "internal_discussion",
+    "account_id": "acc_019",
+    "occurred_at": "2026-11-27T07:56:00.786Z",
+    "quote": "I don't care about features anymore, I just need my emails delivered",
+    "summary": "Spam and deliverability problems are now the top support escalation, and customers just want emails delivered.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "emails-in-spam"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0185#1",
+    "conversation_id": "tk_0185",
+    "source": "support_ticket",
+    "account_id": "acc_040",
+    "occurred_at": "2026-11-28T09:58:00.000Z",
+    "quote": "CSV import fails with 'invalid format' but doesn't say which row.",
+    "summary": "Customer's CSV import fails with an error that doesn't say which row is wrong.",
+    "product_area": "prospect-database",
+    "topics": [
+      "uncategorized"
+    ],
+    "sentiment": "negative",
+    "severity": "medium",
+    "flags": {
+      "bug": false,
+      "feature_request": true,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0186#1",
+    "conversation_id": "tk_0186",
+    "source": "support_ticket",
+    "account_id": "acc_084",
+    "occurred_at": "2026-11-28T15:51:00.000Z",
+    "quote": "Seit Oktober kommen kaum noch Mails im Posteingang an.",
+    "summary": "Customer says hardly any emails reach the inbox since October.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "emails-in-spam"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  },
+  {
+    "id": "tk_0187#1",
+    "conversation_id": "tk_0187",
+    "source": "support_ticket",
+    "account_id": "acc_009",
+    "occurred_at": "2026-11-29T12:43:00.000Z",
+    "quote": "Our domain ended up on a blocklist. Can you help us get off it?",
+    "summary": "Customer's sending domain is on a blocklist and they need help getting delisted.",
+    "product_area": "outbound-channels",
+    "topics": [
+      "emails-in-spam"
+    ],
+    "sentiment": "negative",
+    "severity": "high",
+    "flags": {
+      "bug": false,
+      "feature_request": false,
+      "churn_signal": false
+    },
+    "prompt_version": "extract-insights.v2",
+    "model": "claude-opus-5-5"
+  }
+]

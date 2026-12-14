@@ -1,0 +1,101 @@
+[
+  {
+    "question": "What should we fix first in outbound channels, and why?",
+    "model": "Claude Opus 5.5 (Claude Code agent)",
+    "recorded_on": "2026-12-13",
+    "steps": [
+      {
+        "tool": "list_areas_and_topics",
+        "input": {},
+        "output_preview": "{\n  \"product_areas\": [\n    {\n      \"id\": \"prospect-database\",\n      \"name\": \"Prospect database\",\n      \"description\": \"Finding companies and contacts to reach, with emails, job titles and company details.\",\n      \"conversations\": 34,\n      \"insights\": 34,\n      \"churnSignals\": 2,\n      \"bugs\": 7,\n      \"featureRequests\": 9\n    },\n    {\n      \"id\": \"sequences\",\n      \"name\": \"Sequences\",\n      \"description\": \"Building and running multi-step outreach: steps, delays, conditions and follow-ups.\",\n      \"conversations\": 41,\n      \"insights\": 41,\n      \"churnSignals\": 0,\n      \"bugs\": 15,\n      \"featureRequests\": 13\n    },\n    {\n      \"id\": \"messaging\",\n      \"name\": \"Messaging\",\n      \"description\": \"Writing messages, templates, the AI writer, and handling replies in the inbox.\",\n      \"conversations\": 32,\n      \"insights\": 36,\n      \"churnSignals\": 2,\n      \"bugs\": 8,\n      \"featureRequests\": 14\n    },\n    {\n      \"id\": \"outbound-channels\",\n      \"name\": \"Outbound channels\",\n      \"description\": \"Connecting and sending from email and LinkedIn accounts.\",\n      \"conversations\": 64,\n      \"insights\": 67,\n      \"churnSignals\": 13,\n      \"bugs\": 16,\n      \"featureRequests\": 11\n    },\n    {\n…"
+      },
+      {
+        "tool": "top_priorities",
+        "input": {
+          "area_id": "outbound-channels"
+        },
+        "output_preview": "{\n  \"window_days\": 90,\n  \"caveat\": \"Ranks topics inside one product area. Not comparable across areas, and not a revenue estimate.\",\n  \"areas\": [\n    {\n      \"area_id\": \"outbound-channels\",\n      \"topics\": [\n        {\n          \"topicId\": \"emails-in-spam\",\n          \"areaId\": \"outbound-channels\",\n          \"score\": 387.7,\n          \"conversations\": 23,\n          \"insights\": 24,\n          \"totalWeight\": 122,\n          \"highSeverity\": 18,\n          \"churnSignals\": 6,\n          \"fromSalesCalls\": 5,\n          \"bugs\": 0,\n          \"featureRequests\": 4\n        },\n        {\n          \"topicId\": \"mailbox-disconnects\",\n          \"areaId\": \"outbound-channels\",\n          \"score\": 53.8,\n          \"conversations\": 5,\n          \"insights\": 5,\n          \"totalWeight\": 30,\n          \"highSeverity\": 3,\n          \"churnSignals\": 1,\n          \"fromSalesCalls\": 2,\n          \"bugs\": 3,\n          \"featureRequests\": 0\n        },\n        {\n          \"topicId\": \"linkedin-restricted\",\n          \"areaId\": \"outbound-channels\",\n          \"score\": 19.7,\n          \"conversations\": 5,\n          \"insights\": 5,\n          \"totalWeight\": 11,\n          \"highSeverity\": 2,\n          \"churnSignals\": 0,\n          \"fromSal\n…"
+      },
+      {
+        "tool": "about_dataset",
+        "input": {},
+        "output_preview": "{\n  \"company\": \"Outbound Studio: A fictional sales outreach tool. Outbound Studio helps small sales teams find prospects, send multi-step email and LinkedIn sequences, and handle replies in one inbox.\",\n  \"fictional\": true,\n  \"period\": {\n    \"from\": \"2026-06-02\",\n    \"to\": \"2026-11-29\"\n  },\n  \"coverage\": {\n    \"conversations\": 256,\n    \"extracted\": 235,\n    \"noInsights\": 4,\n    \"skippedNoise\": 12,\n    \"skippedOpen\": 5,\n    \"failed\": 0,\n    \"insights\": 263,\n    \"retried\": 0,\n    \"promptVersions\": [\n      \"extract-insights.v2\"\n    ]\n  },\n  \"quality_check_score\": 0.859,\n  \"rules\": {\n    \"counts\": \"distinct conversations\",\n    \"rankings_and_trends\": \"primary topic only\",\n    \"dates\": \"conversation date, never processing date\",\n    \"excluded\": \"noise and open tickets\",\n    \"priority_score\": {\n      \"windowDays\": 90,\n      \"severity\": {\n        \"low\": 1,\n        \"medium\": 2,\n        \"high\": 3\n      },\n      \"salesCallMultiplier\": 2,\n      \"churnMultiplier\": 3\n    },\n    \"what_changed\": {\n      \"windowDays\": 90,\n      \"newWithinDays\": 120,\n      \"minConversations\": 4,\n      \"minDeviation\": 2\n    }\n  }\n}"
+      },
+      {
+        "tool": "find_insights",
+        "input": {
+          "area_id": "outbound-channels",
+          "topic_id": "emails-in-spam",
+          "limit": 10
+        },
+        "output_preview": "{\n  \"total\": 33,\n  \"distinct_conversations\": 31,\n  \"returned\": 10,\n  \"insights\": [\n    {\n      \"conversation_id\": \"tk_0187\",\n      \"date\": \"2026-11-29\",\n      \"source\": \"support_ticket\",\n      \"quote\": \"Our domain ended up on a blocklist. Can you help us get off it?\",\n      \"summary\": \"Customer's sending domain is on a blocklist and they need help getting delisted.\",\n      \"product_area\": \"outbound-channels\",\n      \"topics\": [\n        \"emails-in-spam\"\n      ],\n      \"sentiment\": \"negative\",\n      \"severity\": \"high\",\n      \"flags\": []\n    },\n    {\n      \"conversation_id\": \"tk_0186\",\n      \"date\": \"2026-11-28\",\n      \"source\": \"support_ticket\",\n      \"quote\": \"Seit Oktober kommen kaum noch Mails im Posteingang an.\",\n      \"summary\": \"Customer says hardly any emails reach the inbox since October.\",\n      \"product_area\": \"outbound-channels\",\n      \"topics\": [\n        \"emails-in-spam\"\n      ],\n      \"sentiment\": \"negative\",\n      \"severity\": \"high\",\n      \"flags\": []\n    },\n    {\n      \"conversation_id\": \"slack_1795766160_786056\",\n      \"date\": \"2026-11-27\",\n      \"source\": \"internal_discussion\",\n      \"quote\": \"I don't care about features anymore, I just need my emails delivered\",\n    \n…"
+      },
+      {
+        "tool": "what_changed",
+        "input": {},
+        "output_preview": "{\n  \"rules\": {\n    \"windowDays\": 90,\n    \"newWithinDays\": 120,\n    \"minConversations\": 4,\n    \"minDeviation\": 2\n  },\n  \"changes\": [\n    {\n      \"topicId\": \"ai-drafts-generic\",\n      \"change\": \"new\",\n      \"recent\": 14,\n      \"previous\": 3,\n      \"expected\": 3.9,\n      \"firstSeen\": \"2026-08-17\",\n      \"monthly\": [\n        {\n          \"month\": \"2026-06\",\n          \"conversations\": 0\n        },\n        {\n          \"month\": \"2026-07\",\n          \"conversations\": 0\n        },\n        {\n          \"month\": \"2026-08\",\n          \"conversations\": 3\n        },\n        {\n          \"month\": \"2026-09\",\n          \"conversations\": 6\n        },\n        {\n          \"month\": \"2026-10\",\n          \"conversations\": 5\n        },\n        {\n          \"month\": \"2026-11\",\n          \"conversations\": 3\n        }\n      ]\n    },\n    {\n      \"topicId\": \"emails-in-spam\",\n      \"change\": \"rising\",\n      \"recent\": 24,\n      \"previous\": 8,\n      \"expected\": 10.5,\n      \"firstSeen\": \"2026-06-02\",\n      \"monthly\": [\n        {\n          \"month\": \"2026-06\",\n          \"conversations\": 2\n        },\n        {\n          \"month\": \"2026-07\",\n          \"conversations\": 3\n        },\n        {\n          \"month\": \"2026-08\",\n       \n…"
+      }
+    ],
+    "answer": "**Fix first: emails landing in spam.**\n\nWhy:\n- **Biggest and growing.** 23 conversations in the last 90 days, against 5 or fewer for every other outbound topic. Monthly volume rose from 2 in June to 10 in November (24 recent vs 8 before, about 2x the expected level).\n- **Severe, with churn risk.** 18 high-severity, 6 churn signals, 5 from sales calls. Its priority score (387.7) is far ahead of mailbox disconnects (53.8). The score is a hypothesis, not a revenue estimate.\n- **What customers say:**\n  - \"Since October, Outlook recipients basically never see our emails.\" (call_0027, may cut budget)\n  - \"We went from 30% replies to almost nothing in 3 weeks.\" (tk_0150)\n  - Internal: a wave since Gmail sender rules changed, mostly small teams on their main domain (slack_1794391080_916895).\n- **Quick win:** show spam rate per mailbox (tk_0178).\n\nMailbox disconnects is second but falling (10 to 5)."
+  },
+  {
+    "question": "What changed in customer feedback over the last three months?",
+    "model": "Claude Opus 5.5 (Claude Code agent)",
+    "recorded_on": "2026-12-13",
+    "steps": [
+      {
+        "tool": "about_dataset",
+        "input": {},
+        "output_preview": "{\n  \"company\": \"Outbound Studio: A fictional sales outreach tool. Outbound Studio helps small sales teams find prospects, send multi-step email and LinkedIn sequences, and handle replies in one inbox.\",\n  \"fictional\": true,\n  \"period\": {\n    \"from\": \"2026-06-02\",\n    \"to\": \"2026-11-29\"\n  },\n  \"coverage\": {\n    \"conversations\": 256,\n    \"extracted\": 235,\n    \"noInsights\": 4,\n    \"skippedNoise\": 12,\n    \"skippedOpen\": 5,\n    \"failed\": 0,\n    \"insights\": 263,\n    \"retried\": 0,\n    \"promptVersions\": [\n      \"extract-insights.v2\"\n    ]\n  },\n  \"quality_check_score\": 0.859,\n  \"rules\": {\n    \"counts\": \"distinct conversations\",\n    \"rankings_and_trends\": \"primary topic only\",\n    \"dates\": \"conversation date, never processing date\",\n    \"excluded\": \"noise and open tickets\",\n    \"priority_score\": {\n      \"windowDays\": 90,\n      \"severity\": {\n        \"low\": 1,\n        \"medium\": 2,\n        \"high\": 3\n      },\n      \"salesCallMultiplier\": 1.5,\n      \"churnBonus\": 2\n    },\n    \"what_changed\": {\n      \"windowDays\": 90,\n      \"newWithinDays\": 120,\n      \"minConversations\": 4,\n      \"minDeviation\": 2\n    }\n  }\n}"
+      },
+      {
+        "tool": "what_changed",
+        "input": {},
+        "output_preview": "{\n  \"rules\": {\n    \"windowDays\": 90,\n    \"newWithinDays\": 120,\n    \"minConversations\": 4,\n    \"minDeviation\": 2\n  },\n  \"changes\": [\n    {\n      \"topicId\": \"ai-drafts-generic\",\n      \"change\": \"new\",\n      \"recent\": 14,\n      \"previous\": 3,\n      \"expected\": 3.9,\n      \"firstSeen\": \"2026-08-17\",\n      \"monthly\": [\n        {\n          \"month\": \"2026-06\",\n          \"conversations\": 0\n        },\n        {\n          \"month\": \"2026-07\",\n          \"conversations\": 0\n        },\n        {\n          \"month\": \"2026-08\",\n          \"conversations\": 3\n        },\n        {\n          \"month\": \"2026-09\",\n          \"conversations\": 6\n        },\n        {\n          \"month\": \"2026-10\",\n          \"conversations\": 5\n        },\n        {\n          \"month\": \"2026-11\",\n          \"conversations\": 3\n        }\n      ]\n    },\n    {\n      \"topicId\": \"emails-in-spam\",\n      \"change\": \"rising\",\n      \"recent\": 24,\n      \"previous\": 8,\n      \"expected\": 10.5,\n      \"firstSeen\": \"2026-06-02\",\n      \"monthly\": [\n        {\n          \"month\": \"2026-06\",\n          \"conversations\": 2\n        },\n        {\n          \"month\": \"2026-07\",\n          \"conversations\": 3\n        },\n        {\n          \"month\": \"2026-08\",\n       \n…"
+      },
+      {
+        "tool": "find_insights",
+        "input": {
+          "topic_id": "emails-in-spam",
+          "since": "2026-09-01",
+          "limit": 5
+        },
+        "output_preview": "{\n  \"total\": 25,\n  \"distinct_conversations\": 24,\n  \"returned\": 5,\n  \"insights\": [\n    {\n      \"conversation_id\": \"tk_0187\",\n      \"date\": \"2026-11-29\",\n      \"source\": \"support_ticket\",\n      \"quote\": \"Our domain ended up on a blocklist. Can you help us get off it?\",\n      \"summary\": \"Customer's sending domain is on a blocklist and they need help getting delisted.\",\n      \"product_area\": \"outbound-channels\",\n      \"topics\": [\n        \"emails-in-spam\"\n      ],\n      \"sentiment\": \"negative\",\n      \"severity\": \"high\",\n      \"flags\": []\n    },\n    {\n      \"conversation_id\": \"tk_0186\",\n      \"date\": \"2026-11-28\",\n      \"source\": \"support_ticket\",\n      \"quote\": \"Seit Oktober kommen kaum noch Mails im Posteingang an.\",\n      \"summary\": \"Customer says hardly any emails reach the inbox since October.\",\n      \"product_area\": \"outbound-channels\",\n      \"topics\": [\n        \"emails-in-spam\"\n      ],\n      \"sentiment\": \"negative\",\n      \"severity\": \"high\",\n      \"flags\": []\n    },\n    {\n      \"conversation_id\": \"slack_1795766160_786056\",\n      \"date\": \"2026-11-27\",\n      \"source\": \"internal_discussion\",\n      \"quote\": \"I don't care about features anymore, I just need my emails delivered\",\n     \n…"
+      },
+      {
+        "tool": "find_insights",
+        "input": {
+          "topic_id": "ai-drafts-generic",
+          "since": "2026-09-01",
+          "limit": 4
+        },
+        "output_preview": "{\n  \"total\": 16,\n  \"distinct_conversations\": 14,\n  \"returned\": 4,\n  \"insights\": [\n    {\n      \"conversation_id\": \"tk_0174\",\n      \"date\": \"2026-11-21\",\n      \"source\": \"support_ticket\",\n      \"quote\": \"Honestly the AI writer saves me an hour a day.\",\n      \"summary\": \"Customer praises the AI writer for saving an hour a day with little editing.\",\n      \"product_area\": \"messaging\",\n      \"topics\": [\n        \"ai-drafts-generic\"\n      ],\n      \"sentiment\": \"positive\",\n      \"severity\": \"low\",\n      \"flags\": []\n    },\n    {\n      \"conversation_id\": \"tk_0173\",\n      \"date\": \"2026-11-19\",\n      \"source\": \"support_ticket\",\n      \"quote\": \"De AI-tekst klinkt als een vertaling uit het Engels.\",\n      \"summary\": \"Customer says Dutch AI-written text sounds like a translation from English.\",\n      \"product_area\": \"messaging\",\n      \"topics\": [\n        \"ai-drafts-generic\"\n      ],\n      \"sentiment\": \"negative\",\n      \"severity\": \"medium\",\n      \"flags\": []\n    },\n    {\n      \"conversation_id\": \"tk_0164\",\n      \"date\": \"2026-11-13\",\n      \"source\": \"support_ticket\",\n      \"quote\": \"The AI writer gives me the same opener every time: 'I noticed your company is growing'.\",\n      \"summary\": \"Customer\n…"
+      },
+      {
+        "tool": "find_insights",
+        "input": {
+          "topic_id": "crm-sync-gaps",
+          "since": "2026-09-01",
+          "limit": 3
+        },
+        "output_preview": "{\n  \"total\": 6,\n  \"distinct_conversations\": 6,\n  \"returned\": 3,\n  \"insights\": [\n    {\n      \"conversation_id\": \"tk_0154\",\n      \"date\": \"2026-11-02\",\n      \"source\": \"support_ticket\",\n      \"quote\": \"Every sync creates new contacts in our CRM instead of updating existing ones. We now have 1200 duplicates to clean.\",\n      \"summary\": \"The CRM sync creates new contacts instead of updating existing ones, leaving 1200 duplicates to clean.\",\n      \"product_area\": \"integrations\",\n      \"topics\": [\n        \"crm-sync-gaps\",\n        \"duplicate-contacts\"\n      ],\n      \"sentiment\": \"negative\",\n      \"severity\": \"medium\",\n      \"flags\": [\n        \"bug\"\n      ]\n    },\n    {\n      \"conversation_id\": \"slack_1793013060_385912\",\n      \"date\": \"2026-10-26\",\n      \"source\": \"internal_discussion\",\n      \"quote\": \"Ops lead at a customer: 'every Monday I clean up what your sync broke over the weekend'. Mostly duplicates and wrong owners.\",\n      \"summary\": \"A customer's ops lead spends every Monday fixing duplicates and wrong owners created by the CRM sync.\",\n      \"product_area\": \"integrations\",\n      \"topics\": [\n        \"crm-sync-gaps\",\n        \"duplicate-contacts\"\n      ],\n      \"sentiment\": \"negati\n…"
+      }
+    ],
+    "answer": "**Last three months (Sep to Nov 2026) against Jun to Aug, adjusted for volume** (synthetic data):\n\n- **Spam and deliverability is the big riser:** 24 conversations, up from 8 (about 10.5 expected), reaching 9 in Oct and 10 in Nov. \"Tous nos mails partent en spam chez Outlook depuis septembre.\" (tk_0184). Also: \"Our domain ended up on a blocklist\" (tk_0187).\n- **Generic AI drafts is new:** first seen 17 Aug, 14 conversations since. \"The AI writer gives me the same opener every time\" (tk_0164). The feedback is mixed: \"saves me an hour a day\" (tk_0174).\n- **Smaller rises:** slow pages (7, up from 2, but mostly a September spike with none in Nov) and team sharing (7, up from 2).\n- **Falling:** CRM sync gaps (6, down from 12) and mailbox disconnects (5, down from 10). Duplicates from the CRM sync still come up, though (tk_0154)."
+  },
+  {
+    "question": "Which customers are signalling they might leave, and what are they saying? Quote them.",
+    "model": "Claude Opus 5.5 (Claude Code agent)",
+    "recorded_on": "2026-12-14",
+    "steps": [
+      {
+        "tool": "accounts_at_risk",
+        "input": {
+          "limit": 10
+        },
+        "output_preview": "{\n  \"accounts_with_signal\": 14,\n  \"still_customers\": {\n    \"total\": 11,\n    \"accounts\": [\n      {\n        \"account\": {\n          \"name\": \"Ivory Consulting\",\n          \"domain\": \"ivoryconsulting.example\",\n          \"plan\": \"starter\",\n          \"seats\": 1,\n          \"segment\": \"startup\",\n          \"lifecycle_stage\": \"at_risk\",\n          \"customer_since\": \"2025-06-26\"\n        },\n        \"conversations_with_signal\": 4,\n        \"last_signal\": \"2026-11-03\",\n        \"topics\": [\n          \"unexpected-invoice\",\n          \"ai-drafts-generic\",\n          \"bouncing-emails\",\n          \"price-small-teams\"\n        ],\n        \"latest_quote\": {\n          \"conversation_id\": \"slack_1793695140_498682\",\n          \"quote\": \"Angry customer: annual renewal charged, they swear they cancelled. Cancel flow didn't send a confirmation email.\",\n          \"summary\": \"A customer who believed they cancelled was charged an annual renewal because the cancel flow sent no confirmation.\"\n        }\n      },\n      {\n        \"account\": {\n          \"name\": \"Tidewater Consulting\",\n          \"domain\": \"tidewaterconsulting.example\",\n          \"plan\": \"starter\",\n          \"seats\": 1,\n          \"segment\": \"startup\",\n          \"l\n…"
+      }
+    ],
+    "answer": "14 accounts show churn signals: 11 are still customers and 3 have already left.\n\nCurrent customers most at risk:\n- **Keystone Manufacturing** (3 signals): \"Deliverability has been bad for two months. We're not renewing unless it's fixed.\" [tk_0147]\n- **Tidewater Consulting** (3): \"Since October, Outlook recipients basically never see our emails.\" [call_0027] They may cut budget next year.\n- **Ivory Consulting** (4, the most): a team note says they were charged an annual renewal and \"swear they cancelled.\" [slack_1793695140_498682]\n- **Amber Recruiting** (2): \"Where is the cancel button? I've looked everywhere.\" [tk_0077]\n- **Juniper Robotics** (trial): \"Ich habe gekündigt, aber keine Bestätigung bekommen.\" (cancelled, no confirmation) [tk_0155]\n\nAlready gone: **Velvet Logistics**: \"We left because our mailboxes dropped every week.\" [call_0025]\n\nThe two main themes are emails landing in spam and a cancel flow that is hard to find and sends no confirmation."
+  }
+]

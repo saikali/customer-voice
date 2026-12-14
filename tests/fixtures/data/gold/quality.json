@@ -1,0 +1,20 @@
+{
+ "prompt_version": "test-fixture",
+ "model": "none",
+ "conversations": 25,
+ "expected_insights": 30,
+ "extracted_insights": 30,
+ "matched": 30,
+ "scores": {
+  "overall": 1,
+  "recall": 1,
+  "precision": 1,
+  "product_area": 1,
+  "primary_topic": 1,
+  "sentiment": 1,
+  "severity": 1,
+  "flags": 1,
+  "noise": 1
+ },
+ "misses": []
+}

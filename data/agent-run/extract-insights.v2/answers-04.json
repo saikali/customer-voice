@@ -1,0 +1,67 @@
+{
+  "tk_0045": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Third month in a row with a bounce rate above 10% on your data. We're switching to another provider at renewal.", "summary": "Bounce rate on the contact data has been above 10% for three months, so the customer will switch provider at renewal.", "product_area": "prospect-database", "topics": ["bouncing-emails"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": true}}
+  ]},
+  "call_0013": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "The sequences are good.", "summary": "Trial user praises the sequences.", "product_area": "sequences", "topics": ["uncategorized"], "sentiment": "positive", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}},
+    {"quote": "But I used all trial credits in two days just testing searches. I couldn't really try the data.", "summary": "Trial credits ran out in two days of test searches, so the user could not really evaluate the data.", "product_area": "billing-account", "topics": ["credits-run-out"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": false, "churn_signal": false}},
+    {"quote": "And the paid plan's credits seem low for us. 1000 a month is maybe two campaigns.", "summary": "The paid plan's 1000 monthly credits seem too low, covering only about two campaigns.", "product_area": "billing-account", "topics": ["credits-run-out"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "call_0014": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "I need replies and meetings per step, not opens.", "summary": "Customer finds open rates useless and wants replies and meetings reported per step.", "product_area": "sequences", "topics": ["unclear-results"], "sentiment": "negative", "severity": "low", "flags": {"bug": false, "feature_request": true, "churn_signal": false}},
+    {"quote": "And export to our BI tool. A CSV per week isn't a strategy.", "summary": "Customer wants a direct export to their BI tool instead of a weekly CSV.", "product_area": "integrations", "topics": ["uncategorized"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0046": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "How do I transfer sequences from a rep who left to another rep?", "summary": "Customer asks how to transfer a departed rep's sequences to another rep.", "product_area": "billing-account", "topics": ["team-sharing"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0047": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "There are so many settings. Where do I even start?", "summary": "New trial user is overwhelmed by settings and does not know where to start.", "product_area": "sequences", "topics": ["slow-first-setup"], "sentiment": "negative", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0048": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "I can't map our custom 'lead source' field. The dropdown only shows standard fields.", "summary": "Customer cannot map a custom CRM field because only standard fields are offered.", "product_area": "integrations", "topics": ["crm-sync-gaps"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0050": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "How are credits counted? I revealed 50 emails and 120 credits are gone.", "summary": "Customer lost far more credits than expected when revealing emails because the credit cost was unclear.", "product_area": "billing-account", "topics": ["credits-run-out"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0051": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Is there A/B testing on subject lines? I want to know which one gets more replies.", "summary": "Customer wants A/B testing of subject lines to see which gets more replies, as the manual workaround is a lot of work.", "product_area": "sequences", "topics": ["unclear-results"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0053": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "die Sequenz schickt die zweite Mail auch an Leute, die schon geantwortet haben.", "summary": "The sequence keeps sending the second email to people who already replied, which has happened three times.", "product_area": "sequences", "topics": ["replies-not-detected"], "sentiment": "negative", "severity": "medium", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0054": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Tengo contactos duplicados después de importar dos listas. ¿Cómo los junto?", "summary": "Customer has duplicate contacts after importing two lists and asks how to merge them.", "product_area": "prospect-database", "topics": ["duplicate-contacts"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "call_0015": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "The thing I worry about most is spam. A friend's startup burned their main domain with another tool.", "summary": "Prospect's main worry is emails going to spam and burning their domain.", "product_area": "outbound-channels", "topics": ["emails-in-spam"], "sentiment": "negative", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}},
+    {"quote": "If it's more than a hundred per seat it's a hard sell to my co-founder.", "summary": "Prospect with an 8-person team says more than a hundred per seat would be too expensive.", "product_area": "billing-account", "topics": ["price-small-teams"], "sentiment": "negative", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0055": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Cancel my subscription please. Reply rate is zero because nothing reaches the inbox.", "summary": "Customer cancels because none of their emails reach the inbox, giving a zero reply rate.", "product_area": "outbound-channels", "topics": ["emails-in-spam"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": true}}
+  ]},
+  "tk_0057": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "I want to cancel but the button says 'contact us'. Why can't I just cancel?", "summary": "Customer wants to cancel but cannot do it themselves because the button only says 'contact us'.", "product_area": "billing-account", "topics": ["hard-to-cancel"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": true}}
+  ]},
+  "tk_0058": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "I was charged €1,188 for an annual renewal. I thought I was on monthly! Nobody reminded me.", "summary": "Customer was unexpectedly charged for an annual renewal without a reminder and wants reminders sent to all admins.", "product_area": "billing-account", "topics": ["unexpected-invoice"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0059": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Can't find any contacts at companies under 10 people.", "summary": "Search returns no contacts at companies with fewer than 10 people.", "product_area": "prospect-database", "topics": ["missing-contacts"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0060": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Mijn LinkedIn-stappen worden overgeslagen sinds de update van gisteren.", "summary": "LinkedIn steps have been skipped since yesterday's update.", "product_area": "outbound-channels", "topics": ["linkedin-steps-skipped"], "sentiment": "negative", "severity": "high", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "call_0016": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "I tried yesterday, it asked for admin approval and I'm not admin. I gave up.", "summary": "User gave up connecting their mailbox because it required IT admin approval.", "product_area": "outbound-channels", "topics": ["slow-first-setup"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": false}},
+    {"quote": "Would be nice if the import split it for me.", "summary": "User wants the CSV import to split a combined full-name column into first and last name so first-name variables work.", "product_area": "prospect-database", "topics": ["variables-break"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0061": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "The constant disconnects are killing us. Two sales reps, both reconnecting every morning. We'll look at other tools if this isn't fixed soon.", "summary": "Mailboxes disconnect constantly so both reps reconnect every morning, and the customer will look at other tools if not fixed.", "product_area": "outbound-channels", "topics": ["mailbox-disconnects"], "sentiment": "negative", "severity": "high", "flags": {"bug": true, "feature_request": false, "churn_signal": true}}
+  ]},
+  "tk_0062": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Your help center articles are out of date. Screenshots show the old menu.", "summary": "Help center articles are outdated and show the old menu.", "product_area": "billing-account", "topics": ["uncategorized"], "sentiment": "negative", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "slack_1785929940_654441": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Customer thought 'enrich list' was free because 'search' is. Burned 800 credits on day one.", "summary": "A customer burned 800 credits on day one because they thought list enrichment was free like search.", "product_area": "billing-account", "topics": ["credits-run-out"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]}
+}

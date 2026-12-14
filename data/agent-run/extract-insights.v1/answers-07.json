@@ -1,0 +1,62 @@
+{
+  "tk_0093": {"is_noise": true, "noise_reason": "Job application, unrelated to the product", "insights": []},
+  "tk_0094": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Al onze mails komen in de spam terecht.", "summary": "All of the customer's emails are landing in spam.", "product_area": "outbound-channels", "topics": ["emails-in-spam"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0095": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "My credits reset date isn't shown anywhere.", "summary": "The customer cannot see when their data credits reset.", "product_area": "billing-account", "topics": ["credits-run-out"], "sentiment": "negative", "severity": "low", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0096": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "I'd love one inbox for email and LinkedIn replies.", "summary": "The customer wants a unified inbox for email and LinkedIn replies because switching tabs makes them miss messages.", "product_area": "messaging", "topics": ["uncategorized"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0097": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Le rédacteur IA écrit en anglais même quand le contact est français.", "summary": "The AI writer drafts in English even for French contacts, forcing manual translation.", "product_area": "messaging", "topics": ["ai-drafts-generic"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0098": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Email went out as 'Hi ,' with no first name. To 80 people.", "summary": "An email went to 80 people with an empty first-name variable.", "product_area": "messaging", "topics": ["variables-break"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": false}},
+    {"quote": "Why isn't there a check before sending? This should be blocked.", "summary": "The customer wants a pre-send check that blocks messages with empty variables.", "product_area": "messaging", "topics": ["variables-break"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "slack_1789459320_916747": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Top request in my calls this month: custom field mapping for the CRM. Heard it 5 times.", "summary": "Customers repeatedly ask for custom field mapping in the CRM integration.", "product_area": "integrations", "topics": ["crm-sync-gaps"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "call_0020": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Yes, 70% spam at Gmail. We followed your guide, set up the DNS, lowered volumes. Still bad.", "summary": "Most emails land in spam despite following the deliverability guide, and the customer says they will not renew.", "product_area": "outbound-channels", "topics": ["emails-in-spam"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": true}}
+  ]},
+  "tk_0099": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Two of my reps contacted the same prospect the same day.", "summary": "Two reps contacted the same prospect on the same day and the customer wants a warning when a contact is already in a teammate's sequence.", "product_area": "sequences", "topics": ["duplicate-contacts", "team-sharing"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0100": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Adding 500 contacts to a sequence takes several minutes and the page freezes.", "summary": "Adding many contacts to a sequence is slow and freezes the page.", "product_area": "sequences", "topics": ["slow-pages"], "sentiment": "negative", "severity": "medium", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0101": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Inbox is so slow today. Clicking a reply takes ages to open.", "summary": "The inbox was very slow to open replies.", "product_area": "messaging", "topics": ["slow-pages"], "sentiment": "negative", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0102": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "the new phone number field is great. Hit rate on our call blocks went up noticeably.", "summary": "The customer praises the new phone number field for improving their call hit rate.", "product_area": "prospect-database", "topics": ["uncategorized"], "sentiment": "positive", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0103": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Your health check says my domain is fine but everything lands in spam anyway.", "summary": "Emails land in spam even though the domain health check reports no problems.", "product_area": "outbound-channels", "topics": ["emails-in-spam"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0104": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "La synchronisation avec notre CRM s'arrête toutes les nuits sans message d'erreur.", "summary": "The CRM sync stops every night without any error message.", "product_area": "integrations", "topics": ["crm-sync-gaps"], "sentiment": "negative", "severity": "medium", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0106": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "A prospect replied 'not interested' and still got two follow-ups. He was furious and posted about it on LinkedIn.", "summary": "A reply was not detected, so a prospect who declined got two more follow-ups and complained publicly.", "product_area": "sequences", "topics": ["replies-not-detected"], "sentiment": "negative", "severity": "high", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0107": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "The contacts page takes 15 seconds to load with 20k contacts.", "summary": "The contacts page and every filter change take about 15 seconds with a large list.", "product_area": "prospect-database", "topics": ["slow-pages"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0108": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Search filter for 'healthcare' returns pharma giants only. I need small clinics and dental groups.", "summary": "Healthcare search returns only large pharma companies; the customer needs small clinics and a sub-industry filter combined with company size.", "product_area": "prospect-database", "topics": ["missing-contacts"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0109": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Half the LinkedIn steps show 'skipped' with no reason.", "summary": "Many LinkedIn steps are skipped without a reason even though contacts have profiles.", "product_area": "outbound-channels", "topics": ["linkedin-steps-skipped"], "sentiment": "negative", "severity": "medium", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0110": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Sync status says 'error 429' since yesterday.", "summary": "The CRM sync has been showing an error since yesterday.", "product_area": "integrations", "topics": ["crm-sync-gaps"], "sentiment": "neutral", "severity": "medium", "flags": {"bug": false, "feature_request": false, "churn_signal": false}},
+    {"quote": "Would help if the error said that in plain words", "summary": "The customer wants sync error messages explained in plain language.", "product_area": "integrations", "topics": ["crm-sync-gaps"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0111": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "I exported 200 contacts from the database last week and 31 of them bounced. That's way too many, my domain is going to get burned.", "summary": "Many exported contacts bounced because people had left their companies, putting the customer's domain at risk.", "product_area": "prospect-database", "topics": ["bouncing-emails"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]}
+}

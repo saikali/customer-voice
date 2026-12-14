@@ -1,0 +1,65 @@
+{
+  "tk_0127": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Is there a calendar integration so meetings booked from emails are counted?", "summary": "Customer wants a calendar integration so meetings booked from emails are counted automatically.", "product_area": "integrations", "topics": ["unclear-results"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0128": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "We're on Growth and can't justify Scale just for that.", "summary": "Customer wants mailbox rotation for a sequence but it is only on the Scale plan, which they can't justify upgrading to.", "product_area": "outbound-channels", "topics": ["uncategorized"], "sentiment": "negative", "severity": "low", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "slack_1791456960_692017": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "our cancel flow is a 'dark pattern'. They needed 3 emails to cancel.", "summary": "A customer publicly called the cancel flow a dark pattern after needing three emails to cancel.", "product_area": "billing-account", "topics": ["hard-to-cancel"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": false, "churn_signal": true}}
+  ]},
+  "slack_1791550020_556434": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Mid-market prospect's legal team wants proof that unsubscribes are honored within 24h.", "summary": "A prospect's legal team needs a report proving unsubscribes are honored within 24 hours, which doesn't exist.", "product_area": "sequences", "topics": ["opt-out-handling"], "sentiment": "neutral", "severity": "medium", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0129": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "My LinkedIn is restricted for a week. That's my main channel.", "summary": "Customer's LinkedIn account, their main channel, was restricted for a week and they are afraid to re-enable LinkedIn steps.", "product_area": "outbound-channels", "topics": ["linkedin-restricted"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0130": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Can I pause LinkedIn steps for all sequences at once?", "summary": "Customer wants a global switch to pause LinkedIn steps across all sequences.", "product_area": "sequences", "topics": ["linkedin-restricted"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": true, "churn_signal": false}},
+    {"quote": "LinkedIn warned me again.", "summary": "Customer received another LinkedIn warning after automated steps.", "product_area": "outbound-channels", "topics": ["linkedin-restricted"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0131": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Unsere Mails landen bei fast allen Empfängern im Spam.", "summary": "Customer's emails land in spam for almost all recipients.", "product_area": "outbound-channels", "topics": ["emails-in-spam"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": false}},
+    {"quote": "Gibt es eine Möglichkeit, das Postfach aufzuwärmen?", "summary": "Customer asks for a mailbox warm-up feature.", "product_area": "outbound-channels", "topics": ["emails-in-spam"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0132": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "I don't understand the difference between a delay and a wait condition.", "summary": "Customer was confused by delays vs wait conditions, causing step 2 to send immediately, and wants the UI to make it clearer.", "product_area": "sequences", "topics": ["uncategorized"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "slack_1791908760_639831": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Warm-up request again, from 2 prospects today. Both chose a competitor that has it built in.", "summary": "Prospects keep asking for built-in mailbox warm-up and are choosing competitors that have it.", "product_area": "outbound-channels", "topics": ["emails-in-spam"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "slack_1791995220_257809": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Demo froze twice in front of a prospect today. Sequence page with 3000 contacts.", "summary": "The sequence page with 3000 contacts froze twice during a prospect demo.", "product_area": "sequences", "topics": ["slow-pages"], "sentiment": "negative", "severity": "high", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0134": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "What are SPF and DKIM and why does your health check say mine are missing? I'm a sales rep, not an IT person.", "summary": "A non-technical user doesn't understand the SPF/DKIM records the health check says are missing.", "product_area": "outbound-channels", "topics": ["slow-first-setup"], "sentiment": "negative", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0135": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Please add a filter for 'recently hired' or 'new in role'.", "summary": "Customer wants a prospect filter for recently hired or new-in-role contacts.", "product_area": "prospect-database", "topics": ["uncategorized"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0136": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Same contact appears in my list twice, once with a Gmail address and once with work email.", "summary": "The same person appears twice in a list under a personal and a work email.", "product_area": "prospect-database", "topics": ["duplicate-contacts"], "sentiment": "negative", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0137": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Can I add a personalized video to an email step?", "summary": "Customer wants to add personalized video to email steps.", "product_area": "messaging", "topics": ["uncategorized"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0138": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "My numbers don't match my inbox.", "summary": "Customer's reply stats don't match their inbox because auto-replies are counted as replies.", "product_area": "sequences", "topics": ["unclear-results", "replies-not-detected"], "sentiment": "negative", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0139": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Price went up 20% at renewal and nobody told us beforehand.", "summary": "Customer was charged 20% more at renewal without prior notice.", "product_area": "billing-account", "topics": ["unexpected-invoice"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0140": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "The browser extension logged me out of LinkedIn twice today.", "summary": "The browser extension keeps logging the customer out of LinkedIn.", "product_area": "outbound-channels", "topics": ["uncategorized"], "sentiment": "negative", "severity": "medium", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0141": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "The AI wrote that the prospect 'recently raised a Series B'. They didn't.", "summary": "The AI writer invented a false fact about a prospect, which could have damaged the customer's reputation.", "product_area": "messaging", "topics": ["ai-drafts-generic"], "sentiment": "negative", "severity": "high", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "call_0024": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Deliverability is our number one problem now.", "summary": "Deliverability is the customer's top problem, above data quality.", "product_area": "outbound-channels", "topics": ["emails-in-spam"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": false}},
+    {"quote": "We'd pay extra for a proper inbox placement report per mailbox, every week.", "summary": "Customer would pay for a weekly inbox placement report per mailbox.", "product_area": "outbound-channels", "topics": ["emails-in-spam"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "slack_1792668720_078954": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "AI writer should detect the prospect's language. German customers keep getting English drafts and switching manually.", "summary": "The AI writer drafts in English for German prospects; customers want it to detect the prospect's language.", "product_area": "messaging", "topics": ["ai-drafts-generic"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]}
+}

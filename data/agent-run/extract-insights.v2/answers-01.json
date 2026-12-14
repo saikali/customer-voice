@@ -1,0 +1,338 @@
+{
+  "call_0001": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "The jump from Growth to Scale is huge. We'd use maybe one of those features.",
+        "summary": "Customer finds the upgrade to Scale too expensive when they would only use one of its features.",
+        "product_area": "billing-account",
+        "topics": ["price-small-teams"],
+        "sentiment": "negative",
+        "severity": "low",
+        "flags": {"bug": false, "feature_request": false, "churn_signal": false}
+      },
+      {
+        "quote": "If we could buy mailbox rotation as an add-on, we'd do it tomorrow.",
+        "summary": "Customer wants to buy mailbox rotation as a standalone add-on instead of upgrading the plan.",
+        "product_area": "billing-account",
+        "topics": ["price-small-teams"],
+        "sentiment": "neutral",
+        "severity": "low",
+        "flags": {"bug": false, "feature_request": true, "churn_signal": false}
+      }
+    ]
+  },
+  "call_0002": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "Too many emails in spam",
+        "summary": "Customer is cancelling partly because too many of their emails land in spam.",
+        "product_area": "outbound-channels",
+        "topics": ["emails-in-spam"],
+        "sentiment": "negative",
+        "severity": "high",
+        "flags": {"bug": false, "feature_request": false, "churn_signal": true}
+      },
+      {
+        "quote": "Budget. We're a small team and we cut every tool that isn't core.",
+        "summary": "Small team is cancelling because the price, raised at renewal, is too high for them and a cheaper tool is enough.",
+        "product_area": "billing-account",
+        "topics": ["price-small-teams"],
+        "sentiment": "negative",
+        "severity": "high",
+        "flags": {"bug": false, "feature_request": false, "churn_signal": true}
+      }
+    ]
+  },
+  "call_0003": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "Last week, 40 replies didn't log to the CRM so the reps didn't follow up.",
+        "summary": "CRM sync regularly misses activity, such as 40 replies that never reached the CRM and were not followed up.",
+        "product_area": "integrations",
+        "topics": ["crm-sync-gaps"],
+        "sentiment": "negative",
+        "severity": "medium",
+        "flags": {"bug": true, "feature_request": false, "churn_signal": false}
+      },
+      {
+        "quote": "And when something fails, I only see a red icon. No reason, no list of what failed.",
+        "summary": "Customer wants sync failures to show the reason and a list of what failed instead of just a red icon.",
+        "product_area": "integrations",
+        "topics": ["crm-sync-gaps"],
+        "sentiment": "negative",
+        "severity": "medium",
+        "flags": {"bug": false, "feature_request": true, "churn_signal": false}
+      }
+    ]
+  },
+  "tk_0001": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "Hola, no entiendo por qué mis secuencias se detienen solas. Ya me pasó dos veces esta semana.",
+        "summary": "Customer's sequences keep stopping on their own because the mailbox disconnects, twice this week.",
+        "product_area": "outbound-channels",
+        "topics": ["mailbox-disconnects"],
+        "sentiment": "negative",
+        "severity": "medium",
+        "flags": {"bug": true, "feature_request": false, "churn_signal": false}
+      }
+    ]
+  },
+  "tk_0002": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "I can't downgrade to Starter because I have 3 seats. I removed 2 users but it still says 3 seats.",
+        "summary": "Customer cannot downgrade because removed users still count as seats.",
+        "product_area": "billing-account",
+        "topics": ["hard-to-cancel"],
+        "sentiment": "negative",
+        "severity": "medium",
+        "flags": {"bug": false, "feature_request": false, "churn_signal": false}
+      }
+    ]
+  },
+  "tk_0003": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "My custom field 'last_event' doesn't show up in the variable list.",
+        "summary": "A newly created custom field does not appear in the list of message variables.",
+        "product_area": "messaging",
+        "topics": ["variables-break"],
+        "sentiment": "negative",
+        "severity": "low",
+        "flags": {"bug": true, "feature_request": false, "churn_signal": false}
+      }
+    ]
+  },
+  "tk_0004": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "Any plans for dark mode? I work late and the white screen is harsh.",
+        "summary": "Customer asks for a dark mode.",
+        "product_area": "messaging",
+        "topics": ["uncategorized"],
+        "sentiment": "neutral",
+        "severity": "low",
+        "flags": {"bug": false, "feature_request": true, "churn_signal": false}
+      }
+    ]
+  },
+  "tk_0005": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "Contacts synced to the CRM are all assigned to me, even the ones my colleague prospected. Ownership is wrong.",
+        "summary": "Contacts synced to the CRM get the wrong owner instead of the teammate who prospected them.",
+        "product_area": "integrations",
+        "topics": ["crm-sync-gaps"],
+        "sentiment": "negative",
+        "severity": "medium",
+        "flags": {"bug": false, "feature_request": false, "churn_signal": false}
+      }
+    ]
+  },
+  "call_0004": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "Honestly, this quarter was our best. The team runs 12 sequences and the CRM is finally clean.",
+        "summary": "Customer praises their best quarter, with 12 sequences running and a clean CRM.",
+        "product_area": "integrations",
+        "topics": ["crm-sync-gaps"],
+        "sentiment": "positive",
+        "severity": "low",
+        "flags": {"bug": false, "feature_request": false, "churn_signal": false}
+      },
+      {
+        "quote": "Only wish: a way to pause a sequence for one contact when they're in an active deal.",
+        "summary": "Customer wants to pause a sequence for a single contact who is in an active deal.",
+        "product_area": "sequences",
+        "topics": ["uncategorized"],
+        "sentiment": "neutral",
+        "severity": "low",
+        "flags": {"bug": false, "feature_request": true, "churn_signal": false}
+      }
+    ]
+  },
+  "call_0005": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "Same people come back every event. I need the tool to recognize them and not email twice.",
+        "summary": "Customer needs repeated contacts from event list imports to be recognized so they are not emailed twice.",
+        "product_area": "prospect-database",
+        "topics": ["duplicate-contacts"],
+        "sentiment": "neutral",
+        "severity": "low",
+        "flags": {"bug": false, "feature_request": true, "churn_signal": false}
+      }
+    ]
+  },
+  "tk_0006": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "Can replies be sorted automatically into interested / not now / not interested? We get 60 a day.",
+        "summary": "Customer wants replies automatically sorted by interest level.",
+        "product_area": "messaging",
+        "topics": ["uncategorized"],
+        "sentiment": "neutral",
+        "severity": "low",
+        "flags": {"bug": false, "feature_request": true, "churn_signal": false}
+      }
+    ]
+  },
+  "tk_0007": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "Is there a mobile app? I'd like to answer replies on the go.",
+        "summary": "Customer asks for a mobile app to answer replies on the go.",
+        "product_area": "messaging",
+        "topics": ["uncategorized"],
+        "sentiment": "neutral",
+        "severity": "low",
+        "flags": {"bug": false, "feature_request": true, "churn_signal": false}
+      }
+    ]
+  },
+  "slack_1781252640_818016": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "Response times over 48h this week. Two customers mentioned it on calls: 'support used to be your strength'",
+        "summary": "Customers complain that support response times have grown to over 48 hours.",
+        "product_area": "billing-account",
+        "topics": ["support-experience"],
+        "sentiment": "negative",
+        "severity": "medium",
+        "flags": {"bug": false, "feature_request": false, "churn_signal": false}
+      }
+    ]
+  },
+  "tk_0009": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "Can we pause the subscription instead of cancelling?",
+        "summary": "Customer wants to pause the subscription over the summer instead of cancelling.",
+        "product_area": "billing-account",
+        "topics": ["hard-to-cancel"],
+        "sentiment": "neutral",
+        "severity": "high",
+        "flags": {"bug": false, "feature_request": true, "churn_signal": true}
+      }
+    ]
+  },
+  "tk_0010": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "Connection request notes get cut at 200 characters but your editor allows 300. Mine went out cut mid-sentence.",
+        "summary": "The editor allows 300 characters for connection notes but LinkedIn cuts them at 200, so notes go out truncated.",
+        "product_area": "messaging",
+        "topics": ["uncategorized"],
+        "sentiment": "negative",
+        "severity": "medium",
+        "flags": {"bug": true, "feature_request": false, "churn_signal": false}
+      }
+    ]
+  },
+  "tk_0011": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "Can the CRM sync run more often? Every 4 hours is too slow for our reps.",
+        "summary": "Customer wants the CRM sync to run more often than every 4 hours.",
+        "product_area": "integrations",
+        "topics": ["crm-sync-gaps"],
+        "sentiment": "negative",
+        "severity": "low",
+        "flags": {"bug": false, "feature_request": true, "churn_signal": false}
+      }
+    ]
+  },
+  "tk_0012": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "Mailbox status keeps flipping between connected and error.",
+        "summary": "The mailbox connection keeps switching between connected and error.",
+        "product_area": "outbound-channels",
+        "topics": ["mailbox-disconnects"],
+        "sentiment": "negative",
+        "severity": "medium",
+        "flags": {"bug": true, "feature_request": false, "churn_signal": false}
+      }
+    ]
+  },
+  "slack_1781706240_314017": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "lost the deal with the logistics prospect. they ran a placement test during trial, 60% spam.",
+        "summary": "A trial prospect was lost after a placement test put 60% of emails in spam, the third deal lost to spam this month.",
+        "product_area": "outbound-channels",
+        "topics": ["emails-in-spam"],
+        "sentiment": "negative",
+        "severity": "high",
+        "flags": {"bug": false, "feature_request": false, "churn_signal": true}
+      }
+    ]
+  },
+  "tk_0013": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "Charged twice this month. Please refund one.",
+        "summary": "Customer was charged twice in one month.",
+        "product_area": "billing-account",
+        "topics": ["unexpected-invoice"],
+        "sentiment": "negative",
+        "severity": "high",
+        "flags": {"bug": true, "feature_request": false, "churn_signal": false}
+      }
+    ]
+  },
+  "slack_1781795880_768797": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "your support is the reason we renewed",
+        "summary": "A customer said support is the reason they renewed.",
+        "product_area": "billing-account",
+        "topics": ["support-experience"],
+        "sentiment": "positive",
+        "severity": "low",
+        "flags": {"bug": false, "feature_request": false, "churn_signal": false}
+      }
+    ]
+  }
+}

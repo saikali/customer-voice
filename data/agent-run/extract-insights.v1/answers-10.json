@@ -1,0 +1,64 @@
+{
+  "tk_0142": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "our reply rate dropped since we use it. Everything sounds like a robot. Thinking about cancelling.", "summary": "AI writer drafts sound robotic and lowered reply rates; the customer is considering cancelling.", "product_area": "messaging", "topics": ["ai-drafts-generic"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": true}}
+  ]},
+  "tk_0144": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Would be great if the sequence paused on out-of-office and restarted on the return date in the message.", "summary": "Customer wants sequences to pause on out-of-office replies and resume on the stated return date.", "product_area": "sequences", "topics": ["replies-not-detected"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0145": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Ik krijg een factuur voor een gebruiker die al weg is.", "summary": "Customer was invoiced for a seat of a user who has already left.", "product_area": "billing-account", "topics": ["unexpected-invoice"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "slack_1793013060_385912": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "every Monday I clean up what your sync broke over the weekend", "summary": "The CRM sync regularly creates duplicates and wrong owners that the customer must clean up weekly.", "product_area": "integrations", "topics": ["crm-sync-gaps", "duplicate-contacts"], "sentiment": "negative", "severity": "medium", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0146": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "AI drafts are way too formal for our market.", "summary": "AI drafts are too formal for the customer's market, and the casual setting overshoots with emojis.", "product_area": "messaging", "topics": ["ai-drafts-generic"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0147": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Deliverability has been bad for two months. We're not renewing unless it's fixed.", "summary": "Poor deliverability for two months; the customer won't renew unless it's fixed.", "product_area": "outbound-channels", "topics": ["emails-in-spam"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": true}}
+  ]},
+  "tk_0148": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Our emails have been in spam for six weeks. We pay for a sending tool that doesn't deliver. I want to cancel at the end of the month.", "summary": "Emails have landed in spam for six weeks and the customer wants to cancel.", "product_area": "outbound-channels", "topics": ["emails-in-spam"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": true}}
+  ]},
+  "tk_0149": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Since last week almost all my emails land in spam at Gmail addresses.", "summary": "Almost all emails to Gmail recipients have landed in spam since last week.", "product_area": "outbound-channels", "topics": ["emails-in-spam"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0150": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "We went from 30% replies to almost nothing in 3 weeks. Spam?", "summary": "Reply rate collapsed from 30% to almost zero in three weeks, likely due to spam placement.", "product_area": "outbound-channels", "topics": ["emails-in-spam"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "call_0025": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "We left because our mailboxes dropped every week.", "summary": "Former customer left because their mailboxes disconnected every week.", "product_area": "outbound-channels", "topics": ["mailbox-disconnects"], "sentiment": "negative", "severity": "high", "flags": {"bug": true, "feature_request": false, "churn_signal": true}},
+    {"quote": "And if the price for small teams changed, we'd look again.", "summary": "Former customer would consider returning if small-team pricing were lower.", "product_area": "billing-account", "topics": ["price-small-teams"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": false, "churn_signal": true}}
+  ]},
+  "tk_0151": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "if an email bounces do i get the credit back?? I paid for data that doesnt work", "summary": "Customer paid credits for emails that bounced and wants credits refunded automatically.", "product_area": "billing-account", "topics": ["credits-run-out", "bouncing-emails"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0152": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Our IT requires single sign-on for all tools. Do you support it?", "summary": "Customer's IT requires single sign-on and asks whether it is supported.", "product_area": "billing-account", "topics": ["uncategorized"], "sentiment": "neutral", "severity": "medium", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0153": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "la recherche ne trouve presque aucun contact dans les PME en Belgique francophone. C'est notre marché principal.", "summary": "Search finds almost no SME contacts in French-speaking Belgium, the customer's main market.", "product_area": "prospect-database", "topics": ["missing-contacts"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "slack_1793629920_163435": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Die LinkedIn-Schritte werden ständig übersprungen, das macht die ganze Sequenz kaputt.", "summary": "LinkedIn steps are constantly skipped, breaking the whole sequence.", "product_area": "sequences", "topics": ["linkedin-steps-skipped"], "sentiment": "negative", "severity": "high", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0154": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Every sync creates new contacts in our CRM instead of updating existing ones.", "summary": "CRM sync creates new contacts instead of updating existing ones, leaving 1200 duplicates to clean.", "product_area": "integrations", "topics": ["crm-sync-gaps", "duplicate-contacts"], "sentiment": "negative", "severity": "medium", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "slack_1793695140_498682": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "annual renewal charged, they swear they cancelled. Cancel flow didn't send a confirmation email.", "summary": "A customer who believed they had cancelled was charged an annual renewal; the cancel flow sent no confirmation.", "product_area": "billing-account", "topics": ["unexpected-invoice", "hard-to-cancel"], "sentiment": "negative", "severity": "high", "flags": {"bug": true, "feature_request": false, "churn_signal": true}}
+  ]},
+  "call_0026": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Main problem: two reps contacting the same account. It looks unprofessional.", "summary": "In a 25-rep team, multiple reps contact the same account, which looks unprofessional.", "product_area": "prospect-database", "topics": ["duplicate-contacts", "team-sharing"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": false}},
+    {"quote": "And we need territory rules. Belgium for this rep, Netherlands for that one.", "summary": "Customer needs territory rules to assign regions to specific reps.", "product_area": "prospect-database", "topics": ["team-sharing"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "call_0027": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Since October, Outlook recipients basically never see our emails.", "summary": "Emails rarely reach Outlook recipients since October, and the customer may cut the budget next year.", "product_area": "outbound-channels", "topics": ["emails-in-spam"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": true}}
+  ]},
+  "tk_0155": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Ich habe gekündigt, aber keine Bestätigung bekommen.", "summary": "Customer cancelled but received no confirmation and is unsure the cancellation worked.", "product_area": "billing-account", "topics": ["hard-to-cancel"], "sentiment": "negative", "severity": "low", "flags": {"bug": true, "feature_request": false, "churn_signal": true}}
+  ]},
+  "slack_1793798760_255093": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Most get stuck at the admin approval screen.", "summary": "Trial users get stuck at the admin approval screen when connecting a mailbox and rarely convert.", "product_area": "outbound-channels", "topics": ["slow-first-setup"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]}
+}

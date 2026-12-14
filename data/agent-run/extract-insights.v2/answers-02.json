@@ -1,0 +1,319 @@
+{
+  "tk_0015": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "Für die Schweiz finde ich kaum Kontakte.",
+        "summary": "Customer finds hardly any contacts in Switzerland.",
+        "product_area": "prospect-database",
+        "topics": ["missing-contacts"],
+        "sentiment": "negative",
+        "severity": "medium",
+        "flags": {"bug": false, "feature_request": false, "churn_signal": false}
+      }
+    ]
+  },
+  "call_0006": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "Especially sequences with many contacts. Opening one with 5000 people takes forever.",
+        "summary": "The app has become slower, especially opening sequences with thousands of contacts.",
+        "product_area": "sequences",
+        "topics": ["slow-pages"],
+        "sentiment": "negative",
+        "severity": "medium",
+        "flags": {"bug": true, "feature_request": false, "churn_signal": false}
+      }
+    ]
+  },
+  "slack_1781887860_242722": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "prospect asked straight up if we have the disconnect problem their current tool has.",
+        "summary": "Prospect has mailbox disconnect problems with their current tool and worries we have the same issue.",
+        "product_area": "outbound-channels",
+        "topics": ["mailbox-disconnects"],
+        "sentiment": "negative",
+        "severity": "medium",
+        "flags": {"bug": false, "feature_request": false, "churn_signal": false}
+      }
+    ]
+  },
+  "tk_0016": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "Reports page times out when I select 'last 6 months'.",
+        "summary": "The reports page times out for a 6-month date range.",
+        "product_area": "sequences",
+        "topics": ["slow-pages"],
+        "sentiment": "negative",
+        "severity": "medium",
+        "flags": {"bug": true, "feature_request": false, "churn_signal": false}
+      }
+    ]
+  },
+  "tk_0018": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "Your API docs don't say which fields are required to create a contact. I keep getting a 400 with no detail.",
+        "summary": "API docs do not list required contact fields and the API returns a 400 error with no detail.",
+        "product_area": "integrations",
+        "topics": ["uncategorized"],
+        "sentiment": "negative",
+        "severity": "medium",
+        "flags": {"bug": true, "feature_request": false, "churn_signal": false}
+      }
+    ]
+  },
+  "call_0007": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "Our last tool only pushed, never pulled, and the data drifted apart.",
+        "summary": "Prospect's CRM data drifted apart with their current tool because sync was one-way only.",
+        "product_area": "integrations",
+        "topics": ["crm-sync-gaps"],
+        "sentiment": "negative",
+        "severity": "medium",
+        "flags": {"bug": false, "feature_request": false, "churn_signal": false}
+      },
+      {
+        "quote": "Custom fields too? We track 'campaign source' on every contact.",
+        "summary": "Prospect needs custom fields in the CRM sync and calls their absence a blocker.",
+        "product_area": "integrations",
+        "topics": ["crm-sync-gaps"],
+        "sentiment": "negative",
+        "severity": "high",
+        "flags": {"bug": false, "feature_request": true, "churn_signal": false}
+      }
+    ]
+  },
+  "slack_1782220440_782484": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "invited users count as seats the moment they accept. Customers see a higher invoice and open a ticket.",
+        "summary": "Customers are surprised by higher invoices because invited users count as seats as soon as they accept.",
+        "product_area": "billing-account",
+        "topics": ["unexpected-invoice"],
+        "sentiment": "negative",
+        "severity": "medium",
+        "flags": {"bug": false, "feature_request": false, "churn_signal": false}
+      }
+    ]
+  },
+  "tk_0019": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "A competitor offers unlimited mailboxes for half your price. Why should we stay?",
+        "summary": "Customer questions staying because a competitor offers unlimited mailboxes for half the price.",
+        "product_area": "billing-account",
+        "topics": ["price-small-teams"],
+        "sentiment": "negative",
+        "severity": "high",
+        "flags": {"bug": false, "feature_request": false, "churn_signal": true}
+      }
+    ]
+  },
+  "tk_0020": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "Profile visits step says 'done' but LinkedIn shows no visits from me.",
+        "summary": "The LinkedIn profile visit step is marked done but no visits actually happen.",
+        "product_area": "outbound-channels",
+        "topics": ["linkedin-steps-skipped"],
+        "sentiment": "negative",
+        "severity": "medium",
+        "flags": {"bug": true, "feature_request": false, "churn_signal": false}
+      }
+    ]
+  },
+  "call_0008": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "The LinkedIn steps changed how we prospect, we book more meetings from LinkedIn than email now.",
+        "summary": "Customer praises LinkedIn steps, which now book more meetings than email.",
+        "product_area": "outbound-channels",
+        "topics": ["uncategorized"],
+        "sentiment": "positive",
+        "severity": "low",
+        "flags": {"bug": false, "feature_request": false, "churn_signal": false}
+      },
+      {
+        "quote": "I need to show my CEO which sequence brings pipeline. Right now I export to a spreadsheet every Friday.",
+        "summary": "Customer needs reporting on which sequence brings pipeline and exports to a spreadsheet every week instead.",
+        "product_area": "sequences",
+        "topics": ["unclear-results"],
+        "sentiment": "negative",
+        "severity": "medium",
+        "flags": {"bug": false, "feature_request": true, "churn_signal": false}
+      },
+      {
+        "quote": "And a manager view. I'm admin just so I can see my team's stats, which isn't ideal.",
+        "summary": "Customer wants a manager role to see team stats without being admin.",
+        "product_area": "billing-account",
+        "topics": ["team-sharing"],
+        "sentiment": "negative",
+        "severity": "low",
+        "flags": {"bug": false, "feature_request": true, "churn_signal": false}
+      }
+    ]
+  },
+  "tk_0021": {
+    "is_noise": true,
+    "noise_reason": "Sales pitch to us, unrelated to the product.",
+    "insights": []
+  },
+  "slack_1782489120_197432": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "Lost a Spanish prospect, our coverage in Spain is too thin for their niche (hotels).",
+        "summary": "A Spanish prospect left after finding too few hotel contacts in Spain.",
+        "product_area": "prospect-database",
+        "topics": ["missing-contacts"],
+        "sentiment": "negative",
+        "severity": "high",
+        "flags": {"bug": false, "feature_request": false, "churn_signal": true}
+      }
+    ]
+  },
+  "tk_0022": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "CRM sync has been running for 6 hours. Is it stuck?",
+        "summary": "A CRM sync has been stuck running for 6 hours.",
+        "product_area": "integrations",
+        "topics": ["crm-sync-gaps"],
+        "sentiment": "negative",
+        "severity": "medium",
+        "flags": {"bug": true, "feature_request": false, "churn_signal": false}
+      }
+    ]
+  },
+  "tk_0023": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "ik zoek marketingbureaus in Nederland met 10 tot 50 medewerkers maar krijg vooral freelancers.",
+        "summary": "Search for Dutch marketing agencies with 10 to 50 employees returns mostly freelancers.",
+        "product_area": "prospect-database",
+        "topics": ["missing-contacts"],
+        "sentiment": "negative",
+        "severity": "medium",
+        "flags": {"bug": false, "feature_request": false, "churn_signal": false}
+      }
+    ]
+  },
+  "tk_0024": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "Same company shows up 3 times with slightly different names (Acmeo, Acmeo BV, ACMEO). Can you merge companies?",
+        "summary": "The same company appears several times under slightly different names and customer asks for a merge option.",
+        "product_area": "prospect-database",
+        "topics": ["duplicate-contacts"],
+        "sentiment": "negative",
+        "severity": "low",
+        "flags": {"bug": false, "feature_request": true, "churn_signal": false}
+      }
+    ]
+  },
+  "tk_0025": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "How do I upload our do-not-contact list? We have 3000 domains to exclude.",
+        "summary": "Customer asks how to upload a do-not-contact list of domains.",
+        "product_area": "prospect-database",
+        "topics": ["opt-out-handling"],
+        "sentiment": "neutral",
+        "severity": "low",
+        "flags": {"bug": false, "feature_request": false, "churn_signal": false}
+      }
+    ]
+  },
+  "tk_0026": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "Mailbox disconnected on Friday, I found out on Wednesday. Why no email or alert?",
+        "summary": "Mailbox disconnected and sending stopped for days without any alert to the user.",
+        "product_area": "outbound-channels",
+        "topics": ["mailbox-disconnects"],
+        "sentiment": "negative",
+        "severity": "high",
+        "flags": {"bug": true, "feature_request": false, "churn_signal": false}
+      }
+    ]
+  },
+  "tk_0027": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "Why is there a charge for 'additional mailbox'? I thought mailboxes were included.",
+        "summary": "Customer was surprised by a charge for an additional mailbox.",
+        "product_area": "billing-account",
+        "topics": ["unexpected-invoice"],
+        "sentiment": "negative",
+        "severity": "medium",
+        "flags": {"bug": false, "feature_request": false, "churn_signal": false}
+      }
+    ]
+  },
+  "tk_0028": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "The {company} variable shows 'Inc.' and 'GmbH' in emails.",
+        "summary": "The company name variable includes legal suffixes like Inc. and GmbH in sent emails.",
+        "product_area": "messaging",
+        "topics": ["variables-break"],
+        "sentiment": "negative",
+        "severity": "low",
+        "flags": {"bug": false, "feature_request": false, "churn_signal": false}
+      }
+    ]
+  },
+  "tk_0029": {
+    "is_noise": false,
+    "noise_reason": null,
+    "insights": [
+      {
+        "quote": "The new two-way sync works really well. Our CRM finally matches what's in the tool.",
+        "summary": "Customer praises the new two-way CRM sync.",
+        "product_area": "integrations",
+        "topics": ["crm-sync-gaps"],
+        "sentiment": "positive",
+        "severity": "low",
+        "flags": {"bug": false, "feature_request": false, "churn_signal": false}
+      }
+    ]
+  }
+}

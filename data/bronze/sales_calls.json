@@ -1,0 +1,1197 @@
+[
+  {
+    "call_id": "call_0001",
+    "title": "Expansion call: Foxglove Recruiting",
+    "account_id": "acc_038",
+    "started_at": "2026-06-02T12:43:00.000Z",
+    "duration_seconds": 1786,
+    "language": "en",
+    "participants": [
+      {
+        "name": "Nadia Peeters",
+        "side": "internal",
+        "role": "Account executive"
+      },
+      {
+        "name": "Hannah Carter",
+        "side": "external",
+        "role": "Customer"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Nadia Peeters",
+        "start_ms": 589000,
+        "text": "You're at 9 seats. Scale would give you rotation, SSO and unlimited AI drafts."
+      },
+      {
+        "speaker": "Hannah Carter",
+        "start_ms": 603059,
+        "text": "The jump from Growth to Scale is huge. We'd use maybe one of those features."
+      },
+      {
+        "speaker": "Hannah Carter",
+        "start_ms": 644966,
+        "text": "If we could buy mailbox rotation as an add-on, we'd do it tomorrow."
+      }
+    ]
+  },
+  {
+    "call_id": "call_0002",
+    "title": "Cancellation call: Tidewater Consulting",
+    "account_id": "acc_001",
+    "started_at": "2026-06-02T16:10:00.000Z",
+    "duration_seconds": 2107,
+    "language": "en",
+    "participants": [
+      {
+        "name": "Marco Silva",
+        "side": "internal",
+        "role": "Account executive"
+      },
+      {
+        "name": "Noah Carter",
+        "side": "external",
+        "role": "Customer"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Marco Silva",
+        "start_ms": 567000,
+        "text": "I saw your cancellation request. Can I ask why?"
+      },
+      {
+        "speaker": "Noah Carter",
+        "start_ms": 597214,
+        "text": "Budget. We're a small team and we cut every tool that isn't core. Outbound isn't working well enough to justify it."
+      },
+      {
+        "speaker": "Marco Silva",
+        "start_ms": 643401,
+        "text": "Is it the results or the price?"
+      },
+      {
+        "speaker": "Noah Carter",
+        "start_ms": 668836,
+        "text": "Both, really. Too many emails in spam, and the price went up at renewal. A cheaper tool that only sends is enough for us now."
+      }
+    ]
+  },
+  {
+    "call_id": "call_0003",
+    "title": "Quarterly review: Saltmarsh Robotics",
+    "account_id": "acc_025",
+    "started_at": "2026-06-02T16:22:00.000Z",
+    "duration_seconds": 1357,
+    "language": "en",
+    "participants": [
+      {
+        "name": "Kevin Dumont",
+        "side": "internal",
+        "role": "Account executive"
+      },
+      {
+        "name": "Olivia Hughes",
+        "side": "external",
+        "role": "Customer"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Kevin Dumont",
+        "start_ms": 554000,
+        "text": "What's your biggest pain right now?"
+      },
+      {
+        "speaker": "Olivia Hughes",
+        "start_ms": 587593,
+        "text": "CRM sync. Every week something is off. Last week, 40 replies didn't log to the CRM so the reps didn't follow up."
+      },
+      {
+        "speaker": "Olivia Hughes",
+        "start_ms": 599622,
+        "text": "And when something fails, I only see a red icon. No reason, no list of what failed."
+      },
+      {
+        "speaker": "Kevin Dumont",
+        "start_ms": 611568,
+        "text": "I'll ask the team for a sync log export."
+      }
+    ]
+  },
+  {
+    "call_id": "call_0004",
+    "title": "Quarterly review: Saltmarsh Robotics",
+    "account_id": "acc_025",
+    "started_at": "2026-06-08T15:30:00.000Z",
+    "duration_seconds": 1745,
+    "language": "en",
+    "participants": [
+      {
+        "name": "Nadia Peeters",
+        "side": "internal",
+        "role": "Account executive"
+      },
+      {
+        "name": "Olivia Hughes",
+        "side": "external",
+        "role": "Customer"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Olivia Hughes",
+        "start_ms": 528000,
+        "text": "Honestly, this quarter was our best. The team runs 12 sequences and the CRM is finally clean."
+      },
+      {
+        "speaker": "Olivia Hughes",
+        "start_ms": 558704,
+        "text": "Only wish: a way to pause a sequence for one contact when they're in an active deal."
+      }
+    ]
+  },
+  {
+    "call_id": "call_0005",
+    "title": "Discovery call: Pebble Legal",
+    "account_id": "acc_003",
+    "started_at": "2026-06-08T15:37:00.000Z",
+    "duration_seconds": 1455,
+    "language": "en",
+    "participants": [
+      {
+        "name": "Ruth Verbeke",
+        "side": "internal",
+        "role": "Account executive"
+      },
+      {
+        "name": "Daniel Patel",
+        "side": "external",
+        "role": "Customer"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Daniel Patel",
+        "start_ms": 479000,
+        "text": "We import lists from events. Same people come back every event. I need the tool to recognize them and not email twice."
+      }
+    ]
+  },
+  {
+    "call_id": "call_0006",
+    "title": "Account call: Saltmarsh Robotics",
+    "account_id": "acc_025",
+    "started_at": "2026-06-19T13:05:00.000Z",
+    "duration_seconds": 1681,
+    "language": "en",
+    "participants": [
+      {
+        "name": "Aisha Benali",
+        "side": "internal",
+        "role": "Account executive"
+      },
+      {
+        "name": "Olivia Hughes",
+        "side": "external",
+        "role": "Customer"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Olivia Hughes",
+        "start_ms": 483000,
+        "text": "The app has gotten slower. Every page is a little wait. My reps complain daily."
+      },
+      {
+        "speaker": "Olivia Hughes",
+        "start_ms": 513025,
+        "text": "Especially sequences with many contacts. Opening one with 5000 people takes forever."
+      }
+    ]
+  },
+  {
+    "call_id": "call_0007",
+    "title": "Product demo: Copperline Robotics",
+    "account_id": "acc_048",
+    "started_at": "2026-06-22T14:07:00.000Z",
+    "duration_seconds": 1025,
+    "language": "en",
+    "participants": [
+      {
+        "name": "Marco Silva",
+        "side": "internal",
+        "role": "Account executive"
+      },
+      {
+        "name": "James Patel",
+        "side": "external",
+        "role": "Customer"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Marco Silva",
+        "start_ms": 549000,
+        "text": "Here you see the sequence builder. You drag steps in, email or LinkedIn."
+      },
+      {
+        "speaker": "James Patel",
+        "start_ms": 580729,
+        "text": "Looks clean. Big question for us: does it sync with our CRM both ways? Our last tool only pushed, never pulled, and the data drifted apart."
+      },
+      {
+        "speaker": "Marco Silva",
+        "start_ms": 606313,
+        "text": "Two-way sync for contacts and activity, yes."
+      },
+      {
+        "speaker": "James Patel",
+        "start_ms": 613674,
+        "text": "Custom fields too? We track 'campaign source' on every contact."
+      },
+      {
+        "speaker": "Marco Silva",
+        "start_ms": 623151,
+        "text": "Custom fields are coming in Q1. Standard fields today."
+      },
+      {
+        "speaker": "James Patel",
+        "start_ms": 633276,
+        "text": "Hm. That's a blocker for our ops team, to be honest."
+      }
+    ]
+  },
+  {
+    "call_id": "call_0008",
+    "title": "Renewal check-in: Redwing Systems",
+    "account_id": "acc_027",
+    "started_at": "2026-06-26T12:48:00.000Z",
+    "duration_seconds": 1395,
+    "language": "en",
+    "participants": [
+      {
+        "name": "Nadia Peeters",
+        "side": "internal",
+        "role": "Account executive"
+      },
+      {
+        "name": "Olivia Carter",
+        "side": "external",
+        "role": "Customer"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Nadia Peeters",
+        "start_ms": 180000,
+        "text": "Anything you'd like us to improve before you renew?"
+      },
+      {
+        "speaker": "Olivia Carter",
+        "start_ms": 212370,
+        "text": "Mostly we're happy. The LinkedIn steps changed how we prospect, we book more meetings from LinkedIn than email now."
+      },
+      {
+        "speaker": "Nadia Peeters",
+        "start_ms": 244971,
+        "text": "Great to hear."
+      },
+      {
+        "speaker": "Olivia Carter",
+        "start_ms": 254017,
+        "text": "One thing: reporting. I need to show my CEO which sequence brings pipeline. Right now I export to a spreadsheet every Friday."
+      },
+      {
+        "speaker": "Olivia Carter",
+        "start_ms": 269453,
+        "text": "And a manager view. I'm admin just so I can see my team's stats, which isn't ideal."
+      }
+    ]
+  },
+  {
+    "call_id": "call_0009",
+    "title": "Discovery call: Cobalt Logistics",
+    "account_id": "acc_015",
+    "started_at": "2026-07-06T07:16:00.000Z",
+    "duration_seconds": 1347,
+    "language": "en",
+    "participants": [
+      {
+        "name": "Nadia Peeters",
+        "side": "internal",
+        "role": "Account executive"
+      },
+      {
+        "name": "Samuel Reyes",
+        "side": "external",
+        "role": "Customer"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Nadia Peeters",
+        "start_ms": 85000,
+        "text": "Which markets do you target?"
+      },
+      {
+        "speaker": "Samuel Reyes",
+        "start_ms": 91479,
+        "text": "Manufacturing in Germany and Austria, mid-size. 200 to 1000 employees."
+      },
+      {
+        "speaker": "Nadia Peeters",
+        "start_ms": 130840,
+        "text": "Our DACH coverage is solid for that size."
+      },
+      {
+        "speaker": "Samuel Reyes",
+        "start_ms": 169449,
+        "text": "We tested two databases already. Both had maybe 60% valid emails. If yours is the same, we don't need it."
+      },
+      {
+        "speaker": "Nadia Peeters",
+        "start_ms": 200467,
+        "text": "We verify emails every 90 days, and you only pay for verified ones."
+      },
+      {
+        "speaker": "Samuel Reyes",
+        "start_ms": 239996,
+        "text": "Then show me a sample of 100 from my market and we'll check them ourselves."
+      }
+    ]
+  },
+  {
+    "call_id": "call_0010",
+    "title": "Product demo: Brightfold Labs",
+    "account_id": "acc_034",
+    "started_at": "2026-07-10T09:53:00.000Z",
+    "duration_seconds": 1112,
+    "language": "en",
+    "participants": [
+      {
+        "name": "Ruth Verbeke",
+        "side": "internal",
+        "role": "Account executive"
+      },
+      {
+        "name": "Priya Walsh",
+        "side": "external",
+        "role": "Customer"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Priya Walsh",
+        "start_ms": 557000,
+        "text": "How do you keep LinkedIn accounts safe? I've read horror stories."
+      },
+      {
+        "speaker": "Ruth Verbeke",
+        "start_ms": 590437,
+        "text": "We cap daily actions and spread them out like a human would."
+      },
+      {
+        "speaker": "Priya Walsh",
+        "start_ms": 616205,
+        "text": "Can I set my own caps? I want to be more careful than your defaults."
+      }
+    ]
+  },
+  {
+    "call_id": "call_0011",
+    "title": "Account call: Ironbark Systems",
+    "account_id": "acc_012",
+    "started_at": "2026-07-13T09:00:00.000Z",
+    "duration_seconds": 1953,
+    "language": "en",
+    "participants": [
+      {
+        "name": "Kevin Dumont",
+        "side": "internal",
+        "role": "Account executive"
+      },
+      {
+        "name": "Hannah Hartley",
+        "side": "external",
+        "role": "Customer"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Hannah Hartley",
+        "start_ms": 415000,
+        "text": "Our new DPO asked how we handle opt-outs across tools. If someone unsubscribes here, it doesn't reach our CRM or newsletter tool."
+      },
+      {
+        "speaker": "Hannah Hartley",
+        "start_ms": 459865,
+        "text": "We need one do-not-contact list that syncs everywhere."
+      }
+    ]
+  },
+  {
+    "call_id": "call_0012",
+    "title": "Kundengespräch: Harbor Finance",
+    "account_id": "acc_084",
+    "started_at": "2026-07-20T07:28:00.000Z",
+    "duration_seconds": 1622,
+    "language": "de",
+    "participants": [
+      {
+        "name": "Ruth Verbeke",
+        "side": "internal",
+        "role": "Account executive"
+      },
+      {
+        "name": "Tobias Becker",
+        "side": "external",
+        "role": "Customer"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Ruth Verbeke",
+        "start_ms": 186000,
+        "text": "Wie läuft es mit dem Tool?"
+      },
+      {
+        "speaker": "Tobias Becker",
+        "start_ms": 206189,
+        "text": "Gut, aber die Rechnungen sind ein Chaos. Jeden Monat ein anderer Betrag, und niemand versteht warum."
+      },
+      {
+        "speaker": "Tobias Becker",
+        "start_ms": 234868,
+        "text": "Unsere Buchhaltung will eine Rechnung pro Monat, nicht drei für Nachkäufe."
+      }
+    ]
+  },
+  {
+    "call_id": "call_0013",
+    "title": "Trial follow-up: Ironbark Consulting",
+    "account_id": "acc_004",
+    "started_at": "2026-07-21T15:27:00.000Z",
+    "duration_seconds": 1943,
+    "language": "en",
+    "participants": [
+      {
+        "name": "Kevin Dumont",
+        "side": "internal",
+        "role": "Account executive"
+      },
+      {
+        "name": "Olivia Fischer",
+        "side": "external",
+        "role": "Customer"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Kevin Dumont",
+        "start_ms": 453000,
+        "text": "Your trial ends Friday. How did it go?"
+      },
+      {
+        "speaker": "Olivia Fischer",
+        "start_ms": 481101,
+        "text": "The sequences are good. But I used all trial credits in two days just testing searches. I couldn't really try the data."
+      },
+      {
+        "speaker": "Olivia Fischer",
+        "start_ms": 527663,
+        "text": "And the paid plan's credits seem low for us. 1000 a month is maybe two campaigns."
+      }
+    ]
+  },
+  {
+    "call_id": "call_0014",
+    "title": "Quarterly review: Copperline Systems",
+    "account_id": "acc_031",
+    "started_at": "2026-07-22T08:04:00.000Z",
+    "duration_seconds": 1685,
+    "language": "en",
+    "participants": [
+      {
+        "name": "Ruth Verbeke",
+        "side": "internal",
+        "role": "Account executive"
+      },
+      {
+        "name": "Amara Patel",
+        "side": "external",
+        "role": "Customer"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Ruth Verbeke",
+        "start_ms": 493000,
+        "text": "Anything about reporting?"
+      },
+      {
+        "speaker": "Amara Patel",
+        "start_ms": 520330,
+        "text": "Open rates are useless since Apple's privacy change. I need replies and meetings per step, not opens."
+      },
+      {
+        "speaker": "Amara Patel",
+        "start_ms": 546447,
+        "text": "And export to our BI tool. A CSV per week isn't a strategy."
+      }
+    ]
+  },
+  {
+    "call_id": "call_0015",
+    "title": "Discovery call: Ironbark Legal",
+    "account_id": "acc_041",
+    "started_at": "2026-07-31T14:23:00.000Z",
+    "duration_seconds": 827,
+    "language": "en",
+    "participants": [
+      {
+        "name": "Marco Silva",
+        "side": "internal",
+        "role": "Account executive"
+      },
+      {
+        "name": "Maya Adeyemi",
+        "side": "external",
+        "role": "Customer"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Marco Silva",
+        "start_ms": 97000,
+        "text": "So tell me how you do outbound today."
+      },
+      {
+        "speaker": "Maya Adeyemi",
+        "start_ms": 136500,
+        "text": "Honestly it's a mess. We have a spreadsheet of leads, we send from Gmail by hand, and follow-ups depend on who remembers."
+      },
+      {
+        "speaker": "Marco Silva",
+        "start_ms": 172238,
+        "text": "And what made you look at tools now?"
+      },
+      {
+        "speaker": "Maya Adeyemi",
+        "start_ms": 207563,
+        "text": "We hired two SDRs. I can't have them copy-pasting all day. The thing I worry about most is spam. A friend's startup burned their main domain with another tool."
+      },
+      {
+        "speaker": "Marco Silva",
+        "start_ms": 229295,
+        "text": "That's a common worry. We recommend a separate sending domain and low daily volumes."
+      },
+      {
+        "speaker": "Maya Adeyemi",
+        "start_ms": 250681,
+        "text": "Okay. And price matters, we're 8 people. If it's more than a hundred per seat it's a hard sell to my co-founder."
+      }
+    ]
+  },
+  {
+    "call_id": "call_0016",
+    "title": "Onboarding call: Ironbark Consulting",
+    "account_id": "acc_004",
+    "started_at": "2026-08-04T15:43:00.000Z",
+    "duration_seconds": 1722,
+    "language": "en",
+    "participants": [
+      {
+        "name": "Kevin Dumont",
+        "side": "internal",
+        "role": "Account executive"
+      },
+      {
+        "name": "Olivia Fischer",
+        "side": "external",
+        "role": "Customer"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Kevin Dumont",
+        "start_ms": 211000,
+        "text": "Let's connect your mailbox first."
+      },
+      {
+        "speaker": "Olivia Fischer",
+        "start_ms": 239983,
+        "text": "I tried yesterday, it asked for admin approval and I'm not admin. I gave up."
+      },
+      {
+        "speaker": "Kevin Dumont",
+        "start_ms": 253238,
+        "text": "Your IT admin needs to approve once. I'll send them the link."
+      },
+      {
+        "speaker": "Olivia Fischer",
+        "start_ms": 295382,
+        "text": "Then the import. My CSV has first and last name in one column, is that a problem?"
+      },
+      {
+        "speaker": "Kevin Dumont",
+        "start_ms": 313183,
+        "text": "Yes, you'll need to split it, otherwise first-name variables will show the full name."
+      },
+      {
+        "speaker": "Olivia Fischer",
+        "start_ms": 350002,
+        "text": "Would be nice if the import split it for me."
+      }
+    ]
+  },
+  {
+    "call_id": "call_0017",
+    "title": "Cancellation call: Velvet Logistics",
+    "account_id": "acc_002",
+    "started_at": "2026-08-12T16:34:00.000Z",
+    "duration_seconds": 1008,
+    "language": "en",
+    "participants": [
+      {
+        "name": "Aisha Benali",
+        "side": "internal",
+        "role": "Account executive"
+      },
+      {
+        "name": "Noah Hughes",
+        "side": "external",
+        "role": "Customer"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Aisha Benali",
+        "start_ms": 244000,
+        "text": "What would have made you stay?"
+      },
+      {
+        "speaker": "Noah Hughes",
+        "start_ms": 277550,
+        "text": "Two of us got LinkedIn restrictions in the same month. That's our main channel. We can't take that risk again."
+      },
+      {
+        "speaker": "Noah Hughes",
+        "start_ms": 298590,
+        "text": "The tool should have slowed down by itself when LinkedIn started warning us."
+      }
+    ]
+  },
+  {
+    "call_id": "call_0018",
+    "title": "Account call: Ivory Labs",
+    "account_id": "acc_006",
+    "started_at": "2026-08-27T07:44:00.000Z",
+    "duration_seconds": 1751,
+    "language": "en",
+    "participants": [
+      {
+        "name": "Ruth Verbeke",
+        "side": "internal",
+        "role": "Account executive"
+      },
+      {
+        "name": "Noah Okafor",
+        "side": "external",
+        "role": "Customer"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Ruth Verbeke",
+        "start_ms": 275000,
+        "text": "Have you tried the new AI writer?"
+      },
+      {
+        "speaker": "Noah Okafor",
+        "start_ms": 302445,
+        "text": "Once. It wrote a nice email, but in a voice nobody on our team has. Very American and very excited."
+      },
+      {
+        "speaker": "Noah Okafor",
+        "start_ms": 335109,
+        "text": "We sell to Belgian accountants. They want short and polite, not 'Hey there!'."
+      }
+    ]
+  },
+  {
+    "call_id": "call_0019",
+    "title": "Product demo: Ironbark Legal",
+    "account_id": "acc_041",
+    "started_at": "2026-09-08T12:37:00.000Z",
+    "duration_seconds": 1375,
+    "language": "en",
+    "participants": [
+      {
+        "name": "Kevin Dumont",
+        "side": "internal",
+        "role": "Account executive"
+      },
+      {
+        "name": "Maya Adeyemi",
+        "side": "external",
+        "role": "Customer"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Maya Adeyemi",
+        "start_ms": 450000,
+        "text": "Before we go further: where is the data stored, and can we get single sign-on?"
+      },
+      {
+        "speaker": "Kevin Dumont",
+        "start_ms": 483862,
+        "text": "Data is stored in the EU. SSO is on the Scale plan."
+      },
+      {
+        "speaker": "Maya Adeyemi",
+        "start_ms": 505171,
+        "text": "Okay. And permissions. Our SDRs shouldn't be able to export the whole database."
+      },
+      {
+        "speaker": "Kevin Dumont",
+        "start_ms": 529836,
+        "text": "Today members can export. Granular roles are on the roadmap."
+      },
+      {
+        "speaker": "Maya Adeyemi",
+        "start_ms": 548790,
+        "text": "That's important for us. Our security team will ask."
+      }
+    ]
+  },
+  {
+    "call_id": "call_0020",
+    "title": "Renewal check-in: Velvet Logistics",
+    "account_id": "acc_002",
+    "started_at": "2026-09-15T15:39:00.000Z",
+    "duration_seconds": 910,
+    "language": "en",
+    "participants": [
+      {
+        "name": "Ruth Verbeke",
+        "side": "internal",
+        "role": "Account executive"
+      },
+      {
+        "name": "Noah Hughes",
+        "side": "external",
+        "role": "Customer"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Ruth Verbeke",
+        "start_ms": 180000,
+        "text": "Your renewal is next month. How is it going?"
+      },
+      {
+        "speaker": "Noah Hughes",
+        "start_ms": 187225,
+        "text": "Not great. Since the summer our reply rate halved. We think most emails go to spam."
+      },
+      {
+        "speaker": "Ruth Verbeke",
+        "start_ms": 212704,
+        "text": "Did you run the placement test?"
+      },
+      {
+        "speaker": "Noah Hughes",
+        "start_ms": 238262,
+        "text": "Yes, 70% spam at Gmail. We followed your guide, set up the DNS, lowered volumes. Still bad. My boss is asking why we pay for this."
+      },
+      {
+        "speaker": "Ruth Verbeke",
+        "start_ms": 265061,
+        "text": "Let me get our deliverability specialist on a call this week."
+      },
+      {
+        "speaker": "Noah Hughes",
+        "start_ms": 282760,
+        "text": "Please do, because right now we're not renewing."
+      }
+    ]
+  },
+  {
+    "call_id": "call_0021",
+    "title": "Account call: Copperline Systems",
+    "account_id": "acc_031",
+    "started_at": "2026-09-28T14:07:00.000Z",
+    "duration_seconds": 1469,
+    "language": "en",
+    "participants": [
+      {
+        "name": "Nadia Peeters",
+        "side": "internal",
+        "role": "Account executive"
+      },
+      {
+        "name": "Amara Adeyemi",
+        "side": "external",
+        "role": "Customer"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Nadia Peeters",
+        "start_ms": 428000,
+        "text": "You've been using the AI writer for a month. Thoughts?"
+      },
+      {
+        "speaker": "Amara Adeyemi",
+        "start_ms": 457713,
+        "text": "Mixed. For the first email it's decent. For follow-ups it repeats the first email in different words, which prospects notice."
+      },
+      {
+        "speaker": "Amara Adeyemi",
+        "start_ms": 482225,
+        "text": "Also it doesn't know our product. It writes about 'streamlining workflows' and we sell forklifts."
+      },
+      {
+        "speaker": "Nadia Peeters",
+        "start_ms": 524803,
+        "text": "You can add a product description in the writer settings."
+      },
+      {
+        "speaker": "Amara Adeyemi",
+        "start_ms": 556402,
+        "text": "I didn't know that. That should be part of setup, not hidden."
+      }
+    ]
+  },
+  {
+    "call_id": "call_0022",
+    "title": "Discovery call: Pebble Legal",
+    "account_id": "acc_003",
+    "started_at": "2026-09-28T15:50:00.000Z",
+    "duration_seconds": 573,
+    "language": "en",
+    "participants": [
+      {
+        "name": "Marco Silva",
+        "side": "internal",
+        "role": "Account executive"
+      },
+      {
+        "name": "James Lindqvist",
+        "side": "external",
+        "role": "Customer"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "James Lindqvist",
+        "start_ms": 96000,
+        "text": "Our current tool keeps sending follow-ups after people reply from their phone. Different email alias, so it isn't detected."
+      },
+      {
+        "speaker": "James Lindqvist",
+        "start_ms": 111602,
+        "text": "We had a prospect reply 'stop emailing me' and get two more. That's the reason we're looking."
+      },
+      {
+        "speaker": "Marco Silva",
+        "start_ms": 128149,
+        "text": "We match replies on the thread, not only the address, so aliases are covered."
+      }
+    ]
+  },
+  {
+    "call_id": "call_0023",
+    "title": "Account call: Northgate Software",
+    "account_id": "acc_022",
+    "started_at": "2026-09-30T15:22:00.000Z",
+    "duration_seconds": 1682,
+    "language": "en",
+    "participants": [
+      {
+        "name": "Marco Silva",
+        "side": "internal",
+        "role": "Account executive"
+      },
+      {
+        "name": "Leo Adeyemi",
+        "side": "external",
+        "role": "Customer"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Marco Silva",
+        "start_ms": 579000,
+        "text": "How is the team finding the AI writer?"
+      },
+      {
+        "speaker": "Leo Adeyemi",
+        "start_ms": 595691,
+        "text": "The juniors love it. They used to stare at a blank page. Now they edit a draft and send."
+      },
+      {
+        "speaker": "Leo Adeyemi",
+        "start_ms": 627989,
+        "text": "My only ask: let me save our own examples so it learns our style. Right now every draft starts from zero."
+      }
+    ]
+  },
+  {
+    "call_id": "call_0024",
+    "title": "Account call: Ivory Labs",
+    "account_id": "acc_006",
+    "started_at": "2026-10-22T10:32:00.000Z",
+    "duration_seconds": 1730,
+    "language": "en",
+    "participants": [
+      {
+        "name": "Ruth Verbeke",
+        "side": "internal",
+        "role": "Account executive"
+      },
+      {
+        "name": "Noah Okafor",
+        "side": "external",
+        "role": "Customer"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Noah Okafor",
+        "start_ms": 465000,
+        "text": "Deliverability is our number one problem now. More than data, more than anything."
+      },
+      {
+        "speaker": "Noah Okafor",
+        "start_ms": 504886,
+        "text": "We'd pay extra for a proper inbox placement report per mailbox, every week."
+      }
+    ]
+  },
+  {
+    "call_id": "call_0025",
+    "title": "Win-back call: Velvet Logistics",
+    "account_id": "acc_002",
+    "started_at": "2026-10-29T07:24:00.000Z",
+    "duration_seconds": 1829,
+    "language": "en",
+    "participants": [
+      {
+        "name": "Marco Silva",
+        "side": "internal",
+        "role": "Account executive"
+      },
+      {
+        "name": "Noah Hughes",
+        "side": "external",
+        "role": "Customer"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Marco Silva",
+        "start_ms": 347000,
+        "text": "You left us in the spring. What would bring you back?"
+      },
+      {
+        "speaker": "Noah Hughes",
+        "start_ms": 362652,
+        "text": "The disconnects. We left because our mailboxes dropped every week."
+      },
+      {
+        "speaker": "Marco Silva",
+        "start_ms": 376202,
+        "text": "That was fixed in September."
+      },
+      {
+        "speaker": "Noah Hughes",
+        "start_ms": 398891,
+        "text": "Good to know. And if the price for small teams changed, we'd look again."
+      }
+    ]
+  },
+  {
+    "call_id": "call_0026",
+    "title": "Discovery call: Ironbark Legal",
+    "account_id": "acc_041",
+    "started_at": "2026-11-03T10:15:00.000Z",
+    "duration_seconds": 887,
+    "language": "en",
+    "participants": [
+      {
+        "name": "Kevin Dumont",
+        "side": "internal",
+        "role": "Account executive"
+      },
+      {
+        "name": "Maya Adeyemi",
+        "side": "external",
+        "role": "Customer"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Maya Adeyemi",
+        "start_ms": 154000,
+        "text": "We have 25 reps. Main problem: two reps contacting the same account. It looks unprofessional."
+      },
+      {
+        "speaker": "Maya Adeyemi",
+        "start_ms": 189066,
+        "text": "And we need territory rules. Belgium for this rep, Netherlands for that one."
+      }
+    ]
+  },
+  {
+    "call_id": "call_0027",
+    "title": "Quarterly review: Tidewater Consulting",
+    "account_id": "acc_001",
+    "started_at": "2026-11-03T14:19:00.000Z",
+    "duration_seconds": 1365,
+    "language": "en",
+    "participants": [
+      {
+        "name": "Ruth Verbeke",
+        "side": "internal",
+        "role": "Account executive"
+      },
+      {
+        "name": "Noah Carter",
+        "side": "external",
+        "role": "Customer"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Noah Carter",
+        "start_ms": 70000,
+        "text": "Since October, Outlook recipients basically never see our emails. Gmail is a bit better."
+      },
+      {
+        "speaker": "Noah Carter",
+        "start_ms": 114329,
+        "text": "My reps are losing faith in outbound. If this continues, we'll cut the budget next year."
+      }
+    ]
+  },
+  {
+    "call_id": "call_0028",
+    "title": "Appel découverte: Foxglove Finance",
+    "account_id": "acc_058",
+    "started_at": "2026-11-12T08:05:00.000Z",
+    "duration_seconds": 1325,
+    "language": "fr",
+    "participants": [
+      {
+        "name": "Aisha Benali",
+        "side": "internal",
+        "role": "Account executive"
+      },
+      {
+        "name": "Thomas Rousseau",
+        "side": "external",
+        "role": "Customer"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Aisha Benali",
+        "start_ms": 161000,
+        "text": "Vous utilisez quel outil aujourd'hui ?"
+      },
+      {
+        "speaker": "Thomas Rousseau",
+        "start_ms": 189875,
+        "text": "Un concurrent, mais nos boîtes mail se déconnectent tout le temps. On perd des journées d'envoi."
+      },
+      {
+        "speaker": "Aisha Benali",
+        "start_ms": 229683,
+        "text": "Chez nous, la connexion est stable depuis notre mise à jour de septembre."
+      },
+      {
+        "speaker": "Thomas Rousseau",
+        "start_ms": 274756,
+        "text": "Et la base de données, elle couvre bien la France ? Les PME surtout."
+      },
+      {
+        "speaker": "Aisha Benali",
+        "start_ms": 309548,
+        "text": "Oui, la France est bien couverte."
+      }
+    ]
+  },
+  {
+    "call_id": "call_0029",
+    "title": "Llamada de seguimiento: Foxglove Health",
+    "account_id": "acc_090",
+    "started_at": "2026-11-19T14:46:00.000Z",
+    "duration_seconds": 1440,
+    "language": "es",
+    "participants": [
+      {
+        "name": "Kevin Dumont",
+        "side": "internal",
+        "role": "Account executive"
+      },
+      {
+        "name": "Lucía Torres",
+        "side": "external",
+        "role": "Customer"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Kevin Dumont",
+        "start_ms": 440000,
+        "text": "¿Cómo va el equipo con las secuencias?"
+      },
+      {
+        "speaker": "Lucía Torres",
+        "start_ms": 464232,
+        "text": "Bien, pero varias personas recibieron un seguimiento después de responder. Nos da mala imagen."
+      }
+    ]
+  },
+  {
+    "call_id": "call_0030",
+    "title": "Kennismakingsgesprek: Keystone Partners",
+    "account_id": "acc_069",
+    "started_at": "2026-11-25T16:27:00.000Z",
+    "duration_seconds": 830,
+    "language": "nl",
+    "participants": [
+      {
+        "name": "Nadia Peeters",
+        "side": "internal",
+        "role": "Account executive"
+      },
+      {
+        "name": "Pieter Peeters",
+        "side": "external",
+        "role": "Customer"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Nadia Peeters",
+        "start_ms": 137000,
+        "text": "Wat is jullie grootste uitdaging met outbound?"
+      },
+      {
+        "speaker": "Pieter Peeters",
+        "start_ms": 173582,
+        "text": "We krijgen bijna geen antwoorden. Volgens mij komen onze mails in de spam."
+      },
+      {
+        "speaker": "Pieter Peeters",
+        "start_ms": 201711,
+        "text": "En we willen LinkedIn en e-mail in één flow, nu doen we dat in twee tools."
+      }
+    ]
+  }
+]

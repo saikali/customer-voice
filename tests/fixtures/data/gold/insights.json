@@ -1,0 +1,1639 @@
+[
+ {
+  "id": "call_0001#1",
+  "conversation_id": "call_0001",
+  "source": "sales_call",
+  "account_id": "acc_038",
+  "occurred_at": "2026-06-02T12:43:00.000Z",
+  "quote": "The jump from Growth to Scale is huge. We'd use maybe one of those features.",
+  "summary": "Test fixture summary.",
+  "product_area": "billing-account",
+  "topics": [
+   "price-small-teams"
+  ],
+  "sentiment": "negative",
+  "severity": "medium",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "call_0001#2",
+  "conversation_id": "call_0001",
+  "source": "sales_call",
+  "account_id": "acc_038",
+  "occurred_at": "2026-06-02T12:43:00.000Z",
+  "quote": "If we could buy mailbox rotation as an add-on, we'd do it tomorrow.",
+  "summary": "Test fixture summary.",
+  "product_area": "billing-account",
+  "topics": [
+   "price-small-teams",
+   "emails-in-spam"
+  ],
+  "sentiment": "negative",
+  "severity": "medium",
+  "flags": {
+   "bug": false,
+   "feature_request": true,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "call_0002#1",
+  "conversation_id": "call_0002",
+  "source": "sales_call",
+  "account_id": "acc_001",
+  "occurred_at": "2026-06-02T16:10:00.000Z",
+  "quote": "We're a small team and we cut every tool that isn't core. Outbound isn't working well enough to justify it.",
+  "summary": "Test fixture summary.",
+  "product_area": "billing-account",
+  "topics": [
+   "price-small-teams"
+  ],
+  "sentiment": "negative",
+  "severity": "high",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": true
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "call_0002#2",
+  "conversation_id": "call_0002",
+  "source": "sales_call",
+  "account_id": "acc_001",
+  "occurred_at": "2026-06-02T16:10:00.000Z",
+  "quote": "Too many emails in spam, and the price went up at renewal. A cheaper tool that only sends is enough for us now.",
+  "summary": "Test fixture summary.",
+  "product_area": "outbound-channels",
+  "topics": [
+   "emails-in-spam",
+   "price-small-teams"
+  ],
+  "sentiment": "negative",
+  "severity": "high",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": true
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0003#1",
+  "conversation_id": "tk_0003",
+  "source": "support_ticket",
+  "account_id": "acc_042",
+  "occurred_at": "2026-06-06T08:40:00.000Z",
+  "quote": "My custom field 'last_event' doesn't show up in the variable list. I created it yesterday.",
+  "summary": "Test fixture summary.",
+  "product_area": "messaging",
+  "topics": [
+   "variables-break"
+  ],
+  "sentiment": "negative",
+  "severity": "low",
+  "flags": {
+   "bug": true,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0006#1",
+  "conversation_id": "tk_0006",
+  "source": "support_ticket",
+  "account_id": "acc_053",
+  "occurred_at": "2026-06-10T16:12:00.000Z",
+  "quote": "Can replies be sorted automatically into interested / not now / not interested? We get 60 a day.",
+  "summary": "Test fixture summary.",
+  "product_area": "messaging",
+  "topics": [
+   "replies-not-detected"
+  ],
+  "sentiment": "neutral",
+  "severity": "low",
+  "flags": {
+   "bug": false,
+   "feature_request": true,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0010#1",
+  "conversation_id": "tk_0010",
+  "source": "support_ticket",
+  "account_id": "acc_048",
+  "occurred_at": "2026-06-15T09:19:00.000Z",
+  "quote": "Connection request notes get cut at 200 characters but your editor allows 300. Mine went out cut mid-sentence.",
+  "summary": "Test fixture summary.",
+  "product_area": "outbound-channels",
+  "topics": [
+   "linkedin-steps-skipped",
+   "variables-break"
+  ],
+  "sentiment": "negative",
+  "severity": "medium",
+  "flags": {
+   "bug": true,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0016#1",
+  "conversation_id": "tk_0016",
+  "source": "support_ticket",
+  "account_id": "acc_017",
+  "occurred_at": "2026-06-20T07:13:00.000Z",
+  "quote": "Reports page times out when I select 'last 6 months'.",
+  "summary": "Test fixture summary.",
+  "product_area": "sequences",
+  "topics": [
+   "slow-pages",
+   "unclear-results"
+  ],
+  "sentiment": "negative",
+  "severity": "medium",
+  "flags": {
+   "bug": true,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0019#1",
+  "conversation_id": "tk_0019",
+  "source": "support_ticket",
+  "account_id": "acc_010",
+  "occurred_at": "2026-06-25T13:39:00.000Z",
+  "quote": "A competitor offers unlimited mailboxes for half your price. Why should we stay?",
+  "summary": "Test fixture summary.",
+  "product_area": "billing-account",
+  "topics": [
+   "price-small-teams"
+  ],
+  "sentiment": "negative",
+  "severity": "high",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": true
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0022#1",
+  "conversation_id": "tk_0022",
+  "source": "support_ticket",
+  "account_id": "acc_021",
+  "occurred_at": "2026-07-02T07:24:00.000Z",
+  "quote": "CRM sync has been running for 6 hours. Is it stuck?",
+  "summary": "Test fixture summary.",
+  "product_area": "integrations",
+  "topics": [
+   "slow-pages",
+   "crm-sync-gaps"
+  ],
+  "sentiment": "negative",
+  "severity": "medium",
+  "flags": {
+   "bug": true,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0027#1",
+  "conversation_id": "tk_0027",
+  "source": "support_ticket",
+  "account_id": "acc_018",
+  "occurred_at": "2026-07-04T11:18:00.000Z",
+  "quote": "Why is there a charge for 'additional mailbox'? I thought mailboxes were included.",
+  "summary": "Test fixture summary.",
+  "product_area": "billing-account",
+  "topics": [
+   "unexpected-invoice"
+  ],
+  "sentiment": "negative",
+  "severity": "medium",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0031#1",
+  "conversation_id": "tk_0031",
+  "source": "support_ticket",
+  "account_id": "acc_041",
+  "occurred_at": "2026-07-06T16:52:00.000Z",
+  "quote": "My new domain goes straight to spam and I don't know where to start.",
+  "summary": "Test fixture summary.",
+  "product_area": "outbound-channels",
+  "topics": [
+   "emails-in-spam",
+   "slow-first-setup"
+  ],
+  "sentiment": "negative",
+  "severity": "high",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0031#2",
+  "conversation_id": "tk_0031",
+  "source": "support_ticket",
+  "account_id": "acc_041",
+  "occurred_at": "2026-07-06T16:52:00.000Z",
+  "quote": "Every other tool has it. Please add it.",
+  "summary": "Test fixture summary.",
+  "product_area": "outbound-channels",
+  "topics": [
+   "emails-in-spam"
+  ],
+  "sentiment": "negative",
+  "severity": "medium",
+  "flags": {
+   "bug": false,
+   "feature_request": true,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "call_0010#1",
+  "conversation_id": "call_0010",
+  "source": "sales_call",
+  "account_id": "acc_034",
+  "occurred_at": "2026-07-10T09:53:00.000Z",
+  "quote": "How do you keep LinkedIn accounts safe? I've read horror stories.",
+  "summary": "Test fixture summary.",
+  "product_area": "outbound-channels",
+  "topics": [
+   "linkedin-restricted"
+  ],
+  "sentiment": "neutral",
+  "severity": "medium",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "call_0010#2",
+  "conversation_id": "call_0010",
+  "source": "sales_call",
+  "account_id": "acc_034",
+  "occurred_at": "2026-07-10T09:53:00.000Z",
+  "quote": "Can I set my own caps? I want to be more careful than your defaults.",
+  "summary": "Test fixture summary.",
+  "product_area": "outbound-channels",
+  "topics": [
+   "linkedin-restricted"
+  ],
+  "sentiment": "negative",
+  "severity": "low",
+  "flags": {
+   "bug": false,
+   "feature_request": true,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0039#1",
+  "conversation_id": "tk_0039",
+  "source": "support_ticket",
+  "account_id": "acc_086",
+  "occurred_at": "2026-07-15T11:22:00.000Z",
+  "quote": "Mi buzón se desconecta cada día.",
+  "summary": "Test fixture summary.",
+  "product_area": "outbound-channels",
+  "topics": [
+   "mailbox-disconnects"
+  ],
+  "sentiment": "negative",
+  "severity": "medium",
+  "flags": {
+   "bug": true,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0043#1",
+  "conversation_id": "tk_0043",
+  "source": "support_ticket",
+  "account_id": "acc_042",
+  "occurred_at": "2026-07-20T09:47:00.000Z",
+  "quote": "Webhook for 'reply received' stopped firing yesterday.",
+  "summary": "Test fixture summary.",
+  "product_area": "integrations",
+  "topics": [
+   "slow-pages"
+  ],
+  "sentiment": "negative",
+  "severity": "medium",
+  "flags": {
+   "bug": true,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "call_0014#1",
+  "conversation_id": "call_0014",
+  "source": "sales_call",
+  "account_id": "acc_031",
+  "occurred_at": "2026-07-22T08:04:00.000Z",
+  "quote": "Open rates are useless since Apple's privacy change. I need replies and meetings per step, not opens.",
+  "summary": "Test fixture summary.",
+  "product_area": "sequences",
+  "topics": [
+   "unclear-results"
+  ],
+  "sentiment": "negative",
+  "severity": "medium",
+  "flags": {
+   "bug": false,
+   "feature_request": true,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "call_0014#2",
+  "conversation_id": "call_0014",
+  "source": "sales_call",
+  "account_id": "acc_031",
+  "occurred_at": "2026-07-22T08:04:00.000Z",
+  "quote": "export to our BI tool. A CSV per week isn't a strategy.",
+  "summary": "Test fixture summary.",
+  "product_area": "integrations",
+  "topics": [
+   "unclear-results"
+  ],
+  "sentiment": "negative",
+  "severity": "low",
+  "flags": {
+   "bug": false,
+   "feature_request": true,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0050#1",
+  "conversation_id": "tk_0050",
+  "source": "support_ticket",
+  "account_id": "acc_009",
+  "occurred_at": "2026-07-28T13:58:00.000Z",
+  "quote": "How are credits counted? I revealed 50 emails and 120 credits are gone.",
+  "summary": "Test fixture summary.",
+  "product_area": "billing-account",
+  "topics": [
+   "credits-run-out"
+  ],
+  "sentiment": "negative",
+  "severity": "medium",
+  "flags": {
+   "bug": true,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0050#2",
+  "conversation_id": "tk_0050",
+  "source": "support_ticket",
+  "account_id": "acc_009",
+  "occurred_at": "2026-07-28T13:58:00.000Z",
+  "quote": "That should be much clearer before I click",
+  "summary": "Test fixture summary.",
+  "product_area": "billing-account",
+  "topics": [
+   "credits-run-out"
+  ],
+  "sentiment": "negative",
+  "severity": "low",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "call_0015#1",
+  "conversation_id": "call_0015",
+  "source": "sales_call",
+  "account_id": "acc_041",
+  "occurred_at": "2026-07-31T14:23:00.000Z",
+  "quote": "We have a spreadsheet of leads, we send from Gmail by hand, and follow-ups depend on who remembers.",
+  "summary": "Test fixture summary.",
+  "product_area": "sequences",
+  "topics": [
+   "slow-first-setup"
+  ],
+  "sentiment": "neutral",
+  "severity": "low",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "call_0015#2",
+  "conversation_id": "call_0015",
+  "source": "sales_call",
+  "account_id": "acc_041",
+  "occurred_at": "2026-07-31T14:23:00.000Z",
+  "quote": "The thing I worry about most is spam. A friend's startup burned their main domain with another tool.",
+  "summary": "Test fixture summary.",
+  "product_area": "outbound-channels",
+  "topics": [
+   "emails-in-spam"
+  ],
+  "sentiment": "negative",
+  "severity": "medium",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "call_0015#3",
+  "conversation_id": "call_0015",
+  "source": "sales_call",
+  "account_id": "acc_041",
+  "occurred_at": "2026-07-31T14:23:00.000Z",
+  "quote": "we're 8 people. If it's more than a hundred per seat it's a hard sell to my co-founder.",
+  "summary": "Test fixture summary.",
+  "product_area": "billing-account",
+  "topics": [
+   "price-small-teams"
+  ],
+  "sentiment": "negative",
+  "severity": "medium",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0055#1",
+  "conversation_id": "tk_0055",
+  "source": "support_ticket",
+  "account_id": "acc_008",
+  "occurred_at": "2026-08-02T16:11:00.000Z",
+  "quote": "Reply rate is zero because nothing reaches the inbox. Tried everything in your guide.",
+  "summary": "Test fixture summary.",
+  "product_area": "outbound-channels",
+  "topics": [
+   "emails-in-spam"
+  ],
+  "sentiment": "negative",
+  "severity": "high",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": true
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0059#1",
+  "conversation_id": "tk_0059",
+  "source": "support_ticket",
+  "account_id": "acc_042",
+  "occurred_at": "2026-08-04T12:30:00.000Z",
+  "quote": "Can't find any contacts at companies under 10 people. Is the database only for bigger companies?",
+  "summary": "Test fixture summary.",
+  "product_area": "prospect-database",
+  "topics": [
+   "missing-contacts"
+  ],
+  "sentiment": "negative",
+  "severity": "medium",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "slack_1785929940_654441#1",
+  "conversation_id": "slack_1785929940_654441",
+  "source": "internal_discussion",
+  "account_id": "acc_054",
+  "occurred_at": "2026-08-05T11:39:00.654Z",
+  "quote": "Customer thought 'enrich list' was free because 'search' is. Burned 800 credits on day one.",
+  "summary": "Test fixture summary.",
+  "product_area": "prospect-database",
+  "topics": [
+   "credits-run-out"
+  ],
+  "sentiment": "negative",
+  "severity": "high",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "call_0017#1",
+  "conversation_id": "call_0017",
+  "source": "sales_call",
+  "account_id": "acc_002",
+  "occurred_at": "2026-08-12T16:34:00.000Z",
+  "quote": "Two of us got LinkedIn restrictions in the same month. That's our main channel. We can't take that risk again.",
+  "summary": "Test fixture summary.",
+  "product_area": "outbound-channels",
+  "topics": [
+   "linkedin-restricted"
+  ],
+  "sentiment": "negative",
+  "severity": "high",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": true
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "call_0017#2",
+  "conversation_id": "call_0017",
+  "source": "sales_call",
+  "account_id": "acc_002",
+  "occurred_at": "2026-08-12T16:34:00.000Z",
+  "quote": "The tool should have slowed down by itself when LinkedIn started warning us.",
+  "summary": "Test fixture summary.",
+  "product_area": "outbound-channels",
+  "topics": [
+   "linkedin-restricted"
+  ],
+  "sentiment": "negative",
+  "severity": "medium",
+  "flags": {
+   "bug": false,
+   "feature_request": true,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "slack_1786964460_352280#1",
+  "conversation_id": "slack_1786964460_352280",
+  "source": "internal_discussion",
+  "account_id": "acc_002",
+  "occurred_at": "2026-08-17T11:01:00.352Z",
+  "quote": "'AI emails hurt our reply rate, went back to writing by hand, don't need the plan anymore'",
+  "summary": "Test fixture summary.",
+  "product_area": "messaging",
+  "topics": [
+   "ai-drafts-generic"
+  ],
+  "sentiment": "negative",
+  "severity": "high",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": true
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0073#1",
+  "conversation_id": "tk_0073",
+  "source": "support_ticket",
+  "account_id": "acc_029",
+  "occurred_at": "2026-08-20T07:04:00.000Z",
+  "quote": "Login link in the email expired before I clicked it. Third time today.",
+  "summary": "Test fixture summary.",
+  "product_area": "billing-account",
+  "topics": [
+   "uncategorized"
+  ],
+  "sentiment": "negative",
+  "severity": "low",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0078#1",
+  "conversation_id": "tk_0078",
+  "source": "support_ticket",
+  "account_id": "acc_074",
+  "occurred_at": "2026-08-23T08:23:00.000Z",
+  "quote": "Iemand heeft zich afgemeld maar kreeg toch nog een mail. Hoe kan dat?",
+  "summary": "Test fixture summary.",
+  "product_area": "sequences",
+  "topics": [
+   "opt-out-handling"
+  ],
+  "sentiment": "negative",
+  "severity": "high",
+  "flags": {
+   "bug": true,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0081#1",
+  "conversation_id": "tk_0081",
+  "source": "support_ticket",
+  "account_id": "acc_088",
+  "occurred_at": "2026-08-24T14:35:00.000Z",
+  "quote": "Todos nuestros correos van a spam desde hace un mes.",
+  "summary": "Test fixture summary.",
+  "product_area": "outbound-channels",
+  "topics": [
+   "emails-in-spam"
+  ],
+  "sentiment": "negative",
+  "severity": "high",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0082#1",
+  "conversation_id": "tk_0082",
+  "source": "support_ticket",
+  "account_id": "acc_012",
+  "occurred_at": "2026-08-29T09:55:00.000Z",
+  "quote": "The contact says 'verified' but the email bounced the next day.",
+  "summary": "Test fixture summary.",
+  "product_area": "prospect-database",
+  "topics": [
+   "bouncing-emails"
+  ],
+  "sentiment": "negative",
+  "severity": "medium",
+  "flags": {
+   "bug": true,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0086#1",
+  "conversation_id": "tk_0086",
+  "source": "support_ticket",
+  "account_id": "acc_004",
+  "occurred_at": "2026-09-02T09:01:00.000Z",
+  "quote": "I can't search my inbox by company name, only by person.",
+  "summary": "Test fixture summary.",
+  "product_area": "messaging",
+  "topics": [
+   "replies-not-detected"
+  ],
+  "sentiment": "negative",
+  "severity": "low",
+  "flags": {
+   "bug": false,
+   "feature_request": true,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0090#1",
+  "conversation_id": "tk_0090",
+  "source": "support_ticket",
+  "account_id": "acc_011",
+  "occurred_at": "2026-09-05T10:44:00.000Z",
+  "quote": "Does adding a link in the first email send it to spam?",
+  "summary": "Test fixture summary.",
+  "product_area": "outbound-channels",
+  "topics": [
+   "emails-in-spam"
+  ],
+  "sentiment": "neutral",
+  "severity": "low",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "slack_1788886500_991861#1",
+  "conversation_id": "slack_1788886500_991861",
+  "source": "internal_discussion",
+  "account_id": "acc_018",
+  "occurred_at": "2026-09-08T16:55:00.991Z",
+  "quote": "Founders keep saying Starter is too expensive for one person. Lost 4 trials to cheaper tools this month.",
+  "summary": "Test fixture summary.",
+  "product_area": "billing-account",
+  "topics": [
+   "price-small-teams"
+  ],
+  "sentiment": "negative",
+  "severity": "high",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": true
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0094#1",
+  "conversation_id": "tk_0094",
+  "source": "support_ticket",
+  "account_id": "acc_071",
+  "occurred_at": "2026-09-12T13:09:00.000Z",
+  "quote": "Al onze mails komen in de spam terecht. Hebben jullie een test om te zien waarom?",
+  "summary": "Test fixture summary.",
+  "product_area": "outbound-channels",
+  "topics": [
+   "emails-in-spam"
+  ],
+  "sentiment": "negative",
+  "severity": "medium",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0095#1",
+  "conversation_id": "tk_0095",
+  "source": "support_ticket",
+  "account_id": "acc_008",
+  "occurred_at": "2026-09-12T13:12:00.000Z",
+  "quote": "My credits reset date isn't shown anywhere. When do I get new credits?",
+  "summary": "Test fixture summary.",
+  "product_area": "billing-account",
+  "topics": [
+   "credits-run-out"
+  ],
+  "sentiment": "negative",
+  "severity": "low",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "call_0020#1",
+  "conversation_id": "call_0020",
+  "source": "sales_call",
+  "account_id": "acc_002",
+  "occurred_at": "2026-09-15T15:39:00.000Z",
+  "quote": "Since the summer our reply rate halved. We think most emails go to spam.",
+  "summary": "Test fixture summary.",
+  "product_area": "outbound-channels",
+  "topics": [
+   "emails-in-spam"
+  ],
+  "sentiment": "negative",
+  "severity": "high",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "call_0020#2",
+  "conversation_id": "call_0020",
+  "source": "sales_call",
+  "account_id": "acc_002",
+  "occurred_at": "2026-09-15T15:39:00.000Z",
+  "quote": "We followed your guide, set up the DNS, lowered volumes. Still bad. My boss is asking why we pay for this.",
+  "summary": "Test fixture summary.",
+  "product_area": "outbound-channels",
+  "topics": [
+   "emails-in-spam",
+   "price-small-teams"
+  ],
+  "sentiment": "negative",
+  "severity": "high",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "call_0020#3",
+  "conversation_id": "call_0020",
+  "source": "sales_call",
+  "account_id": "acc_002",
+  "occurred_at": "2026-09-15T15:39:00.000Z",
+  "quote": "right now we're not renewing.",
+  "summary": "Test fixture summary.",
+  "product_area": "outbound-channels",
+  "topics": [
+   "emails-in-spam"
+  ],
+  "sentiment": "negative",
+  "severity": "high",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": true
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0103#1",
+  "conversation_id": "tk_0103",
+  "source": "support_ticket",
+  "account_id": "acc_035",
+  "occurred_at": "2026-09-20T07:50:00.000Z",
+  "quote": "Your health check says my domain is fine but everything lands in spam anyway.",
+  "summary": "Test fixture summary.",
+  "product_area": "outbound-channels",
+  "topics": [
+   "emails-in-spam"
+  ],
+  "sentiment": "negative",
+  "severity": "high",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0108#1",
+  "conversation_id": "tk_0108",
+  "source": "support_ticket",
+  "account_id": "acc_023",
+  "occurred_at": "2026-09-24T09:11:00.000Z",
+  "quote": "Search filter for 'healthcare' returns pharma giants only. I need small clinics and dental groups. Is there a way to filter by company size AND sub-industry?",
+  "summary": "Test fixture summary.",
+  "product_area": "prospect-database",
+  "topics": [
+   "missing-contacts"
+  ],
+  "sentiment": "negative",
+  "severity": "medium",
+  "flags": {
+   "bug": false,
+   "feature_request": true,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0113#1",
+  "conversation_id": "tk_0113",
+  "source": "support_ticket",
+  "account_id": "acc_042",
+  "occurred_at": "2026-09-25T12:50:00.000Z",
+  "quote": "Can the AI writer use the prospect's latest LinkedIn post? That would make it less generic.",
+  "summary": "Test fixture summary.",
+  "product_area": "messaging",
+  "topics": [
+   "ai-drafts-generic"
+  ],
+  "sentiment": "negative",
+  "severity": "medium",
+  "flags": {
+   "bug": false,
+   "feature_request": true,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0118#1",
+  "conversation_id": "tk_0118",
+  "source": "support_ticket",
+  "account_id": "acc_045",
+  "occurred_at": "2026-10-01T08:50:00.000Z",
+  "quote": "I have 6 sequences running and no idea which one actually books meetings. The stats show opens and replies but not meetings.",
+  "summary": "Test fixture summary.",
+  "product_area": "sequences",
+  "topics": [
+   "unclear-results"
+  ],
+  "sentiment": "negative",
+  "severity": "medium",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0122#1",
+  "conversation_id": "tk_0122",
+  "source": "support_ticket",
+  "account_id": "acc_046",
+  "occurred_at": "2026-10-02T11:08:00.000Z",
+  "quote": "We're a two person team. Do you have a startup discount?",
+  "summary": "Test fixture summary.",
+  "product_area": "billing-account",
+  "topics": [
+   "price-small-teams"
+  ],
+  "sentiment": "neutral",
+  "severity": "low",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "slack_1791186780_955324#1",
+  "conversation_id": "slack_1791186780_955324",
+  "source": "internal_discussion",
+  "account_id": "acc_001",
+  "occurred_at": "2026-10-05T07:53:00.955Z",
+  "quote": "'we're paying for a tool that sends our emails to spam'. Renewal in 3 weeks, at risk.",
+  "summary": "Test fixture summary.",
+  "product_area": "outbound-channels",
+  "topics": [
+   "emails-in-spam"
+  ],
+  "sentiment": "negative",
+  "severity": "high",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": true
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "slack_1791195420_951854#1",
+  "conversation_id": "slack_1791195420_951854",
+  "source": "internal_discussion",
+  "account_id": "acc_022",
+  "occurred_at": "2026-10-05T10:17:00.951Z",
+  "quote": "CEO said 'my team will actually send follow-ups now'",
+  "summary": "Test fixture summary.",
+  "product_area": "messaging",
+  "topics": [
+   "ai-drafts-generic"
+  ],
+  "sentiment": "positive",
+  "severity": "low",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "slack_1791550020_556434#1",
+  "conversation_id": "slack_1791550020_556434",
+  "source": "internal_discussion",
+  "account_id": "acc_006",
+  "occurred_at": "2026-10-09T12:47:00.556Z",
+  "quote": "legal team wants proof that unsubscribes are honored within 24h. We don't have a report for that.",
+  "summary": "Test fixture summary.",
+  "product_area": "sequences",
+  "topics": [
+   "opt-out-handling"
+  ],
+  "sentiment": "negative",
+  "severity": "medium",
+  "flags": {
+   "bug": false,
+   "feature_request": true,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "slack_1791908760_639831#1",
+  "conversation_id": "slack_1791908760_639831",
+  "source": "internal_discussion",
+  "account_id": "acc_034",
+  "occurred_at": "2026-10-13T16:26:00.639Z",
+  "quote": "Warm-up request again, from 2 prospects today. Both chose a competitor that has it built in.",
+  "summary": "Test fixture summary.",
+  "product_area": "outbound-channels",
+  "topics": [
+   "emails-in-spam"
+  ],
+  "sentiment": "negative",
+  "severity": "high",
+  "flags": {
+   "bug": false,
+   "feature_request": true,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0136#1",
+  "conversation_id": "tk_0136",
+  "source": "support_ticket",
+  "account_id": "acc_033",
+  "occurred_at": "2026-10-17T07:13:00.000Z",
+  "quote": "Same contact appears in my list twice, once with a Gmail address and once with work email.",
+  "summary": "Test fixture summary.",
+  "product_area": "prospect-database",
+  "topics": [
+   "duplicate-contacts"
+  ],
+  "sentiment": "negative",
+  "severity": "medium",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0141#1",
+  "conversation_id": "tk_0141",
+  "source": "support_ticket",
+  "account_id": "acc_049",
+  "occurred_at": "2026-10-22T09:35:00.000Z",
+  "quote": "The AI wrote that the prospect 'recently raised a Series B'. They didn't. I almost sent it. This could really hurt us.",
+  "summary": "Test fixture summary.",
+  "product_area": "messaging",
+  "topics": [
+   "ai-drafts-generic"
+  ],
+  "sentiment": "negative",
+  "severity": "high",
+  "flags": {
+   "bug": true,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "call_0024#1",
+  "conversation_id": "call_0024",
+  "source": "sales_call",
+  "account_id": "acc_006",
+  "occurred_at": "2026-10-22T10:32:00.000Z",
+  "quote": "Deliverability is our number one problem now. More than data, more than anything.",
+  "summary": "Test fixture summary.",
+  "product_area": "outbound-channels",
+  "topics": [
+   "emails-in-spam"
+  ],
+  "sentiment": "negative",
+  "severity": "high",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "call_0024#2",
+  "conversation_id": "call_0024",
+  "source": "sales_call",
+  "account_id": "acc_006",
+  "occurred_at": "2026-10-22T10:32:00.000Z",
+  "quote": "We'd pay extra for a proper inbox placement report per mailbox, every week.",
+  "summary": "Test fixture summary.",
+  "product_area": "outbound-channels",
+  "topics": [
+   "emails-in-spam"
+  ],
+  "sentiment": "negative",
+  "severity": "medium",
+  "flags": {
+   "bug": false,
+   "feature_request": true,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0144#1",
+  "conversation_id": "tk_0144",
+  "source": "support_ticket",
+  "account_id": "acc_007",
+  "occurred_at": "2026-10-25T07:19:00.000Z",
+  "quote": "Would be great if the sequence paused on out-of-office and restarted on the return date in the message.",
+  "summary": "Test fixture summary.",
+  "product_area": "sequences",
+  "topics": [
+   "replies-not-detected"
+  ],
+  "sentiment": "neutral",
+  "severity": "low",
+  "flags": {
+   "bug": false,
+   "feature_request": true,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0148#1",
+  "conversation_id": "tk_0148",
+  "source": "support_ticket",
+  "account_id": "acc_002",
+  "occurred_at": "2026-10-27T16:32:00.000Z",
+  "quote": "Our emails have been in spam for six weeks. We pay for a sending tool that doesn't deliver. I want to cancel at the end of the month.",
+  "summary": "Test fixture summary.",
+  "product_area": "outbound-channels",
+  "topics": [
+   "emails-in-spam"
+  ],
+  "sentiment": "negative",
+  "severity": "high",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": true
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0149#1",
+  "conversation_id": "tk_0149",
+  "source": "support_ticket",
+  "account_id": "acc_023",
+  "occurred_at": "2026-10-28T12:09:00.000Z",
+  "quote": "Since last week almost all my emails land in spam at Gmail addresses. Nothing changed on my side.",
+  "summary": "Test fixture summary.",
+  "product_area": "outbound-channels",
+  "topics": [
+   "emails-in-spam"
+  ],
+  "sentiment": "negative",
+  "severity": "high",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0152#1",
+  "conversation_id": "tk_0152",
+  "source": "support_ticket",
+  "account_id": "acc_030",
+  "occurred_at": "2026-10-31T12:05:00.000Z",
+  "quote": "Our IT requires single sign-on for all tools. Do you support it?",
+  "summary": "Test fixture summary.",
+  "product_area": "billing-account",
+  "topics": [
+   "team-sharing"
+  ],
+  "sentiment": "neutral",
+  "severity": "low",
+  "flags": {
+   "bug": false,
+   "feature_request": true,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "call_0026#1",
+  "conversation_id": "call_0026",
+  "source": "sales_call",
+  "account_id": "acc_041",
+  "occurred_at": "2026-11-03T10:15:00.000Z",
+  "quote": "Main problem: two reps contacting the same account. It looks unprofessional.",
+  "summary": "Test fixture summary.",
+  "product_area": "sequences",
+  "topics": [
+   "team-sharing",
+   "duplicate-contacts"
+  ],
+  "sentiment": "neutral",
+  "severity": "medium",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "call_0026#2",
+  "conversation_id": "call_0026",
+  "source": "sales_call",
+  "account_id": "acc_041",
+  "occurred_at": "2026-11-03T10:15:00.000Z",
+  "quote": "we need territory rules. Belgium for this rep, Netherlands for that one.",
+  "summary": "Test fixture summary.",
+  "product_area": "sequences",
+  "topics": [
+   "team-sharing"
+  ],
+  "sentiment": "negative",
+  "severity": "medium",
+  "flags": {
+   "bug": false,
+   "feature_request": true,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "call_0027#1",
+  "conversation_id": "call_0027",
+  "source": "sales_call",
+  "account_id": "acc_001",
+  "occurred_at": "2026-11-03T14:19:00.000Z",
+  "quote": "Since October, Outlook recipients basically never see our emails.",
+  "summary": "Test fixture summary.",
+  "product_area": "outbound-channels",
+  "topics": [
+   "emails-in-spam"
+  ],
+  "sentiment": "negative",
+  "severity": "high",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "call_0027#2",
+  "conversation_id": "call_0027",
+  "source": "sales_call",
+  "account_id": "acc_001",
+  "occurred_at": "2026-11-03T14:19:00.000Z",
+  "quote": "If this continues, we'll cut the budget next year.",
+  "summary": "Test fixture summary.",
+  "product_area": "outbound-channels",
+  "topics": [
+   "emails-in-spam"
+  ],
+  "sentiment": "negative",
+  "severity": "high",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": true
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "slack_1793880060_319349#1",
+  "conversation_id": "slack_1793880060_319349",
+  "source": "internal_discussion",
+  "account_id": "acc_010",
+  "occurred_at": "2026-11-05T12:01:00.319Z",
+  "quote": "customer wants to send physical gifts as a sequence step.",
+  "summary": "Test fixture summary.",
+  "product_area": "sequences",
+  "topics": [
+   "uncategorized"
+  ],
+  "sentiment": "neutral",
+  "severity": "low",
+  "flags": {
+   "bug": false,
+   "feature_request": true,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0160#1",
+  "conversation_id": "tk_0160",
+  "source": "support_ticket",
+  "account_id": "acc_019",
+  "occurred_at": "2026-11-09T08:04:00.000Z",
+  "quote": "Lots of job titles are outdated. I emailed a 'Head of Sales' who has been a CEO somewhere else for a year. Embarrassing.",
+  "summary": "Test fixture summary.",
+  "product_area": "prospect-database",
+  "topics": [
+   "bouncing-emails"
+  ],
+  "sentiment": "negative",
+  "severity": "medium",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "slack_1794391080_916895#1",
+  "conversation_id": "slack_1794391080_916895",
+  "source": "internal_discussion",
+  "account_id": "acc_001",
+  "occurred_at": "2026-11-11T09:58:00.916Z",
+  "quote": "Seeing a wave of spam complaints since the Gmail sender rules changed.",
+  "summary": "Test fixture summary.",
+  "product_area": "outbound-channels",
+  "topics": [
+   "emails-in-spam"
+  ],
+  "sentiment": "negative",
+  "severity": "high",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "slack_1794391080_916895#2",
+  "conversation_id": "slack_1794391080_916895",
+  "source": "internal_discussion",
+  "account_id": "acc_001",
+  "occurred_at": "2026-11-11T09:58:00.916Z",
+  "quote": "Can we push the 'use a separate domain' advice into onboarding? We keep explaining it after the damage is done.",
+  "summary": "Test fixture summary.",
+  "product_area": "outbound-channels",
+  "topics": [
+   "emails-in-spam",
+   "slow-first-setup"
+  ],
+  "sentiment": "negative",
+  "severity": "medium",
+  "flags": {
+   "bug": false,
+   "feature_request": true,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0166#1",
+  "conversation_id": "tk_0166",
+  "source": "support_ticket",
+  "account_id": "acc_021",
+  "occurred_at": "2026-11-13T12:04:00.000Z",
+  "quote": "Someone told me the open-tracking pixel hurts deliverability. Can I turn it off per sequence?",
+  "summary": "Test fixture summary.",
+  "product_area": "outbound-channels",
+  "topics": [
+   "emails-in-spam"
+  ],
+  "sentiment": "neutral",
+  "severity": "low",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0171#1",
+  "conversation_id": "tk_0171",
+  "source": "support_ticket",
+  "account_id": "acc_035",
+  "occurred_at": "2026-11-17T12:13:00.000Z",
+  "quote": "The chatbot keeps sending me help articles. I want a human.",
+  "summary": "Test fixture summary.",
+  "product_area": "billing-account",
+  "topics": [
+   "support-experience"
+  ],
+  "sentiment": "negative",
+  "severity": "low",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0175#1",
+  "conversation_id": "tk_0175",
+  "source": "support_ticket",
+  "account_id": "acc_040",
+  "occurred_at": "2026-11-21T11:40:00.000Z",
+  "quote": "Out of credits mid-campaign again. Can I get a warning at 20% left?",
+  "summary": "Test fixture summary.",
+  "product_area": "billing-account",
+  "topics": [
+   "credits-run-out"
+  ],
+  "sentiment": "negative",
+  "severity": "medium",
+  "flags": {
+   "bug": false,
+   "feature_request": true,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0182#1",
+  "conversation_id": "tk_0182",
+  "source": "support_ticket",
+  "account_id": "acc_027",
+  "occurred_at": "2026-11-26T08:43:00.000Z",
+  "quote": "How many emails per day can I safely send from a new mailbox?",
+  "summary": "Test fixture summary.",
+  "product_area": "outbound-channels",
+  "topics": [
+   "emails-in-spam"
+  ],
+  "sentiment": "neutral",
+  "severity": "low",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0184#1",
+  "conversation_id": "tk_0184",
+  "source": "support_ticket",
+  "account_id": "acc_063",
+  "occurred_at": "2026-11-26T11:33:00.000Z",
+  "quote": "Tous nos mails partent en spam chez Outlook depuis septembre.",
+  "summary": "Test fixture summary.",
+  "product_area": "outbound-channels",
+  "topics": [
+   "emails-in-spam"
+  ],
+  "sentiment": "negative",
+  "severity": "high",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0186#1",
+  "conversation_id": "tk_0186",
+  "source": "support_ticket",
+  "account_id": "acc_084",
+  "occurred_at": "2026-11-28T15:51:00.000Z",
+  "quote": "Seit Oktober kommen kaum noch Mails im Posteingang an. Was können wir tun?",
+  "summary": "Test fixture summary.",
+  "product_area": "outbound-channels",
+  "topics": [
+   "emails-in-spam"
+  ],
+  "sentiment": "negative",
+  "severity": "high",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ },
+ {
+  "id": "tk_0187#1",
+  "conversation_id": "tk_0187",
+  "source": "support_ticket",
+  "account_id": "acc_009",
+  "occurred_at": "2026-11-29T12:43:00.000Z",
+  "quote": "Our domain ended up on a blocklist. Can you help us get off it?",
+  "summary": "Test fixture summary.",
+  "product_area": "outbound-channels",
+  "topics": [
+   "emails-in-spam"
+  ],
+  "sentiment": "negative",
+  "severity": "high",
+  "flags": {
+   "bug": false,
+   "feature_request": false,
+   "churn_signal": false
+  },
+  "prompt_version": "test-fixture",
+  "model": "none"
+ }
+]

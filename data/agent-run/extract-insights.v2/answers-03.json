@@ -1,0 +1,62 @@
+{
+  "tk_0030": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Honestly we're a 3 person team, we can't spend days on DNS and warm-up. If it keeps going to spam we'll go back to sending by hand.", "summary": "Small team's emails keep landing in spam and they lack time for DNS and warm-up setup, so they may go back to sending by hand.", "product_area": "outbound-channels", "topics": ["emails-in-spam", "slow-first-setup"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": true}}
+  ]},
+  "call_0009": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "We tested two databases already. Both had maybe 60% valid emails. If yours is the same, we don't need it.", "summary": "Prospect says only about 60% of emails were valid with the databases they tested, and needs better data to buy.", "product_area": "prospect-database", "topics": ["bouncing-emails"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0031": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Do you have a warm-up feature? My new domain goes straight to spam and I don't know where to start.", "summary": "Customer's new domain goes straight to spam and they want a built-in warm-up feature.", "product_area": "outbound-channels", "topics": ["emails-in-spam"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0032": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Notes I add here don't go to the CRM, only emails do.", "summary": "Notes added in the product do not sync to the CRM, only emails do.", "product_area": "integrations", "topics": ["crm-sync-gaps"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0033": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "There's an auto top-up of credits I never activated. 3 charges this month.", "summary": "Customer was charged three times this month by a credit auto top-up they never activated.", "product_area": "billing-account", "topics": ["unexpected-invoice"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0034": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Do you have an integration with our calling tool? We want calls logged next to emails.", "summary": "Customer wants an integration with their calling tool so calls are logged next to emails.", "product_area": "integrations", "topics": ["uncategorized"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0035": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "I imported a CSV and now half my contacts are there twice. One person got the same email two times from two different sequences.", "summary": "A CSV import created duplicate contacts and one prospect got the same email twice; customer wants the import to detect duplicates.", "product_area": "prospect-database", "topics": ["duplicate-contacts"], "sentiment": "negative", "severity": "medium", "flags": {"bug": true, "feature_request": true, "churn_signal": false}}
+  ]},
+  "call_0010": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Can I set my own caps? I want to be more careful than your defaults.", "summary": "Customer worried about LinkedIn account safety wants to set their own daily action caps.", "product_area": "outbound-channels", "topics": ["linkedin-restricted"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0036": {"is_noise": true, "noise_reason": "Partnership offer from an agency, not product feedback.", "insights": []},
+  "call_0011": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "If someone unsubscribes here, it doesn't reach our CRM or newsletter tool.", "summary": "Unsubscribes do not sync to the CRM or newsletter tool, and the customer needs one do-not-contact list synced everywhere.", "product_area": "integrations", "topics": ["opt-out-handling", "crm-sync-gaps"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0037": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "company names come out in ALL CAPS from the import.", "summary": "Imported company names stay in all caps and make personalized emails look like spam.", "product_area": "prospect-database", "topics": ["variables-break"], "sentiment": "negative", "severity": "medium", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0038": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Someone on our do-not-contact list got an email from a new sequence. How is that possible? This is a GDPR problem for us.", "summary": "A contact on the do-not-contact list was emailed by a new sequence, creating a GDPR problem.", "product_area": "sequences", "topics": ["opt-out-handling"], "sentiment": "negative", "severity": "high", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0039": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Mi buzón se desconecta cada día.", "summary": "Customer's mailbox disconnects every day.", "product_area": "outbound-channels", "topics": ["mailbox-disconnects"], "sentiment": "negative", "severity": "medium", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0040": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Can I find duplicates in my contacts? I have 15k and I'm sure there are many.", "summary": "Customer wants a way to find duplicates among their 15k contacts.", "product_area": "prospect-database", "topics": ["duplicate-contacts"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0041": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Mailbox disconnected again after I changed my password. Expected?", "summary": "Customer asks whether the mailbox disconnecting after a password change is expected.", "product_area": "outbound-channels", "topics": ["mailbox-disconnects"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0042": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Auto-replies like 'thanks for your message' are counted as real replies in my stats.", "summary": "Auto-replies are counted as real replies in the customer's stats.", "product_area": "sequences", "topics": ["replies-not-detected"], "sentiment": "negative", "severity": "medium", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "call_0012": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "die Rechnungen sind ein Chaos. Jeden Monat ein anderer Betrag, und niemand versteht warum.", "summary": "Invoices show a different amount every month and nobody understands why.", "product_area": "billing-account", "topics": ["unexpected-invoice"], "sentiment": "negative", "severity": "medium", "flags": {"bug": false, "feature_request": false, "churn_signal": false}},
+    {"quote": "Unsere Buchhaltung will eine Rechnung pro Monat, nicht drei für Nachkäufe.", "summary": "Customer's accounting wants a single monthly invoice instead of separate invoices for top-ups.", "product_area": "billing-account", "topics": ["uncategorized"], "sentiment": "neutral", "severity": "low", "flags": {"bug": false, "feature_request": true, "churn_signal": false}}
+  ]},
+  "tk_0043": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Webhook for 'reply received' stopped firing yesterday.", "summary": "The 'reply received' webhook stopped firing.", "product_area": "integrations", "topics": ["crm-sync-gaps"], "sentiment": "negative", "severity": "medium", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "slack_1784550660_258823": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Bug: replies from shared inboxes (sales@...) aren't matched, sequences keep going. 4 customers affected.", "summary": "Replies from shared inboxes are not matched, so sequences keep sending; four customers are affected.", "product_area": "sequences", "topics": ["replies-not-detected"], "sentiment": "negative", "severity": "medium", "flags": {"bug": true, "feature_request": false, "churn_signal": false}}
+  ]},
+  "tk_0044": {"is_noise": false, "noise_reason": null, "insights": [
+    {"quote": "Lost my phone, can't log in because of 2FA. Urgent, I have a sequence to launch today.", "summary": "Customer is locked out by 2FA after losing their phone and cannot launch a sequence.", "product_area": "billing-account", "topics": ["uncategorized"], "sentiment": "negative", "severity": "high", "flags": {"bug": false, "feature_request": false, "churn_signal": false}},
+    {"quote": "Thanks for the quick help!", "summary": "Customer praises support for quickly restoring access.", "product_area": "billing-account", "topics": ["support-experience"], "sentiment": "positive", "severity": "low", "flags": {"bug": false, "feature_request": false, "churn_signal": false}}
+  ]}
+}

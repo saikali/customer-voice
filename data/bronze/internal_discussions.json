@@ -1,0 +1,557 @@
+[
+  {
+    "channel": "#support-escalations",
+    "thread_ts": "1781252640.818016",
+    "linked_account_id": "acc_047",
+    "messages": [
+      {
+        "ts": "1781252640.818016",
+        "user_id": "UD7Q",
+        "user_name": "Marta",
+        "text": "Response times over 48h this week. Two customers mentioned it on calls: 'support used to be your strength'"
+      }
+    ]
+  },
+  {
+    "channel": "#sales-floor",
+    "thread_ts": "1781706240.314017",
+    "linked_account_id": "acc_045",
+    "messages": [
+      {
+        "ts": "1781706240.314017",
+        "user_id": "UC7Q",
+        "user_name": "Ruth Verbeke",
+        "text": "lost the deal with the logistics prospect. they ran a placement test during trial, 60% spam. said 'if the trial goes to spam, the paid version will too'"
+      },
+      {
+        "ts": "1781706780.836040",
+        "user_id": "UA7Q",
+        "user_name": "Aisha Benali",
+        "text": "ouch. third one this month citing spam"
+      }
+    ]
+  },
+  {
+    "channel": "#customer-feedback",
+    "thread_ts": "1781795880.768797",
+    "linked_account_id": "acc_052",
+    "messages": [
+      {
+        "ts": "1781795880.768797",
+        "user_id": "UA7Q",
+        "user_name": "Aisha Benali",
+        "text": "Nice one: customer wrote 'your support is the reason we renewed'. Sharing for the team"
+      }
+    ]
+  },
+  {
+    "channel": "#sales-floor",
+    "thread_ts": "1781887860.242722",
+    "linked_account_id": "acc_034",
+    "messages": [
+      {
+        "ts": "1781887860.242722",
+        "user_id": "UB7Q",
+        "user_name": "Kevin Dumont",
+        "text": "prospect asked straight up if we have the disconnect problem their current tool has. said we're fixing it. not great"
+      }
+    ]
+  },
+  {
+    "channel": "#customer-feedback",
+    "thread_ts": "1782220440.782484",
+    "linked_account_id": "acc_037",
+    "messages": [
+      {
+        "ts": "1782220440.782484",
+        "user_id": "UG7Q",
+        "user_name": "Sven Aerts",
+        "text": "Recurring confusion: invited users count as seats the moment they accept. Customers see a higher invoice and open a ticket."
+      }
+    ]
+  },
+  {
+    "channel": "#sales-floor",
+    "thread_ts": "1782489120.197432",
+    "linked_account_id": "acc_041",
+    "messages": [
+      {
+        "ts": "1782489120.197432",
+        "user_id": "UD7Q",
+        "user_name": "Marta",
+        "text": "Lost a Spanish prospect, our coverage in Spain is too thin for their niche (hotels). They tested 3 searches and left."
+      }
+    ]
+  },
+  {
+    "channel": "#support-escalations",
+    "thread_ts": "1784550660.258823",
+    "linked_account_id": "acc_054",
+    "messages": [
+      {
+        "ts": "1784550660.258823",
+        "user_id": "UE7Q",
+        "user_name": "Jonas",
+        "text": "Bug: replies from shared inboxes (sales@...) aren't matched, sequences keep going. 4 customers affected."
+      }
+    ]
+  },
+  {
+    "channel": "#customer-feedback",
+    "thread_ts": "1785929940.654441",
+    "linked_account_id": "acc_054",
+    "messages": [
+      {
+        "ts": "1785929940.654441",
+        "user_id": "UF7Q",
+        "user_name": "Ines",
+        "text": "Credits again. Customer thought 'enrich list' was free because 'search' is. Burned 800 credits on day one."
+      }
+    ]
+  },
+  {
+    "channel": "#customer-feedback",
+    "thread_ts": "1786964460.352280",
+    "linked_account_id": "acc_002",
+    "messages": [
+      {
+        "ts": "1786964460.352280",
+        "user_id": "UB7Q",
+        "user_name": "Kevin Dumont",
+        "text": "Churn reason on exit form: 'AI emails hurt our reply rate, went back to writing by hand, don't need the plan anymore'"
+      }
+    ]
+  },
+  {
+    "channel": "#support-escalations",
+    "thread_ts": "1787040000.372317",
+    "linked_account_id": "acc_007",
+    "messages": [
+      {
+        "ts": "1787040000.372317",
+        "user_id": "UC7Q",
+        "user_name": "Ruth Verbeke",
+        "text": "Outlook disconnects again. 6 customers this morning. Same error as last week."
+      },
+      {
+        "ts": "1787041800.429177",
+        "user_id": "UH7Q",
+        "user_name": "Chiara Rossi",
+        "text": "eng says the token refresh fix ships next sprint"
+      }
+    ]
+  },
+  {
+    "channel": "#customer-feedback",
+    "thread_ts": "1787150820.093206",
+    "linked_account_id": "acc_077",
+    "messages": [
+      {
+        "ts": "1787150820.093206",
+        "user_id": "UF7Q",
+        "user_name": "Ines",
+        "text": "Klant zegt: 'in jullie database vind ik geen enkele tandartspraktijk in Vlaanderen'. Klopt, die niche dekken we slecht."
+      }
+    ]
+  },
+  {
+    "channel": "#customer-feedback",
+    "thread_ts": "1788333060.724841",
+    "linked_account_id": "acc_032",
+    "messages": [
+      {
+        "ts": "1788333060.724841",
+        "user_id": "UE7Q",
+        "user_name": "Jonas",
+        "text": "From an account call: 'we spend the first 10 minutes of every day reconnecting mailboxes'"
+      }
+    ]
+  },
+  {
+    "channel": "#customer-feedback",
+    "thread_ts": "1788441660.274476",
+    "linked_account_id": "acc_046",
+    "messages": [
+      {
+        "ts": "1788441660.274476",
+        "user_id": "UE7Q",
+        "user_name": "Jonas",
+        "text": "AI writer feedback from 3 calls today, same theme: 'sounds like every other AI email'. People like the speed, not the voice."
+      }
+    ]
+  },
+  {
+    "channel": "#support-escalations",
+    "thread_ts": "1788857400.916179",
+    "linked_account_id": "acc_028",
+    "messages": [
+      {
+        "ts": "1788857400.916179",
+        "user_id": "UF7Q",
+        "user_name": "Ines",
+        "text": "Escalation: AI writer invented a partnership between the prospect and a competitor. Customer caught it after sending. Very upset."
+      },
+      {
+        "ts": "1788858000.877256",
+        "user_id": "UA7Q",
+        "user_name": "Aisha Benali",
+        "text": "flagging to the AI team now"
+      }
+    ]
+  },
+  {
+    "channel": "#support-escalations",
+    "thread_ts": "1788879420.456725",
+    "linked_account_id": "acc_034",
+    "messages": [
+      {
+        "ts": "1788879420.456725",
+        "user_id": "UB7Q",
+        "user_name": "Kevin Dumont",
+        "text": "3 customers with LinkedIn restrictions this week. All were sending 30+ invites a day."
+      },
+      {
+        "ts": "1788880560.260917",
+        "user_id": "UA7Q",
+        "user_name": "Aisha Benali",
+        "text": "Should our defaults be lower? One of them said 'your defaults got me banned'"
+      }
+    ]
+  },
+  {
+    "channel": "#sales-floor",
+    "thread_ts": "1788886500.991861",
+    "linked_account_id": "acc_018",
+    "messages": [
+      {
+        "ts": "1788886500.991861",
+        "user_id": "UD7Q",
+        "user_name": "Marta",
+        "text": "Founders keep saying Starter is too expensive for one person. Lost 4 trials to cheaper tools this month."
+      },
+      {
+        "ts": "1788888060.102373",
+        "user_id": "UH7Q",
+        "user_name": "Chiara Rossi",
+        "text": "same. a solo plan would close a lot of these"
+      }
+    ]
+  },
+  {
+    "channel": "#support-escalations",
+    "thread_ts": "1789123860.586366",
+    "linked_account_id": "acc_027",
+    "messages": [
+      {
+        "ts": "1789123860.586366",
+        "user_id": "UG7Q",
+        "user_name": "Sven Aerts",
+        "text": "Several customers say the app is slow today, contacts page and inbox mostly. Status page says all green, which doesn't help."
+      }
+    ]
+  },
+  {
+    "channel": "#product-requests",
+    "thread_ts": "1789459320.916747",
+    "linked_account_id": "acc_017",
+    "messages": [
+      {
+        "ts": "1789459320.916747",
+        "user_id": "UE7Q",
+        "user_name": "Jonas",
+        "text": "Top request in my calls this month: custom field mapping for the CRM. Heard it 5 times."
+      }
+    ]
+  },
+  {
+    "channel": "#product-requests",
+    "thread_ts": "1790349180.803924",
+    "linked_account_id": "acc_009",
+    "messages": [
+      {
+        "ts": "1790349180.803924",
+        "user_id": "UA7Q",
+        "user_name": "Aisha Benali",
+        "text": "Managers keep asking for a team dashboard: meetings booked per rep per week. They export to spreadsheets today."
+      }
+    ]
+  },
+  {
+    "channel": "#customer-feedback",
+    "thread_ts": "1790764380.313014",
+    "linked_account_id": "acc_035",
+    "messages": [
+      {
+        "ts": "1790764380.313014",
+        "user_id": "UC7Q",
+        "user_name": "Ruth Verbeke",
+        "text": "Customer sent a list of 50 contacts where 12 had left their company. Asking for credits back and 'a database that's actually up to date'"
+      }
+    ]
+  },
+  {
+    "channel": "#customer-feedback",
+    "thread_ts": "1790853660.416783",
+    "linked_account_id": "acc_064",
+    "messages": [
+      {
+        "ts": "1790853660.416783",
+        "user_id": "UE7Q",
+        "user_name": "Jonas",
+        "text": "Retour client FR : 'la moitié de nos mails arrivent en spam, on hésite à continuer'"
+      }
+    ]
+  },
+  {
+    "channel": "#customer-feedback",
+    "thread_ts": "1791186780.955324",
+    "linked_account_id": "acc_001",
+    "messages": [
+      {
+        "ts": "1791186780.955324",
+        "user_id": "UG7Q",
+        "user_name": "Sven Aerts",
+        "text": "Customer call: 'we're paying for a tool that sends our emails to spam'. Renewal in 3 weeks, at risk."
+      }
+    ]
+  },
+  {
+    "channel": "#sales-floor",
+    "thread_ts": "1791195420.951854",
+    "linked_account_id": "acc_022",
+    "messages": [
+      {
+        "ts": "1791195420.951854",
+        "user_id": "UC7Q",
+        "user_name": "Ruth Verbeke",
+        "text": "closed a 6 seat deal, the AI writer demo did it. CEO said 'my team will actually send follow-ups now'"
+      }
+    ]
+  },
+  {
+    "channel": "#customer-feedback",
+    "thread_ts": "1791456960.692017",
+    "linked_account_id": "acc_026",
+    "messages": [
+      {
+        "ts": "1791456960.692017",
+        "user_id": "UD7Q",
+        "user_name": "Marta",
+        "text": "Customer posted a review saying our cancel flow is a 'dark pattern'. They needed 3 emails to cancel."
+      }
+    ]
+  },
+  {
+    "channel": "#customer-feedback",
+    "thread_ts": "1791550020.556434",
+    "linked_account_id": "acc_006",
+    "messages": [
+      {
+        "ts": "1791550020.556434",
+        "user_id": "UD7Q",
+        "user_name": "Marta",
+        "text": "Mid-market prospect's legal team wants proof that unsubscribes are honored within 24h. We don't have a report for that."
+      }
+    ]
+  },
+  {
+    "channel": "#product-requests",
+    "thread_ts": "1791908760.639831",
+    "linked_account_id": "acc_034",
+    "messages": [
+      {
+        "ts": "1791908760.639831",
+        "user_id": "UG7Q",
+        "user_name": "Sven Aerts",
+        "text": "Warm-up request again, from 2 prospects today. Both chose a competitor that has it built in."
+      },
+      {
+        "ts": "1791910080.825733",
+        "user_id": "UA7Q",
+        "user_name": "Aisha Benali",
+        "text": "+1, heard the same on my calls"
+      }
+    ]
+  },
+  {
+    "channel": "#sales-floor",
+    "thread_ts": "1791995220.257809",
+    "linked_account_id": "acc_015",
+    "messages": [
+      {
+        "ts": "1791995220.257809",
+        "user_id": "UF7Q",
+        "user_name": "Ines",
+        "text": "Demo froze twice in front of a prospect today. Sequence page with 3000 contacts. Embarrassing."
+      }
+    ]
+  },
+  {
+    "channel": "#product-requests",
+    "thread_ts": "1792668720.078954",
+    "linked_account_id": "acc_015",
+    "messages": [
+      {
+        "ts": "1792668720.078954",
+        "user_id": "UG7Q",
+        "user_name": "Sven Aerts",
+        "text": "AI writer should detect the prospect's language. German customers keep getting English drafts and switching manually."
+      }
+    ]
+  },
+  {
+    "channel": "#customer-feedback",
+    "thread_ts": "1793013060.385912",
+    "linked_account_id": "acc_051",
+    "messages": [
+      {
+        "ts": "1793013060.385912",
+        "user_id": "UG7Q",
+        "user_name": "Sven Aerts",
+        "text": "Ops lead at a customer: 'every Monday I clean up what your sync broke over the weekend'. Mostly duplicates and wrong owners."
+      }
+    ]
+  },
+  {
+    "channel": "#customer-feedback",
+    "thread_ts": "1793629920.163435",
+    "linked_account_id": "acc_078",
+    "messages": [
+      {
+        "ts": "1793629920.163435",
+        "user_id": "UA7Q",
+        "user_name": "Aisha Benali",
+        "text": "Kunde aus Wien: 'Die LinkedIn-Schritte werden ständig übersprungen, das macht die ganze Sequenz kaputt.'"
+      }
+    ]
+  },
+  {
+    "channel": "#support-escalations",
+    "thread_ts": "1793695140.498682",
+    "linked_account_id": "acc_010",
+    "messages": [
+      {
+        "ts": "1793695140.498682",
+        "user_id": "UH7Q",
+        "user_name": "Chiara Rossi",
+        "text": "Angry customer: annual renewal charged, they swear they cancelled. Cancel flow didn't send a confirmation email. Refund approved."
+      }
+    ]
+  },
+  {
+    "channel": "#customer-feedback",
+    "thread_ts": "1793798760.255093",
+    "linked_account_id": "acc_041",
+    "messages": [
+      {
+        "ts": "1793798760.255093",
+        "user_id": "UA7Q",
+        "user_name": "Aisha Benali",
+        "text": "Trial users who don't connect a mailbox on day one almost never convert. Most get stuck at the admin approval screen."
+      }
+    ]
+  },
+  {
+    "channel": "#product-requests",
+    "thread_ts": "1793880060.319349",
+    "linked_account_id": "acc_010",
+    "messages": [
+      {
+        "ts": "1793880060.319349",
+        "user_id": "UF7Q",
+        "user_name": "Ines",
+        "text": "Odd one: customer wants to send physical gifts as a sequence step. Probably niche, logging it."
+      }
+    ]
+  },
+  {
+    "channel": "#customer-feedback",
+    "thread_ts": "1793881560.145228",
+    "linked_account_id": "acc_024",
+    "messages": [
+      {
+        "ts": "1793881560.145228",
+        "user_id": "UF7Q",
+        "user_name": "Ines",
+        "text": "Customer frustrated that LinkedIn steps need the browser open. Quote: 'I'm not going to leave my laptop on all weekend for your tool'"
+      }
+    ]
+  },
+  {
+    "channel": "#product-requests",
+    "thread_ts": "1794302520.942718",
+    "linked_account_id": "acc_003",
+    "messages": [
+      {
+        "ts": "1794302520.942718",
+        "user_id": "UE7Q",
+        "user_name": "Jonas",
+        "text": "Request: LinkedIn voice notes as a step. Two customers asked this week, they say voice gets much better replies."
+      }
+    ]
+  },
+  {
+    "channel": "#support-escalations",
+    "thread_ts": "1794391080.916895",
+    "linked_account_id": "acc_001",
+    "messages": [
+      {
+        "ts": "1794391080.916895",
+        "user_id": "UA7Q",
+        "user_name": "Aisha Benali",
+        "text": "Seeing a wave of spam complaints since the Gmail sender rules changed. 9 tickets this week, all small teams sending from their main domain."
+      },
+      {
+        "ts": "1794391980.598847",
+        "user_id": "UH7Q",
+        "user_name": "Chiara Rossi",
+        "text": "Can we push the 'use a separate domain' advice into onboarding? We keep explaining it after the damage is done."
+      }
+    ]
+  },
+  {
+    "channel": "#support-escalations",
+    "thread_ts": "1794835560.035201",
+    "linked_account_id": "acc_034",
+    "messages": [
+      {
+        "ts": "1794835560.035201",
+        "user_id": "UH7Q",
+        "user_name": "Chiara Rossi",
+        "text": "Customer contacted the same CFO twice from two reps. CFO replied to both: 'please get your act together'. Customer wants dedup across users."
+      }
+    ]
+  },
+  {
+    "channel": "#support-escalations",
+    "thread_ts": "1795696980.434642",
+    "linked_account_id": "acc_047",
+    "messages": [
+      {
+        "ts": "1795696980.434642",
+        "user_id": "UG7Q",
+        "user_name": "Sven Aerts",
+        "text": "Another 'Hi {first_name}' incident. Raw variable went out to 200 contacts. Customer asked for a preview step before launch."
+      }
+    ]
+  },
+  {
+    "channel": "#support-escalations",
+    "thread_ts": "1795766160.786056",
+    "linked_account_id": "acc_019",
+    "messages": [
+      {
+        "ts": "1795766160.786056",
+        "user_id": "UD7Q",
+        "user_name": "Marta",
+        "text": "Spam escalations are now the biggest category in my queue. More than billing."
+      },
+      {
+        "ts": "1795767960.984828",
+        "user_id": "UG7Q",
+        "user_name": "Sven Aerts",
+        "text": "Customer quote from today: 'I don't care about features anymore, I just need my emails delivered'"
+      }
+    ]
+  }
+]
