@@ -4,7 +4,6 @@ import { useState } from "react";
 import { PageHeader } from "@/components/PageHeader";
 import {
   accountCoverage,
-  COVERAGE_TARGET,
   CUSTOMER_SOURCES,
   filterInsights,
   formatDay,
@@ -13,7 +12,7 @@ import {
   quarters,
   rollingCoverage,
   rollingNegativeShare,
-  SENTIMENT_TARGET,
+  targetsFor,
   TREND_ONLY_BELOW,
   type ExploreData,
 } from "@/lib/explore";
@@ -34,6 +33,7 @@ export function HealthExplorer({ data }: { data: ExploreData }) {
   if (!quarter) return null;
 
   const { range, trailing } = kpiRange(data, quarter);
+  const targets = targetsFor(quarter.id);
   const priorRange = trailing ? { from: range.from - (range.to - range.from), to: range.from } : previous?.range;
   const priorLabel = trailing ? "the 90 days before" : previous?.label;
   const windowLabel = trailing ? "last 90 days, quarter still running" : quarter.label;
@@ -41,11 +41,11 @@ export function HealthExplorer({ data }: { data: ExploreData }) {
   const items = filterInsights(data.insights, { sources: CUSTOMER_SOURCES, range });
   const before = priorRange ? filterInsights(data.insights, { sources: CUSTOMER_SOURCES, range: priorRange }) : [];
   const sentiment = negativeShare(items);
-  const sentimentOk = shown(sentiment) <= shown(SENTIMENT_TARGET);
+  const sentimentOk = shown(sentiment) <= shown(targets.sentiment);
 
   const coverage = accountCoverage(data, range);
   const coverageBefore = priorRange ? accountCoverage(data, priorRange) : null;
-  const coverageOk = shown(coverage.share) >= shown(COVERAGE_TARGET);
+  const coverageOk = shown(coverage.share) >= shown(targets.coverage);
 
   return (
     <>
@@ -78,13 +78,13 @@ export function HealthExplorer({ data }: { data: ExploreData }) {
           <p className="kpi-headline">
             <span className={`kpi-value ${sentimentOk ? "text-good" : "text-critical"}`}>{pct(sentiment)}</span>
             <span className="small muted">
-              negative · target ≤ {pct(SENTIMENT_TARGET)} · {items.length} insights
+              negative · target ≤ {pct(targets.sentiment)} · {items.length} insights
               {priorLabel && before.length > 0 && ` · ${pts(sentiment - negativeShare(before))} vs ${priorLabel}`}
             </span>
           </p>
           <KpiLine
             points={rollingNegativeShare(data, quarter.range)}
-            target={SENTIMENT_TARGET}
+            target={targets.sentiment}
             ok={sentimentOk}
             label="Rolling 90-day negative share"
           />
@@ -146,13 +146,13 @@ export function HealthExplorer({ data }: { data: ExploreData }) {
           <p className="kpi-headline">
             <span className={`kpi-value ${coverageOk ? "text-good" : "text-critical"}`}>{pct(coverage.share)}</span>
             <span className="small muted">
-              of {data.totals.accounts} accounts · target ≥ {pct(COVERAGE_TARGET)} · {coverage.accounts} heard from
+              of {data.totals.accounts} accounts · target ≥ {pct(targets.coverage)} · {coverage.accounts} heard from
               {priorLabel && coverageBefore && ` · ${pts(coverage.share - coverageBefore.share)} vs ${priorLabel}`}
             </span>
           </p>
           <KpiLine
             points={rollingCoverage(data, quarter.range)}
-            target={COVERAGE_TARGET}
+            target={targets.coverage}
             ok={coverageOk}
             label="Rolling 90-day coverage"
           />

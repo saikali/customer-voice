@@ -6,6 +6,7 @@ import {
   filterInsights,
   kpiRange,
   quarters,
+  targetsFor,
   topicTable,
   toExploreData,
   periodFor,
@@ -44,5 +45,17 @@ describe("kpiRange", () => {
       if (trailing) expect(range.to - range.from).toBe(90 * 24 * 60 * 60 * 1000);
       else expect(range).toEqual(q.range);
     }
+  });
+});
+
+describe("targetsFor", () => {
+  it("returns each quarter's own targets", () => {
+    expect(targetsFor("2026-Q2")).toEqual({ sentiment: 0.8, coverage: 0.5 });
+    expect(targetsFor("2026-Q4")).toEqual({ sentiment: 0.7, coverage: 0.75 });
+  });
+
+  it("keeps the last known targets for a later quarter, and the first for an earlier one", () => {
+    expect(targetsFor("2027-Q1")).toEqual(targetsFor("2026-Q4"));
+    expect(targetsFor("2026-Q1")).toEqual(targetsFor("2026-Q2"));
   });
 });
