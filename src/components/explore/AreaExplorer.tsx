@@ -26,7 +26,13 @@ import { useUrlSync } from "./useUrlSync";
 const DAY = 24 * 60 * 60 * 1000;
 type SortKey = "score" | "conversations" | "negativeShare" | "churnShare" | "change";
 
-const SOURCES = (Object.keys(SOURCE_LABEL) as Source[]).map((id) => ({ id, label: SOURCE_LABEL[id] }));
+/** Shorter than SOURCE_LABEL, so the four buttons fit on one line on a phone. */
+const SOURCE_SHORT = {
+  support_ticket: "Tickets",
+  sales_call: "Calls",
+  internal_discussion: "Team chat",
+} as const satisfies Record<Source, string>;
+const SOURCES = (Object.keys(SOURCE_LABEL) as Source[]).map((id) => ({ id, label: SOURCE_SHORT[id] }));
 const PERIOD_IDS: readonly PeriodId[] = ["7d", "14d", "30d", "90d", "all", "custom"];
 const SORT_KEYS: readonly SortKey[] = ["score", "conversations", "negativeShare", "churnShare", "change"];
 const DEFAULT_PERIOD: PeriodId = "30d";
@@ -179,18 +185,24 @@ export function AreaExplorer({ data, areaId }: { data: ExploreData; areaId: stri
                   <tr key={r.topicId} className="clickable" onClick={() => setOpenTopic(r.topicId)}>
                     <td className="muted">{n + 1}</td>
                     <th scope="row">
-                      <button type="button" className="link-button" onClick={() => setOpenTopic(r.topicId)}>
-                        {topicName(r.topicId)}
-                      </button>
-                      {r.alsoIn.length > 0 && (
-                        <span
-                          className="tag"
-                          title={`Also the main topic in ${r.alsoIn.length} other area(s) this period`}
-                        >
-                          +{r.alsoIn.length} areas
-                        </span>
-                      )}
-                      {r.isNew && <span className="tag tag-new">new</span>}
+                      <div className="topic-cell">
+                        <button type="button" className="link-button" onClick={() => setOpenTopic(r.topicId)}>
+                          {topicName(r.topicId)}
+                        </button>
+                        {(r.alsoIn.length > 0 || r.isNew) && (
+                          <span className="topic-tags">
+                            {r.alsoIn.length > 0 && (
+                              <span
+                                className="tag"
+                                title={`Also the main topic in ${r.alsoIn.length} other area(s) this period`}
+                              >
+                                +{r.alsoIn.length} {r.alsoIn.length === 1 ? "area" : "areas"}
+                              </span>
+                            )}
+                            {r.isNew && <span className="tag tag-new">new</span>}
+                          </span>
+                        )}
+                      </div>
                     </th>
                     <td className="num">
                       <div className="scorebar">
@@ -200,11 +212,17 @@ export function AreaExplorer({ data, areaId }: { data: ExploreData; areaId: stri
                         </span>
                       </div>
                     </td>
-                    <td className="num">{r.conversations}</td>
-                    <td className={`num ${r.negativeShare >= 0.5 ? "text-critical" : ""}`}>{pct(r.negativeShare)}</td>
-                    <td className={`num ${r.churnShare > 0 ? "text-critical" : ""}`}>{pct(r.churnShare)}</td>
+                    <td className="num" data-label="Conv">
+                      {r.conversations}
+                    </td>
+                    <td className={`num ${r.negativeShare >= 0.5 ? "text-critical" : ""}`} data-label="Neg">
+                      {pct(r.negativeShare)}
+                    </td>
+                    <td className={`num ${r.churnShare > 0 ? "text-critical" : ""}`} data-label="Churn">
+                      {pct(r.churnShare)}
+                    </td>
                     {period.prior && (
-                      <td className="num">
+                      <td className="num" data-label="Vs prior">
                         <Delta current={r.conversations} previous={r.previous ?? 0} change={change} isNew={r.isNew} />
                       </td>
                     )}
@@ -282,16 +300,17 @@ function Delta({
   isNew: boolean;
 }) {
   const diff = current - previous;
-  if (isNew) return <span className="text-new">new · +{current}</span>;
+  if (isNew) return <span className="text-new">+{current}</span>;
   if (change === null) return <span className="muted">+{diff}</span>;
-  const tone = diff > 0 ? "text-critical" : diff < 0 ? "text-good" : "muted";
-  const arrow = diff > 0 ? "↑" : diff < 0 ? "↓" : "·";
+  if (diff === 0) return <span className="muted">0</span>;
   return (
-    <span className={tone}>
-      <span aria-hidden="true">{arrow}</span> {Math.abs(change)}%{" "}
-      <span className="small">
-        ({diff > 0 ? "+" : ""}
-        {diff})
+    <span className={diff > 0 ? "text-critical" : "text-good"}>
+      <span className="delta-share">
+        <span aria-hidden="true">{diff > 0 ? "↑" : "↓"}</span> {Math.abs(change)}%{" "}
+      </span>
+      <span className="delta-count">
+        {diff > 0 ? "+" : ""}
+        {diff}
       </span>
     </span>
   );
@@ -330,8 +349,8 @@ function MoveCard({
   const item = items[Math.min(index, items.length - 1)];
   const change = item ? percentChange(item.current, item.previous) : null;
   return (
-    <section className={`move move-${m.tone}`} aria-label={m.title}>
-      <div className="row" style={{ justifyContent: "space-between" }}>
+    <section className={`move move-${m.tone}${item ? "" : " move-empty"}`} aria-label={m.title}>
+      <div className="move-head">
         <p className="eyebrow" style={{ margin: 0 }}>
           {m.title} <span aria-hidden="true">{m.icon}</span> <Info text={m.info} />
         </p>
@@ -374,9 +393,7 @@ function MoveCard({
           </p>
         </>
       ) : (
-        <p className="small muted" style={{ margin: "var(--space-2) 0 0" }}>
-          Nothing this period.
-        </p>
+        <p className="small muted move-none">Nothing this period.</p>
       )}
     </section>
   );

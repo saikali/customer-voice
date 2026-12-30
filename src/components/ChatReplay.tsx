@@ -153,7 +153,11 @@ export function ChatReplay({ recordings }: { recordings: readonly McpRecording[]
       </div>
 
       <div className="chat-body" ref={body} aria-hidden="true">
-        {!thinking && <p className="chat-empty">{t < 0 ? "Pick a question below to watch Claude answer it." : ""}</p>}
+        {!thinking && (
+          <p className="chat-empty">
+            {t < 0 ? "Pick a question below to watch Claude answer it." : "Typing the question…"}
+          </p>
+        )}
         {thinking && (
           <>
             <div className="chat-msg chat-user">{recording.question}</div>
@@ -214,7 +218,7 @@ export function ChatReplay({ recordings }: { recordings: readonly McpRecording[]
       </div>
 
       <div className="chat-input">
-        <span className={typed ? "" : "muted"}>{typed || "Recorded replay. Pick a question above."}</span>
+        <span className={typed ? "" : "muted"}>{typed || "Recorded replay"}</span>
         {playing ? (
           <button type="button" className="chat-send" onClick={skip}>
             Skip to answer

@@ -77,7 +77,7 @@ export default async function ConversationPage({ params }: Params) {
       <div className="conversation-layout">
         <section aria-labelledby="messages">
           <h2 id="messages">Conversation</h2>
-          <ol className="stack" style={{ listStyle: "none", padding: 0 }}>
+          <ol className="stack" style={{ listStyle: "none", padding: 0, margin: 0 }}>
             {c.messages.map((m, n) => (
               <li key={n} className={`message message-${m.role}`}>
                 <div className="message-author">

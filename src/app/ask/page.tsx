@@ -69,7 +69,7 @@ export default function AskPage() {
           Defaults and limits are set in the tools, so an assistant can&apos;t pull the whole dataset.
         </p>
         <div className="table-wrap">
-          <table>
+          <table className="tools">
             <caption className="visually-hidden">MCP tools</caption>
             <thead>
               <tr>

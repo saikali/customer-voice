@@ -98,9 +98,51 @@ function Link({
   );
 }
 
+/** The same system read top to bottom, for screens where the drawing would be too small to read. */
+const FLOW = [
+  { kind: "plain", name: "Sources", lines: ["Sales calls, support chats, team chat"], next: "synced nightly" },
+  { kind: "bronze", name: "Bronze", lines: ["Warehouse with raw copies"], next: "nightly ingest" },
+  { kind: "silver", name: "Silver", lines: ["Conversations in one format, noise set aside"], next: "each one" },
+  {
+    kind: "ai",
+    name: "Extraction",
+    lines: [
+      "AI agent extracts and files, with a versioned prompt that is tested before it goes live",
+      "Topic list matched first, new topics reviewed weekly",
+      "Rules check in code sends mistakes back to the agent",
+    ],
+    next: "pass",
+  },
+  { kind: "gold", name: "Gold", lines: ["Insights, each with an exact quote and a topic"], next: "read by" },
+  {
+    kind: "use",
+    name: "Use",
+    lines: ["Dashboard: what to fix first", "Claude, through an MCP connector", "API for other tools"],
+  },
+] as const;
+
+function Flow() {
+  return (
+    <ol className="ad-flow">
+      {FLOW.map((step) => (
+        <li key={step.name} className={`ad-flow-${step.kind}`}>
+          <div className="ad-flow-box">
+            <strong>{step.name}</strong>
+            {step.lines.map((l) => (
+              <span key={l}>{l}</span>
+            ))}
+          </div>
+          {"next" in step && <span className="ad-flow-next">↓ {step.next}</span>}
+        </li>
+      ))}
+    </ol>
+  );
+}
+
 export function ArchitectureDiagram() {
   return (
     <figure className="ad">
+      <Flow />
       <div className="ad-scroll">
         <svg
           viewBox={`0 0 ${W} ${H}`}

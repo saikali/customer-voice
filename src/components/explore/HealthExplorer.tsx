@@ -69,7 +69,7 @@ export function HealthExplorer({ data }: { data: ExploreData }) {
       </div>
 
       <p className="eyebrow section-label">Customer intelligence</p>
-      <div className="grid-2">
+      <div className="health-grid">
         <section className="card kpi" aria-labelledby="sentiment">
           <p id="sentiment" className="eyebrow" style={{ marginTop: 0 }}>
             Customer sentiment{" "}
@@ -117,15 +117,13 @@ export function HealthExplorer({ data }: { data: ExploreData }) {
                     </th>
                     <td className="num">{pct(negativeShare(now))}</td>
                     <td className="num muted">
-                      {now.length < TREND_ONLY_BELOW && (
-                        <span
-                          className="tag"
-                          title={`Under ${TREND_ONLY_BELOW} insights: a trend to watch, not a number to act on`}
-                        >
-                          trend only
-                        </span>
-                      )}{" "}
                       {now.length}
+                      {now.length < TREND_ONLY_BELOW && (
+                        <span className="trend-mark">
+                          <span aria-hidden="true">*</span>
+                          <span className="visually-hidden">, trend only</span>
+                        </span>
+                      )}
                     </td>
                     <td className={`num ${diff > 0 ? "text-critical" : diff < 0 ? "text-good" : "muted"}`}>
                       {priorLabel && then.length > 0 ? pts(diff) : ""}
@@ -135,6 +133,9 @@ export function HealthExplorer({ data }: { data: ExploreData }) {
               })}
             </tbody>
           </table>
+          <p className="small muted" style={{ margin: "var(--space-3) 0 0" }}>
+            * Under {TREND_ONLY_BELOW} insights: a trend to watch, not a number to act on.
+          </p>
         </section>
 
         <section className="card kpi" aria-labelledby="coverage">

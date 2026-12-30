@@ -52,30 +52,34 @@ export function PeriodPicker({
   const toDay = (v: string) => Date.parse(`${v}T00:00:00Z`);
   return (
     <div className="row">
-      {showLabel && <span className="filter-label">Last</span>}
+      {showLabel && <span className="filter-label">Period</span>}
       <Segmented label="Period" options={options} value={value} onChange={onChange} />
       {value === "custom" && (
-        <span className="row small">
-          <label htmlFor={`${id}-from`}>From</label>
-          <input
-            id={`${id}-from`}
-            type="date"
-            className="input"
-            min={isoDay(bounds.from)}
-            max={isoDay(custom.to - DAY)}
-            value={isoDay(custom.from)}
-            onChange={(e) => e.target.value && onCustom({ ...custom, from: toDay(e.target.value) })}
-          />
-          <label htmlFor={`${id}-to`}>to</label>
-          <input
-            id={`${id}-to`}
-            type="date"
-            className="input"
-            min={isoDay(custom.from)}
-            max={isoDay(bounds.to - DAY)}
-            value={isoDay(custom.to - DAY)}
-            onChange={(e) => e.target.value && onCustom({ ...custom, to: toDay(e.target.value) + DAY })}
-          />
+        <span className="row small dates">
+          <span className="date">
+            <label htmlFor={`${id}-from`}>From</label>
+            <input
+              id={`${id}-from`}
+              type="date"
+              className="input"
+              min={isoDay(bounds.from)}
+              max={isoDay(custom.to - DAY)}
+              value={isoDay(custom.from)}
+              onChange={(e) => e.target.value && onCustom({ ...custom, from: toDay(e.target.value) })}
+            />
+          </span>
+          <span className="date">
+            <label htmlFor={`${id}-to`}>To</label>
+            <input
+              id={`${id}-to`}
+              type="date"
+              className="input"
+              min={isoDay(custom.from)}
+              max={isoDay(bounds.to - DAY)}
+              value={isoDay(custom.to - DAY)}
+              onChange={(e) => e.target.value && onCustom({ ...custom, to: toDay(e.target.value) + DAY })}
+            />
+          </span>
         </span>
       )}
     </div>

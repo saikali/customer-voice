@@ -613,6 +613,14 @@ tbody tr:last-child > * {
   flex-direction: column;
   gap: 2px;
 }
+.side-areas {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.side-areas-toggle {
+  display: none;
+}
 .side-heading {
   font-size: var(--text-2xs);
   font-weight: var(--weight-semibold);
@@ -713,29 +721,94 @@ tbody tr:last-child > * {
   stroke-linejoin: round;
   stroke-linecap: round;
 }
+/* Tablets and phones: a short header on top, so the content starts on the first screen.
+   The banner still links to How it worked. */
 @media (max-width: 900px) {
   .shell {
     grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr;
     background: none;
   }
   .sidebar {
-    position: static;
+    position: relative;
     height: auto;
     border-right: 0;
     border-bottom: 1px solid var(--border);
     padding: var(--space-3);
     gap: var(--space-2);
+    overflow: visible;
+  }
+  .side-brand {
+    margin-bottom: 0;
+    padding-right: 120px;
   }
   .side-nav {
     flex-direction: row;
     flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-1);
   }
-  .side-heading {
+  .side-nav .side-icon,
+  .side-heading,
+  .side-callout,
+  .side-meta {
+    display: none;
+  }
+  .side-areas-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    font: inherit;
+    font-size: var(--text-base);
+    color: var(--text-primary);
+    background: none;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-small);
+    padding: 5px var(--space-2);
+    cursor: pointer;
+  }
+  .side-areas-toggle[data-current] {
+    background: var(--accent-wash);
+    border-color: transparent;
+    color: var(--accent);
+    font-weight: var(--weight-semibold);
+  }
+  .side-areas-chevron {
+    width: 10px;
+    height: 6px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .side-areas-toggle[aria-expanded="true"] .side-areas-chevron {
+    transform: rotate(180deg);
+  }
+  .side-areas {
+    display: none;
+  }
+  .side-areas[data-open] {
+    display: grid;
     width: 100%;
-    margin: var(--space-2) var(--space-2) 0;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: var(--space-1);
+    padding-top: var(--space-2);
+    border-top: 1px solid var(--border);
+  }
+  .side-areas .side-link {
+    padding-block: var(--space-2);
   }
   .side-footer {
-    margin-top: 0;
+    position: absolute;
+    top: var(--space-3);
+    right: var(--space-3);
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+  .side-actions {
+    margin: 0;
   }
   .page {
     padding: var(--space-4);
@@ -765,8 +838,26 @@ tbody tr:last-child > * {
   padding: var(--space-3) var(--space-4);
   margin: var(--space-4) 0;
 }
-.filterbar-end {
-  margin-left: auto;
+/* Pushed to the right only where all the filters fit on one line. */
+@media (min-width: 1500px) {
+  .filterbar-end {
+    margin-left: auto;
+  }
+}
+@media (max-width: 640px) {
+  .filterbar {
+    padding: var(--space-3);
+  }
+}
+@media (max-width: 900px) {
+  .filterbar-end {
+    width: 100%;
+    flex-wrap: nowrap;
+  }
+  .filterbar-end input[type="search"].input {
+    flex: 1;
+    min-width: 0;
+  }
 }
 .filter-label,
 .eyebrow {
@@ -859,6 +950,81 @@ input[type="search"].input {
   text-align: left;
 }
 
+/* Small screens: the explanation is a bar at the bottom, so it is never cut off. */
+@media (max-width: 900px) {
+  .info {
+    opacity: 0.7;
+    padding: 8px;
+    margin: -8px -8px -8px -5px;
+  }
+  .info:hover::after,
+  .info:focus::after {
+    position: fixed;
+    z-index: 60;
+    top: auto;
+    left: var(--space-4);
+    right: var(--space-4);
+    bottom: var(--space-4);
+    width: auto;
+    padding: var(--space-3) var(--space-4);
+    font-size: var(--text-sm);
+    white-space: normal;
+  }
+}
+.date {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+@media (max-width: 480px) {
+  .filterbar > .row,
+  .filterbar > .segmented,
+  .filterbar .row > .segmented,
+  .dates,
+  .date {
+    width: 100%;
+  }
+  .filterbar .segmented {
+    display: flex;
+  }
+  .filterbar .segmented button {
+    flex: 1 1 auto;
+    padding-inline: 4px;
+    white-space: nowrap;
+  }
+  .filterbar .filterbar-end .segmented {
+    width: auto;
+  }
+  .filterbar .filterbar-end .segmented button {
+    padding-inline: 10px;
+  }
+  .date label {
+    width: 36px;
+  }
+  .date .input {
+    flex: 1;
+    min-width: 0;
+  }
+}
+/* Fingers need more room than a mouse. */
+@media (pointer: coarse), (max-width: 640px) {
+  .segmented button,
+  .button,
+  .input {
+    min-height: 36px;
+  }
+  .icon-button {
+    min-width: 36px;
+    min-height: 36px;
+  }
+  .side-actions .button-icon {
+    width: 36px;
+  }
+  .sort {
+    padding-block: 8px;
+  }
+}
+
 /* Explorer: movement cards */
 .moves {
   display: grid;
@@ -872,6 +1038,36 @@ input[type="search"].input {
   border-top: 3px solid var(--text-secondary);
   border-radius: var(--radius);
   padding: var(--space-3) var(--space-4);
+}
+.move-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  min-height: 24px;
+}
+.move-none {
+  margin: var(--space-2) 0 0;
+}
+@media (max-width: 1200px) {
+  .moves {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 480px) {
+  .moves {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-2);
+  }
+  .move-empty {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-block: var(--space-2);
+  }
+  .move-none {
+    margin: 0;
+  }
 }
 .move-critical {
   border-top-color: var(--status-critical);
@@ -960,6 +1156,7 @@ th[aria-sort="descending"] .sort {
   border-radius: 999px;
   padding: 0 7px;
   margin-left: var(--space-2);
+  white-space: nowrap;
 }
 .tag-new {
   color: var(--status-new);
@@ -980,8 +1177,32 @@ th[aria-sort="descending"] .sort {
   width: min(640px, 100vw);
   height: 100%;
   overflow-y: auto;
-  padding: var(--space-5);
+  overscroll-behavior: contain;
+  padding: 0 var(--space-5) var(--space-5);
   box-shadow: -10px 0 40px rgb(0 0 0 / 20%);
+}
+/* Stays on top, so Close is always within reach. */
+.drawer-head {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin: 0 calc(-1 * var(--space-5)) var(--space-3);
+  padding: var(--space-4) var(--space-5) var(--space-3);
+  background: var(--surface-0);
+  border-bottom: 1px solid var(--border);
+}
+@media (max-width: 640px) {
+  .drawer {
+    padding-inline: var(--space-4);
+  }
+  .drawer-head {
+    margin-inline: calc(-1 * var(--space-4));
+    padding-inline: var(--space-4);
+  }
 }
 .drawer h3 {
   margin-top: var(--space-5);
@@ -1050,8 +1271,15 @@ th[aria-sort="descending"] .sort {
 .quote-card .quote {
   font-style: italic;
 }
-.quote-meta .badge {
-  margin-right: 4px;
+.quote-meta {
+  margin-bottom: var(--space-2);
+}
+.quote-foot {
+  gap: var(--space-1);
+}
+.quote-open {
+  margin-left: auto;
+  padding-block: 4px;
 }
 
 /* Overview */
@@ -1059,6 +1287,12 @@ th[aria-sort="descending"] .sort {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(140px, auto));
   gap: var(--space-4) var(--space-6);
+}
+@media (max-width: 640px) {
+  .totals {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-4);
+  }
 }
 .totals > div {
   display: flex;
@@ -1366,6 +1600,21 @@ th[aria-sort="descending"] .sort {
   }
 }
 
+@media (max-width: 640px) {
+  table.tools thead {
+    display: none;
+  }
+  table.tools :is(tbody, tr, th, td) {
+    display: block;
+  }
+  table.tools th {
+    padding-bottom: 0;
+    border: 0;
+    text-transform: none;
+    letter-spacing: 0;
+  }
+}
+
 /* Step strip: numbered steps in a row, stacked on small screens */
 .card-grid {
   display: grid;
@@ -1449,6 +1698,95 @@ table.compact tbody tr:hover {
   height: 3px;
 }
 
+.ranked .num {
+  white-space: nowrap;
+}
+/* Tags follow the name, or start right under it when they don't fit beside it. */
+.topic-cell {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1) var(--space-2);
+}
+.topic-tags {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+}
+.delta-count {
+  font-size: var(--text-sm);
+}
+.delta-count::before {
+  content: "(";
+}
+.delta-count::after {
+  content: ")";
+}
+.topic-tags .tag {
+  margin: 0;
+}
+/* Where the table doesn't fit (phones, and just after the sidebar appears), each topic is a block: name and score on top, the figures in one line below. */
+@media (max-width: 720px), (min-width: 901px) and (max-width: 1010px) {
+  .ranked,
+  .ranked thead,
+  .ranked tbody {
+    display: block;
+  }
+  .ranked thead tr {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-1) var(--space-3);
+    padding: var(--space-3);
+    border-bottom: 1px solid var(--border);
+  }
+  .ranked thead th {
+    padding: 0;
+    border: 0;
+  }
+  .ranked thead th:nth-child(-n + 2) {
+    display: none;
+  }
+  .ranked tbody tr {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2) var(--space-3);
+    align-items: flex-start;
+    position: relative;
+    padding: var(--space-3) var(--space-3) var(--space-3) 40px;
+    border-bottom: 1px solid var(--border);
+  }
+  .ranked tbody tr:last-child {
+    border-bottom: 0;
+  }
+  .ranked tbody th,
+  .ranked tbody td {
+    display: block;
+    padding: 0;
+    border: 0;
+  }
+  .ranked tbody td:first-child {
+    position: absolute;
+    left: var(--space-3);
+  }
+  .ranked tbody th {
+    flex: 1 0 calc(100% - 90px);
+    max-width: calc(100% - 76px);
+  }
+  /* One line of figures: the count alone, without the percentage. */
+  .delta-share,
+  .delta-count::before,
+  .delta-count::after {
+    display: none;
+  }
+  .ranked tbody td[data-label] {
+    font-size: var(--text-sm);
+  }
+  .ranked tbody td[data-label]::before {
+    content: attr(data-label) " ";
+    color: var(--text-secondary);
+  }
+}
+
 /* KPI cards, as in the original CX health page */
 .kpi-headline {
   display: flex;
@@ -1476,11 +1814,78 @@ table.compact tbody tr:hover {
 .kpi-dot {
   fill: var(--kpi);
 }
+/* Side by side only when each card has room for its table. */
+.health-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+}
+@media (min-width: 1200px) {
+  .health-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
 .by-area {
   margin-top: var(--space-2);
 }
-.by-area td .tag {
-  margin-right: var(--space-1);
+.by-area td {
+  white-space: nowrap;
+}
+/* The colored dot stays beside a name that wraps. */
+table.by-area tbody th {
+  position: relative;
+  padding-left: 28px;
+}
+.by-area tbody th .dot {
+  position: absolute;
+  left: 12px;
+  top: 14px;
+}
+@media (max-width: 480px) {
+  .drawer table.compact :is(th, td) {
+    padding-inline: 6px;
+  }
+}
+/* Hangs outside the number, so the figures stay lined up. */
+.trend-mark {
+  position: absolute;
+}
+@media (max-width: 640px) {
+  table.by-area th,
+  table.by-area td {
+    padding-inline: 6px;
+  }
+  table.by-area thead th {
+    letter-spacing: 0;
+  }
+  /* Room for the asterisk before the arrow. */
+  table.by-area td:last-child {
+    padding-left: 14px;
+  }
+  table.by-area tbody th {
+    padding-left: 18px;
+  }
+  .by-area tbody th .dot {
+    left: 2px;
+  }
+  /* The charts shrink with the screen; their labels shouldn't. */
+  .chart svg text {
+    font-size: 16px;
+  }
+}
+@media (max-width: 360px) {
+  table.by-area :is(th, td) {
+    padding-inline: 3px;
+    font-size: var(--text-xs);
+  }
+  table.by-area thead th {
+    font-size: 10px;
+  }
+  .drawer table.compact :is(th, td) {
+    padding-inline: 4px;
+    font-size: var(--text-xs);
+  }
 }
 .text-good {
   color: var(--status-good);
@@ -1531,9 +1936,66 @@ table.compact tbody tr:hover {
   border: 1px solid var(--border);
   border-radius: var(--radius);
 }
-/* On narrow screens the diagram keeps its size and scrolls sideways. */
-.ad-scroll {
-  overflow-x: auto;
+/* Where the drawing would be too small to read, the same steps show as a list from top to bottom. */
+.ad {
+  container-type: inline-size;
+}
+.ad-flow {
+  display: none;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+@container (max-width: 759px) {
+  .ad-flow {
+    display: block;
+  }
+  .ad-scroll {
+    display: none;
+  }
+}
+.ad-flow li {
+  --step: var(--text-secondary);
+}
+.ad-flow .ad-flow-bronze {
+  --step: var(--ad-bronze);
+}
+.ad-flow .ad-flow-silver {
+  --step: var(--ad-silver);
+}
+.ad-flow .ad-flow-gold {
+  --step: var(--ad-gold);
+}
+.ad-flow .ad-flow-ai {
+  --step: var(--ad-ai);
+}
+.ad-flow .ad-flow-use {
+  --step: var(--accent);
+}
+.ad-flow-box {
+  display: grid;
+  gap: var(--space-1);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid color-mix(in srgb, var(--step) 45%, var(--border));
+  border-radius: var(--radius-small);
+  background: color-mix(in srgb, var(--step) 9%, transparent);
+}
+.ad-flow-box strong {
+  color: var(--step);
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+}
+.ad-flow-next {
+  display: block;
+  padding: var(--space-2) var(--space-4);
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+@media (max-width: 640px) {
+  .ad {
+    padding: var(--space-3);
+  }
 }
 .ad-svg {
   display: block;

@@ -12,18 +12,22 @@ export function QuoteCard({ insight: i, topicName }: { insight: ExploreInsight; 
       {i.summary && i.summary !== i.quote && <p className="small muted">{i.summary}</p>}
       <p className="small muted quote-meta">
         {i.account ?? "Internal"} · {SOURCE_LABEL[i.source]} · {formatDay(i.at)}
-        {topicName && ` · ${topicName}`} ·{" "}
+        {topicName && ` · ${topicName}`}
+      </p>
+      <div className="row small quote-foot">
         <span
           className={`badge ${i.sentiment === "negative" ? "badge-critical" : i.sentiment === "positive" ? "badge-good" : "badge-neutral"}`}
         >
           {i.sentiment}
-        </span>{" "}
+        </span>
         <span className={`badge ${SEVERITY_TONE[i.severity]}`}>{i.severity}</span>
         {i.churn && <span className="badge badge-critical">churn</span>}
         {i.bug && <span className="badge badge-warning">bug</span>}
-        {i.featureRequest && <span className="badge badge-info">feature request</span>} ·{" "}
-        <Link href={`/conversations/${i.conversationId}/#${insightAnchor(i.id)}`}>open</Link>
-      </p>
+        {i.featureRequest && <span className="badge badge-info">feature request</span>}
+        <Link href={`/conversations/${i.conversationId}/#${insightAnchor(i.id)}`} className="quote-open">
+          Open conversation →
+        </Link>
+      </div>
     </article>
   );
 }

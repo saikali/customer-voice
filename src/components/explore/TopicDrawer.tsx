@@ -18,6 +18,9 @@ import { Segmented } from "./Controls";
 import { QuoteCard } from "./QuoteCard";
 import { TrendLine } from "./TrendLine";
 
+/** Long lists of quotes start folded, so the conversations below stay reachable. */
+const QUOTES_SHOWN = 5;
+
 const SEVERITY_RANK = { high: 3, medium: 2, low: 1 } as const;
 
 const TREND_PERIODS = [
@@ -65,6 +68,7 @@ interface Props {
 /** Side panel for one topic in one area: what, how bad, since when, and the quotes. */
 export function TopicDrawer({ data, areaId, row, rank, period, sources, onClose }: Props) {
   const [trendPeriod, setTrendPeriod] = useState<PeriodId>("90d");
+  const [allQuotes, setAllQuotes] = useState(false);
   const panel = useRef<HTMLDivElement>(null);
   const topic = data.topics.find((t) => t.id === row.topicId);
   const area = data.areas.find((a) => a.id === areaId);
@@ -76,6 +80,15 @@ export function TopicDrawer({ data, areaId, row, rank, period, sources, onClose 
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, [onClose]);
+
+  // The page behind stays put while the panel scrolls.
+  useEffect(() => {
+    const before = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.body.style.overflow = before;
+    };
+  }, []);
 
   const items = filterInsights(data.insights, { areaId, sources, range: period.current }).filter(
     (i) => i.topics[0] === row.topicId,
@@ -103,7 +116,7 @@ export function TopicDrawer({ data, areaId, row, rank, period, sources, onClose 
         ref={panel}
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="row" style={{ justifyContent: "space-between", alignItems: "flex-start" }}>
+        <div className="drawer-head">
           <h2 id="drawer-title" style={{ margin: 0 }}>
             {rank > 0 && <span className="muted">#{rank}</span>} {topic?.name ?? row.topicId}
           </h2>
@@ -188,10 +201,21 @@ export function TopicDrawer({ data, areaId, row, rank, period, sources, onClose 
         <div className="stack">
           {items
             .toSorted((a, b) => SEVERITY_RANK[b.severity] - SEVERITY_RANK[a.severity] || b.at - a.at)
+            .slice(0, allQuotes ? undefined : QUOTES_SHOWN)
             .map((i) => (
               <QuoteCard key={i.id} insight={i} />
             ))}
         </div>
+        {!allQuotes && items.length > QUOTES_SHOWN && (
+          <button
+            type="button"
+            className="button"
+            style={{ marginTop: "var(--space-3)" }}
+            onClick={() => setAllQuotes(true)}
+          >
+            Show all {items.length} quotes
+          </button>
+        )}
 
         <h3>Conversations ({conversations.length})</h3>
         <div className="table-wrap">
@@ -210,7 +234,7 @@ export function TopicDrawer({ data, areaId, row, rank, period, sources, onClose 
             <tbody>
               {conversations.map((i) => (
                 <tr key={i.conversationId}>
-                  <td>{formatDay(i.at)}</td>
+                  <td style={{ whiteSpace: "nowrap" }}>{formatDay(i.at)}</td>
                   <td>{SOURCE_LABEL[i.source]}</td>
                   <td>{i.account ?? "Internal"}</td>
                   <td className="num">

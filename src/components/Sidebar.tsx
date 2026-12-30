@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import type { ReactNode } from "react";
+import { useState, type ReactNode } from "react";
 import { SITE } from "@/lib/site";
 import { ThemeToggle } from "./ThemeToggle";
 import { startTour } from "./Tour";
@@ -36,6 +36,11 @@ const ORIGINAL = { href: "/system/", label: "How it worked at Sortlist" };
 /** Left navigation: the dashboard pages, then a link to how the original system worked. */
 export function Sidebar({ company, areas, freshness }: Props) {
   const path = usePathname();
+  // Small screens only: the product areas fold behind a button. The open list belongs to one page, so it closes on navigation.
+  const [areasOpenOn, setAreasOpenOn] = useState<string | null>(null);
+  const areasOpen = areasOpenOn === path;
+  const openArea = areas.findIndex((a) => path.startsWith(`/areas/${a.id}/`));
+
   // The overview matches exactly, so it isn't highlighted on every page.
   const current = (href: string) => (EXACT_MATCH.has(href) ? path === href : path.startsWith(href)) || undefined;
   const link = (href: string, label: ReactNode, lead?: ReactNode) => (
@@ -69,9 +74,25 @@ export function Sidebar({ company, areas, freshness }: Props) {
           <Icon name="ask" />,
         )}
         <p className="side-heading">Product areas</p>
-        {areas.map((a, i) => (
-          <span key={a.id}>{link(`/areas/${a.id}/`, a.name, dot(i + 1))}</span>
-        ))}
+        <button
+          type="button"
+          className="side-areas-toggle"
+          aria-expanded={areasOpen}
+          aria-controls="side-areas"
+          data-current={openArea >= 0 || undefined}
+          onClick={() => setAreasOpenOn(areasOpen ? null : path)}
+        >
+          {openArea >= 0 && dot(openArea + 1)}
+          {areas[openArea]?.name ?? "Product areas"}
+          <svg className="side-areas-chevron" viewBox="0 0 10 6" aria-hidden="true">
+            <path d="M1 1l4 4 4-4" />
+          </svg>
+        </button>
+        <div className="side-areas" id="side-areas" data-open={areasOpen || undefined}>
+          {areas.map((a, i) => (
+            <span key={a.id}>{link(`/areas/${a.id}/`, a.name, dot(i + 1))}</span>
+          ))}
+        </div>
       </nav>
       <Link href={ORIGINAL.href} aria-current={current(ORIGINAL.href) && "page"} className="side-callout">
         <span className="side-callout-eyebrow">The original system</span>

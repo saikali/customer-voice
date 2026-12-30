@@ -9,7 +9,7 @@ const STEPS = [
   },
   {
     title: "What to fix first",
-    body: "Pick a product area in the sidebar. Its topics are ranked by a priority score you can open and check, and you see what got worse, got better, appeared or went away in the period you choose. Click a topic to read the quotes behind it.",
+    body: "Pick a product area in the menu. Its topics are ranked by a priority score you can open and check, and you see what got worse, got better, appeared or went away in the period you choose. Click a topic to read the quotes behind it.",
   },
   {
     title: "Health and questions",
@@ -17,7 +17,7 @@ const STEPS = [
   },
   {
     title: "Check the work",
-    body: "Every quote links to its source conversation. 'How it worked at Sortlist', at the bottom of the sidebar, shows the original system as a diagram.",
+    body: "Every quote links to its source conversation. 'How it worked', in the bar at the top, shows the original system as a diagram.",
   },
 ];
 
@@ -77,9 +77,13 @@ export function Tour() {
         </h2>
         <p>{current.body}</p>
         <div className="row" style={{ justifyContent: "space-between", marginTop: "var(--space-4)" }}>
-          <button type="button" className="button" onClick={close}>
-            Skip tour
-          </button>
+          {last ? (
+            <span />
+          ) : (
+            <button type="button" className="button" onClick={close}>
+              Skip tour
+            </button>
+          )}
           <button type="button" className="button button-primary" onClick={() => (last ? close() : setStep(step + 1))}>
             {last ? "Start exploring" : "Next"}
           </button>
