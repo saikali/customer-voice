@@ -339,13 +339,29 @@ export function quarters(data: ExploreData): Quarter[] {
 
 /** Sentiment counts customers only: team chat is colleagues talking, so it is left out. */
 export const CUSTOMER_SOURCES: SourceFilter = ["sales_call", "support_ticket"];
+/** The CX health targets for one quarter. Sentiment: at most this share negative. Coverage: at least this share of accounts. */
+export interface KpiTargets {
+  sentiment: number;
+  coverage: number;
+}
+
 /**
- * The department target for customer sentiment: at most this share of insights negative.
- * Set from this dataset's range (about 70% to 78%), so it is reachable but not given.
+ * Targets tighten as the programme matures: lenient while it starts up, stricter once it runs.
+ * A quarter with no entry keeps the targets of the last quarter before it.
  */
-export const SENTIMENT_TARGET = 0.7;
-/** The coverage target: at least this share of accounts heard from in the window. */
-export const COVERAGE_TARGET = 0.75;
+export const KPI_TARGETS: Readonly<Record<string, KpiTargets>> = {
+  "2026-Q2": { sentiment: 0.8, coverage: 0.5 },
+  "2026-Q3": { sentiment: 0.75, coverage: 0.5 },
+  "2026-Q4": { sentiment: 0.7, coverage: 0.75 },
+};
+
+export function targetsFor(quarterId: string): KpiTargets {
+  const ids = Object.keys(KPI_TARGETS).sort();
+  // Ids like "2026-Q3" sort in time order as plain strings.
+  const id = ids.filter((k) => k <= quarterId).at(-1) ?? ids[0];
+  return KPI_TARGETS[id as string] as KpiTargets;
+}
+
 /** Under this many insights, an area's sentiment is a trend to watch, not a number to act on. */
 export const TREND_ONLY_BELOW = 30;
 

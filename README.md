@@ -28,15 +28,15 @@ So roadmap debates run on anecdotes and on whoever spoke last.
 
 ## What it shows
 
-| Page          | What you get                                                                                                                                                  |
-| ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Overview      | Totals, then each product area with its top topics for the period you pick                                                                                    |
-| Product area  | Period and source filters, cards for what is worsening, improving, new or resolved, and a sortable ranked table. Shareable by URL                             |
-| Topic panel   | Sentiment and severity split, a trend with its own period, quotes (most severe first), source conversations, other areas                                      |
-| CX health     | Per quarter: customer sentiment (target 70% or less negative) and coverage (target 75% of accounts or more), green or red by target                           |
-| Ask the data  | A replay of Claude answering three questions through the MCP connector: thinking, tool calls, then the answer. Recorded, not live                             |
-| Conversation  | The full source conversation with the extracted quotes highlighted next to their insights                                                                     |
-| How it worked | The original system as one diagram: sources, the bronze, silver and gold layers, the AI agent with its rules check, and the three ways people read the result |
+| Page          | What you get                                                                                                                                                                                                                    |
+| ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Overview      | Totals, then each product area with its top topics for the period you pick                                                                                                                                                      |
+| Product area  | Period and source filters, cards for what is worsening, improving, new or resolved, and a sortable ranked table. Shareable by URL                                                                                               |
+| Topic panel   | Sentiment and severity split, a trend with its own period, quotes (most severe first), source conversations, other areas                                                                                                        |
+| CX health     | Per quarter: customer sentiment (share negative) and coverage (share of accounts heard from), each against that quarter's target and green or red by it. Targets tighten over time, from 80% and 50% in Q2 to 70% and 75% in Q4 |
+| Ask the data  | A replay of Claude answering three questions through the MCP connector: thinking, tool calls, then the answer. Recorded, not live                                                                                               |
+| Conversation  | The full source conversation with the extracted quotes highlighted next to their insights                                                                                                                                       |
+| How it worked | The original system as one diagram: sources, the bronze, silver and gold layers, the AI agent with its rules check, and the three ways people read the result                                                                   |
 
 The layout follows the internal dashboard I built at Sortlist: product areas in the sidebar, a period selector everywhere, and a quarter selector for the health page. Filters run in the browser on the saved results.
 
